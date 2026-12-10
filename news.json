@@ -1,16 +1,22 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T20:23:12+09:00",
+  "updated_at": "2026-12-10T23:35:18+09:00",
   "widget_icon": "雨",
-  "widget_weather": "2.8°C 小雨 由利本荘\n最高5° 最低0° 雨100%\n風←東3.9m/s 体感-1°",
+  "widget_weather": "2.8°C 小雨 由利本荘\n最高5° 最低0° 雨100%\n風←東南東4.5m/s 体感-2°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:49",
-  "widget_rain": "明日7時ごろやむ",
-  "widget_rain2": "明日98% 明後日75% 20:23時点",
+  "widget_rain": "明日11時ごろやむ",
+  "widget_rain2": "明日98% 明後日75% 23:35時点",
   "widget_weekly": "週間降水確率\n金98% 土75% 日22%\n月70% 火67% 水2%\n木86%",
-  "widget_news_short": "・チルワールド『白のほとり』公開1日で9800人\n・VRChatのホリデーギフトイベント、1月4日まで開催中\n・VketRealブース発表",
-  "widget_news": "・チルワールド『白のほとり』公開1日で9800人\n・VRChatのホリデーギフトイベント、1月4日まで\n・新宿『VketReal 2026 Winter』企業ブース発表",
+  "widget_news_short": "・ごちうさVR展示、21日開始\n・『白のほとり』1日で9800人\n・ホリデーギフト、1月4日まで\n・VketRealブース発表",
+  "widget_news": "・ごちうさVRChat展示、12月21日開始\n・チルワールド『白のほとり』公開1日で9800人\n・VRChatホリデーギフト、1月4日まで開催中\n・新宿『VketReal』企業ブース発表",
   "items": [
+    {
+      "title": "「ご注文はうさぎですか？」VRChat展示が12月21日開始",
+      "source": "MoguLive",
+      "published_at": "2026-12-10T19:00:00+09:00",
+      "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"
+    },
     {
       "title": "チルワールド『白のほとり』公開1日で9800人",
       "source": "Vpick",
@@ -23,7 +29,7 @@
       "url": "https://www.vrcontentlab.com/blog/vr-games-holiday-updates-2026"
     },
     {
-      "title": "新宿『VketReal 2026 Winter』企業ブース発表、12月19・20日開催",
+      "title": "新宿『VketReal』企業ブース発表、12月19・20日開催",
       "source": "Vpick",
       "url": "https://vpick.jp/2026-12-09"
     }
