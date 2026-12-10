@@ -2,12 +2,12 @@
   "widget_weather": "2.8°C 小雨 由利本荘\n最高5° 最低0° 雨100%\n風←東南東4.5m/s 体感-2°",
   "widget_sun_time": "6:49",
   "widget_rain": "明日11時ごろやむ",
-  "widget_rain2": "明日98% 明後日75% 23:36時点",
+  "widget_rain2": "明日98% 明後日75% 23:44時点",
   "widget_weekly": "週間降水確率\n金98% 土75% 日22%\n月70% 火67% 水2%\n木86%",
   "widget_news_short": "・ごちうさVR展示、21日開始\n・MA1.19.5修正版公開\n・『白のほとり』9800人\n・ホリデーギフト1月4日まで\n・VketRealブース発表",
   "widget_news": "・ごちうさVRChat展示、12月21日開始\n・Modular Avatar 1.19.5公開\n・チルワールド『白のほとり』1日で9800人\n・VRChatホリデーギフト、1月4日まで\n・新宿『VketReal』企業ブース発表",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAC2klEQVR42u1YEZw6QRReCBaCIAiChSBYOAiCIDg4WAiCg4MgOAiCIAj6/Q4OgiA4CIKDIAiChYMgCILgIFhYCA6CYCFYmP9v32xbc//dmXlbcLDPdufNNzPv2/nee6soiSUmtIxW1rV7AhY6iwPxzN1+GOpdIGtf5NoOg9zNkA8r8ttOvdRtmF2XhNi2eAOkOiPh5jzGxwyOfpx16tXH5mBzfuHW44JOz6etB5Rrw5O/13LMePrTm8xbzaSv99k4mDrlaPcfKX2KOo0DuoSpVshX2aaoVTxmlZ5dDxsbw9gGD0pD1wodS9swiOYqT3mPuDs1GB1jQV9hWiNqeAcygAWFu+RESlIP1nzAIKZqE8ebZEbrDP8gIdaw/KvUj14WPuKRtFzlLvrJ2YmNEteiTWRA12e9aklgZi0iBXpxm4pjsPBd1++N1yFH3w6XpWcizGdf7EqiwBPXds6oXYHzN11bmDKL1ZSiFH1xPRW4vhVw+pZOw/oPTJhwnQZYTStCDE5png8kJQtz+eh9fea57NHik4WrNeS5CC5nmG29KXOeB7D5hs86S57HTrhsjJ3O4TpnEJhpcUxb6KC2xeznYF23Io2pHWECv7CYUD17ki2HdzKSkvdVYiqz2Xyferu6wLEZVIvWkm/rn7Pru3D5IcGaKZGp3pCYi7RM9I09AlK6AVDbliSk81HAFKetwaeAKHPcfbpPU5VYYn/NSit7flV+FkzbvGrUclN7hW8lMwemV0p5emyrTBY9oltJmq+CrRps66SLc1NkAXipkmjhGujHCB6xbX+Z7WrzkBLXgZBBwttj/3tM2AKwz9brjRgFkqJkoALaBTSBcB9Vpo9w87Fo6rA0jViaFvFoyrI06SxNRkJTQlNCk2zDcWealF+/8myGJto4oWmizWSFbVhfgsdP77GHzk6GwzSopQMhi8vONJuQTRoNquTqTGuQqTFpUzWqN/7pTuxv2D/B1njRMFi2YgAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-10T23:36:46+09:00"
+  "updated_at": "2026-12-10T23:44:58+09:00"
 }
