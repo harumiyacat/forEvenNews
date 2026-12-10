@@ -1,13 +1,13 @@
 {
-  "widget_weather": "2.9°C 小雨 由利本荘\n最高9° 最低3° 雨99%\n風←東南東4.5m/s 体感-1°",
+  "widget_weather": "3.1°C 小雨 由利本荘\n最高9° 最低3° 雨99%\n風←東南東4.5m/s 体感-1°",
   "widget_sun_time": "16:16",
-  "widget_rain": "11時ごろやむ",
-  "widget_rain2": "明日79% 明後日10% 01:02時点",
+  "widget_rain": "14時ごろやむ",
+  "widget_rain2": "明日79% 明後日10% 03:01時点",
   "widget_weekly": "週間降水確率\n土79% 日10% 月76%\n火67% 水8% 木86%\n金85%",
-  "widget_news_short": "・ごちうさVR展示、21日開始\n・MA1.19.5修正版公開\n・『白のほとり』9800人\n・ホリデーギフト1月4日まで\n・VketRealブース発表",
-  "widget_news": "・ごちうさVRChat展示、12月21日開始\n・Modular Avatar 1.19.5公開\n・チルワールド『白のほとり』1日で9800人\n・VRChatホリデーギフト、1月4日まで\n・新宿『VketReal』企業ブース発表",
+  "widget_news_short": "・「ごちうさ」VRChat展示が12月21日開始\n・Modular Avatar 1.19.5公開\n・「白のほとり」9800人訪問",
+  "widget_news": "・「ご注文はうさぎですか？」VRChat展示12月21日開始\n・Modular Avatar 1.19.5公開、メニュー挙動を修正\n・チルワールド「白のほとり」公開1日で9800人",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAC2klEQVR42u1YEZw6QRReCBaCIAiChSBYOAiCIDg4WAiCg4MgOAiCIAj6/Q4OgiA4CIKDIAiChYMgCILgIFhYCA6CYCFYmP9v32xbc//dmXlbcLDPdufNNzPv2/nee6soiSUmtIxW1rV7AhY6iwPxzN1+GOpdIGtf5NoOg9zNkA8r8ttOvdRtmF2XhNi2eAOkOiPh5jzGxwyOfpx16tXH5mBzfuHW44JOz6etB5Rrw5O/13LMePrTm8xbzaSv99k4mDrlaPcfKX2KOo0DuoSpVshX2aaoVTxmlZ5dDxsbw9gGD0pD1wodS9swiOYqT3mPuDs1GB1jQV9hWiNqeAcygAWFu+RESlIP1nzAIKZqE8ebZEbrDP8gIdaw/KvUj14WPuKRtFzlLvrJ2YmNEteiTWRA12e9aklgZi0iBXpxm4pjsPBd1++N1yFH3w6XpWcizGdf7EqiwBPXds6oXYHzN11bmDKL1ZSiFH1xPRW4vhVw+pZOw/oPTJhwnQZYTStCDE5png8kJQtz+eh9fea57NHik4WrNeS5CC5nmG29KXOeB7D5hs86S57HTrhsjJ3O4TpnEJhpcUxb6KC2xeznYF23Io2pHWECv7CYUD17ki2HdzKSkvdVYiqz2Xyferu6wLEZVIvWkm/rn7Pru3D5IcGaKZGp3pCYi7RM9I09AlK6AVDbliSk81HAFKetwaeAKHPcfbpPU5VYYn/NSit7flV+FkzbvGrUclN7hW8lMwemV0p5emyrTBY9oltJmq+CrRps66SLc1NkAXipkmjhGujHCB6xbX+Z7WrzkBLXgZBBwttj/3tM2AKwz9brjRgFkqJkoALaBTSBcB9Vpo9w87Fo6rA0jViaFvFoyrI06SxNRkJTQlNCk2zDcWealF+/8myGJto4oWmizWSFbVhfgsdP77GHzk6GwzSopQMhi8vONJuQTRoNquTqTGuQqTFpUzWqN/7pTuxv2D/B1njRMFi2YgAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-11T01:02:14+09:00"
+  "updated_at": "2026-12-11T03:01:32+09:00"
 }
