@@ -1,0 +1,46 @@
+# forEvenNews リポジトリの .github/workflows/widget.yml に置く。
+# Muse が news.json を更新するたびに、ウィジェット用の widget.json(アイコン画像入り)を作り直してコミットする。
+name: build widget.json
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - news.json
+      - widget/**
+      - .github/workflows/widget.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-widget
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: widget.json を作る
+        run: node widget/build-widget.mjs news.json widget.json
+      - name: 変わっていればコミットする
+        run: |
+          if git diff --quiet -- widget.json && git ls-files --error-unmatch widget.json >/dev/null 2>&1; then
+            echo "widget.json は変わっていません"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add widget.json
+          git commit -m "build widget.json"
+          # Muse が同じころに news.json を更新していても失敗しないよう、取り込んでから送る
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
