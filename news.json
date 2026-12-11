@@ -1,15 +1,15 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T13:02:00+09:00",
-  "widget_icon": "雨",
-  "widget_weather": "6.4°C 小雨 由利本荘\n最高9° 最低3° 雨100%\n風↙北東1.5m/s 体感5°",
+  "updated_at": "2026-12-11T15:02:06+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "7.2°C 晴れときどきくもり 由利本荘\n最高9° 最低3° 雨100%\n風↓北北東0.9m/s 体感6°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:16",
-  "widget_rain": "15時ごろやむ",
-  "widget_rain2": "明日76% 明後日6% 13:02時点",
+  "widget_rain": "明日6時ごろから",
+  "widget_rain2": "明日76% 明後日6% 15:02時点",
   "widget_weekly": "週間降水確率\n土76% 日6% 月76%\n火74% 水8% 木83%\n金86%",
-  "widget_news_short": "・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・GuiltyKiss観劇レポ\n・YM Tailor公開\n・MA 1.19.5公開",
-  "widget_news": "・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開\n・MA 1.19.5公開、メニュー挙動を修正",
+  "widget_news_short": "・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・Quest3用チークッション\n・GuiltyKiss観劇レポ\n・YM Tailor公開",
+  "widget_news": "・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Quest3用フェイスパッド発売\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開",
   "items": [
     {
       "title": "大晦日にbbno$とIronmouseがVRChatでライブ",
