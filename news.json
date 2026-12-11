@@ -1,1 +1,58 @@
-{"items":[{"published_at":"2026-12-10T18:00:00+09:00","source":"MoguLive","title":"「ご注文はうさぎですか？」VRChat特別展示が12月21日開始","url":"https://www.moguravr.com/gochiusa-vr-kigumi-town/"},{"source":"PANORA","title":"Guilty Kissミュージカル、VRChat版レポート公開","url":"https://panora.tokyo/archives/166017"},{"source":"PR TIMES","title":"着せ替えツール「YM Tailor」リリース","url":"https://prtimes.jp/main/html/rd/p/000000043.000087364.html"},{"source":"Modular Avatar","title":"Modular Avatar 1.19.5公開、メニュー項目の挙動を修正","url":"https://modular-avatar.nadena.dev/docs/changelog"},{"source":"Vpick","title":"チルワールド「白のほとり」、公開1日で9800人が訪問","url":"https://vpick.jp/2026-12-10/a/1esjs0v"},{"source":"Vpick","title":"「#VRChat推し投票2026」開始1日で2800票、12月20日まで","url":"https://vpick.jp/2026-12-10/a/1712o90"}],"updated_at":"2026-12-11T11:02:18+09:00","version":1,"widget_icon":"雨","widget_news":"・ごちうさVRChat展示、12月21日開始\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開\n・MA 1.19.5公開、メニュー挙動を修正\n・チルワールド「白のほとり」公開1日で9800人","widget_news_short":"・ごちうさVR展示12/21開始\n・GuiltyKiss観劇レポ\n・YM Tailor公開\n・MA 1.19.5公開\n・白のほとり9800人訪問","widget_rain":"15時ごろやむ","widget_rain2":"明日70% 明後日10% 11:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:16","widget_weather":"6.1°C 小雨 由利本荘\n最高9° 最低3° 雨100%\n風←東1.6m/s 体感4°","widget_weekly":"週間降水確率\n土70% 日10% 月86%\n火76% 水4% 木83%\n金86%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-11T13:02:00+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "6.4°C 小雨 由利本荘\n最高9° 最低3° 雨100%\n風↙北東1.5m/s 体感5°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:16",
+  "widget_rain": "15時ごろやむ",
+  "widget_rain2": "明日76% 明後日6% 13:02時点",
+  "widget_weekly": "週間降水確率\n土76% 日6% 月76%\n火74% 水8% 木83%\n金86%",
+  "widget_news_short": "・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・GuiltyKiss観劇レポ\n・YM Tailor公開\n・MA 1.19.5公開",
+  "widget_news": "・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開\n・MA 1.19.5公開、メニュー挙動を修正",
+  "items": [
+    {
+      "title": "大晦日にbbno$とIronmouseがVRChatでライブ",
+      "source": "VRChat公式",
+      "published_at": "2026-12-11T02:01:24+09:00",
+      "url": "https://store.steampowered.com/news/app/438100/view/737064457493021217"
+    },
+    {
+      "title": "「ご注文はうさぎですか？」VRChat特別展示が12月21日開始",
+      "source": "MoguLive",
+      "published_at": "2026-12-10T18:00:00+09:00",
+      "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"
+    },
+    {
+      "title": "Quest 3用フェイスパッド「チークッション」発売",
+      "source": "MoguLive",
+      "published_at": "2026-12-10T13:00:00+09:00",
+      "url": "https://www.moguravr.com/roox-quest3-cheecushion-facepad/"
+    },
+    {
+      "title": "Guilty Kissミュージカル、VRChat版レポート公開",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/166017"
+    },
+    {
+      "title": "着せ替えツール「YM Tailor」リリース",
+      "source": "PR TIMES",
+      "url": "https://prtimes.jp/main/html/rd/p/000000043.000087364.html"
+    },
+    {
+      "title": "Modular Avatar 1.19.5公開、メニュー項目の挙動を修正",
+      "source": "Modular Avatar",
+      "url": "https://modular-avatar.nadena.dev/docs/changelog"
+    },
+    {
+      "title": "チルワールド「白のほとり」、公開1日で9800人が訪問",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-10/a/1esjs0v"
+    },
+    {
+      "title": "「#VRChat推し投票2026」開始1日で2800票、12月20日まで",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-10/a/1712o90"
+    }
+  ]
+}
