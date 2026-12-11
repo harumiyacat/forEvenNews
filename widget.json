@@ -1,13 +1,13 @@
 {
-  "widget_weather": "6.4°C 小雨 由利本荘\n最高9° 最低3° 雨100%\n風↙北東1.5m/s 体感5°",
+  "widget_weather": "7.2°C 晴れときどきくもり 由利本荘\n最高9° 最低3° 雨100%\n風↓北北東0.9m/s 体感6°",
   "widget_sun_time": "16:16",
-  "widget_rain": "15時ごろやむ",
-  "widget_rain2": "明日76% 明後日6% 13:02時点",
+  "widget_rain": "明日6時ごろから",
+  "widget_rain2": "明日76% 明後日6% 15:02時点",
   "widget_weekly": "週間降水確率\n土76% 日6% 月76%\n火74% 水8% 木83%\n金86%",
-  "widget_news_short": "・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・GuiltyKiss観劇レポ\n・YM Tailor公開\n・MA 1.19.5公開",
-  "widget_news": "・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開\n・MA 1.19.5公開、メニュー挙動を修正",
-  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAC2klEQVR42u1YEZw6QRReCBaCIAiChSBYOAiCIDg4WAiCg4MgOAiCIAj6/Q4OgiA4CIKDIAiChYMgCILgIFhYCA6CYCFYmP9v32xbc//dmXlbcLDPdufNNzPv2/nee6soiSUmtIxW1rV7AhY6iwPxzN1+GOpdIGtf5NoOg9zNkA8r8ttOvdRtmF2XhNi2eAOkOiPh5jzGxwyOfpx16tXH5mBzfuHW44JOz6etB5Rrw5O/13LMePrTm8xbzaSv99k4mDrlaPcfKX2KOo0DuoSpVshX2aaoVTxmlZ5dDxsbw9gGD0pD1wodS9swiOYqT3mPuDs1GB1jQV9hWiNqeAcygAWFu+RESlIP1nzAIKZqE8ebZEbrDP8gIdaw/KvUj14WPuKRtFzlLvrJ2YmNEteiTWRA12e9aklgZi0iBXpxm4pjsPBd1++N1yFH3w6XpWcizGdf7EqiwBPXds6oXYHzN11bmDKL1ZSiFH1xPRW4vhVw+pZOw/oPTJhwnQZYTStCDE5png8kJQtz+eh9fea57NHik4WrNeS5CC5nmG29KXOeB7D5hs86S57HTrhsjJ3O4TpnEJhpcUxb6KC2xeznYF23Io2pHWECv7CYUD17ki2HdzKSkvdVYiqz2Xyferu6wLEZVIvWkm/rn7Pru3D5IcGaKZGp3pCYi7RM9I09AlK6AVDbliSk81HAFKetwaeAKHPcfbpPU5VYYn/NSit7flV+FkzbvGrUclN7hW8lMwemV0p5emyrTBY9oltJmq+CrRps66SLc1NkAXipkmjhGujHCB6xbX+Z7WrzkBLXgZBBwttj/3tM2AKwz9brjRgFkqJkoALaBTSBcB9Vpo9w87Fo6rA0jViaFvFoyrI06SxNRkJTQlNCk2zDcWealF+/8myGJto4oWmizWSFbVhfgsdP77GHzk6GwzSopQMhi8vONJuQTRoNquTqTGuQqTFpUzWqN/7pTuxv2D/B1njRMFi2YgAAAABJRU5ErkJggg==",
+  "widget_news_short": "・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・Quest3用チークッション\n・GuiltyKiss観劇レポ\n・YM Tailor公開",
+  "widget_news": "・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Quest3用フェイスパッド発売\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開",
+  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADWUlEQVR42u2XK3DqQBSGj4hAICIQEQhEREVFBAKBqEBUIBCIKxAREYgKRAUCwUxFBaICUVGBqIiIQCCuqKhAICoqEAhEBAKBQEQgIk6HfUASQtglnSvu5Dd57ObLPs5rATL9U5Wdz67yy8yih4iDX4Y+IiJufxna30Mxg6ZR/t1bNpKgBWc3r0tC3xHRb56Haot9B10OujfLILW5f56FmYgdOegSw1TFRtxWIkxsyEEbfoQKlYYaZU5l/bbJqEZMm8OYeen9Z9QufVKrLbN+y5r8a5mcau2JDzM6ts0bGfjqaialfucA2hs8yikBWNczAYyulYP8BEPa3gMYPTOXyrWmGFHQJ67UBE+0K6dkttno7KZeKveoS+Ai1dxBpXu0YNaqPOE17hnRA2Vqhxcd8mKZCjo78aox+k5dOq0WH/tETQVAJeOyg823I11+bGWPb7INUCU36U3IOZpOBVrkqqeGfh6hDTDJtXTaq2AOp67rfjuPhgi0e/RHFerk5sTW7yb+8deLzmWrVQZb2nlWAbgld71wj9LfiIetJBed2P4yZEEt79RxbamQ9Ua+eYpdnqBmmkzwi7pl5xBVZqOn18maP37n5S1szDJJnTGWFoNUx+zNWAJaYttGTaBA44vfC6xyxaUd2hLUe2o988ASe7VwJJtyC5TIVDtEXJOyQac/iJZQeVoG9IVwmuOvLIDywn+mKzggH58W6Qb52UYkdNM6xADI3bA3q3PTHMbO4Cwz6E7Uvp5j+uqk5VWUiebBf2tOfCTY64vY6iVmgddgfKFMlvS82O4vpEkVM3peh2gf3HXmCbnMd5ID4S7MXBy8/DO2u8mbh0npax5k5ubH0BE/0kNISKyx6n6g/ZnHY9tx49d0GKjgEoaqdxp8JiXqSF9k32va2YkxWUKeRcuSjwSHuXEtFVRWcq6FiiKyS9tCUsWlBvfzj0gxSXq+JIXyIi8aSNeRAPTm4ulGDSf4uQCUlil3QstP4pgrEvwl9lQYqhDvmghBp6LTB+r3VZHqTnijyAkHcX25aiouxU+sOZrddy/J2GKHGb9YSdw8nHbc8+K5HFuCGfUVxWWLpmllJMz8kKh/HjwhpD+QOmNog81F5M42QFZGq9dPULt27cE6U6ZMmTL9T/oBTo99oGW7c2wAAAAASUVORK5CYII=",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-11T13:02:00+09:00"
+  "updated_at": "2026-12-11T15:02:06+09:00"
 }
