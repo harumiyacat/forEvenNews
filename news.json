@@ -1,58 +1,24 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T17:02:01+09:00",
+  "updated_at": "2026-12-11T19:01:32+09:00",
   "widget_icon": "晴れときどきくもり",
-  "widget_weather": "7.1°C 晴れときどきくもり 由利本荘\n最高8° 最低3° 雨100%\n風↓北北西1.3m/s 体感5°",
+  "widget_weather": "6.1°C 晴れときどきくもり 由利本荘\n最高8° 最低3° 雨100%\n風←東南東1.0m/s 体感4°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:49",
   "widget_rain": "明日11時ごろから",
-  "widget_rain2": "明日76% 明後日6% 17:02時点",
+  "widget_rain2": "明日76% 明後日6% 19:01時点",
   "widget_weekly": "週間降水確率\n土76% 日6% 月76%\n火74% 水8% 木83%\n金86%",
-  "widget_news_short": "・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・Quest3用チークッション\n・GuiltyKiss観劇レポ\n・YM Tailor公開",
-  "widget_news": "・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Quest3用フェイスパッド発売\n・Guilty Kiss、VRChat観劇レポート\n・着せ替えツール「YM Tailor」が公開",
+  "widget_news_short": "・Vマドmini公開\n・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始\n・Quest3用チークッション\n・GuiltyKiss観劇レポ",
+  "widget_news": "・VRChat立体表示アプリ「Vマドmini」公開\n・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始\n・Quest3用フェイスパッド発売\n・Guilty Kiss、VRChat観劇レポート",
   "items": [
-    {
-      "title": "大晦日にbbno$とIronmouseがVRChatでライブ",
-      "source": "VRChat公式",
-      "published_at": "2026-12-11T02:01:24+09:00",
-      "url": "https://store.steampowered.com/news/app/438100/view/737064457493021217"
-    },
-    {
-      "title": "「ご注文はうさぎですか？」VRChat特別展示が12月21日開始",
-      "source": "MoguLive",
-      "published_at": "2026-12-10T18:00:00+09:00",
-      "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"
-    },
-    {
-      "title": "Quest 3用フェイスパッド「チークッション」発売",
-      "source": "MoguLive",
-      "published_at": "2026-12-10T13:00:00+09:00",
-      "url": "https://www.moguravr.com/roox-quest3-cheecushion-facepad/"
-    },
-    {
-      "title": "Guilty Kissミュージカル、VRChat版レポート公開",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/166017"
-    },
-    {
-      "title": "着せ替えツール「YM Tailor」リリース",
-      "source": "PR TIMES",
-      "url": "https://prtimes.jp/main/html/rd/p/000000043.000087364.html"
-    },
-    {
-      "title": "Modular Avatar 1.19.5公開、メニュー項目の挙動を修正",
-      "source": "Modular Avatar",
-      "url": "https://modular-avatar.nadena.dev/docs/changelog"
-    },
-    {
-      "title": "チルワールド「白のほとり」、公開1日で9800人が訪問",
-      "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-10/a/1esjs0v"
-    },
-    {
-      "title": "「#VRChat推し投票2026」開始1日で2800票、12月20日まで",
-      "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-10/a/1712o90"
-    }
+    {"title": "VRChat映像を立体表示するアプリ「Vマド mini」公開", "source": "MoguLive", "published_at": "2026-12-11T16:00:00+09:00", "url": "https://www.moguravr.com/vmado-mini-vrchat-elf-mn1/"},
+    {"title": "大晦日にbbno$とIronmouseがVRChatでライブ", "source": "VRChat公式", "published_at": "2026-12-11T02:01:24+09:00", "url": "https://store.steampowered.com/news/app/438100/view/737064457493021217"},
+    {"title": "「ご注文はうさぎですか？」VRChat特別展示が12月21日開始", "source": "MoguLive", "published_at": "2026-12-10T18:00:00+09:00", "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"},
+    {"title": "Quest 3用フェイスパッド「チークッション」発売", "source": "MoguLive", "published_at": "2026-12-10T13:00:00+09:00", "url": "https://www.moguravr.com/roox-quest3-cheecushion-facepad/"},
+    {"title": "Guilty Kissミュージカル、VRChat版レポート公開", "source": "PANORA", "url": "https://panora.tokyo/archives/166017"},
+    {"title": "着せ替えツール「YM Tailor」リリース", "source": "PR TIMES", "url": "https://prtimes.jp/main/html/rd/p/000000043.000087364.html"},
+    {"title": "Modular Avatar 1.19.5公開、メニュー項目の挙動を修正", "source": "Modular Avatar", "url": "https://modular-avatar.nadena.dev/docs/changelog"},
+    {"title": "チルワールド「白のほとり」、公開1日で9800人が訪問", "source": "Vpick", "url": "https://vpick.jp/2026-12-10/a/1esjs0v"},
+    {"title": "「#VRChat推し投票2026」開始1日で2800票、12月20日まで", "source": "Vpick", "url": "https://vpick.jp/2026-12-10/a/1712o90"}
   ]
 }
