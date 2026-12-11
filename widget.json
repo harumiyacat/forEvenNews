@@ -1,13 +1,13 @@
 {
-  "widget_weather": "5.0°C くもり 由利本荘\n最高8° 最低3° 雨100%\n風←東1.6m/s 体感3°",
-  "widget_sun_time": "6:49",
-  "widget_rain": "明日6時ごろから",
-  "widget_rain2": "明日91% 明後日4% 23:01時点",
-  "widget_weekly": "週間降水確率\n土91% 日4% 月65%\n火65% 水10% 木92%\n金98%",
-  "widget_news_short": "・ツクヨミワールド12/12公開\n・Vマドmini公開\n・VketReal新宿で開催\n・大晦日bbno$ライブ発表\n・ごちうさVR展示12/21開始",
-  "widget_news": "・「VRツクヨミワールド」12月12日正式公開\n・VRChat立体表示アプリ「Vマドmini」公開\n・VketReal、12月19・20日に新宿開催\n・大晦日にbbno$とIronmouseがライブ\n・ごちうさVRChat展示、12月21日開始",
+  "widget_weather": "4.7°C くもり 由利本荘\n最高7° 最低4° 雨79%\n風←東1.2m/s 体感2°",
+  "widget_sun_time": "16:16",
+  "widget_rain": "6時ごろから",
+  "widget_rain2": "明日4% 明後日67% 01:02時点",
+  "widget_weekly": "週間降水確率\n日4% 月67% 火75%\n水8% 木92% 金98%\n土81%",
+  "widget_news_short": "・VRツクヨミワールド正式公開\n・Vマドmini公開\n・着せ替えツールYM公開\n・ごちうさ街21日から公開\n・チークッション発売",
+  "widget_news": "・「超かぐや姫！」VRツクヨミ12日公開\n・VRChat映像を立体表示「Vマドmini」\n・アバター着せ替え「YM Tailor」公開\n・ごちうさ木組みの街21日から公開\n・Quest3用チークッション発売",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAACWElEQVR42u2XLVQCQRDHDYQLBAKBQCBcIBgMBoPhAoFgIBgIFwgEA4FgMBjuvQsEA4FAMBgMBAOBYDAQDASCgUC4QCAQLhgIFy6s72YWRb3d21l8pv3Hndkfy+zOxx0dGRkZGRn9m4rNwWzDGIuDiV/L/Qmy8RyzPYXD48ORAfulcfUgZHnC0hR7BwShFjKBXku6zPZnMOP50Gt3vNFXLNaaIbjaAWZufrdm32744kaLWufnXDjflq3rd1xfaUSgwvf2ft1JeYaWFzp0isF0U0y5J6R2qUwX9zVTjZy6JQbAWsM2T2R+A3OfBm3htQvfeDVK7BHtqHOAnoodfHC4oTBt2DKReBTgqG8UaBegFzKXe3CpEKDjZMO7tGrUAOoq1+TuFP7bWP4+YsL9F/oRz25P7giv6kWpBta/ql1LIUQsHNjZN7TXOi7krg+7sjjIyx07+4VYEcpYIK2CDj9n9Nh2nEZGg9vrNLLaml+hz7CoEv1FtIo++4A4Xz2M0aVi1iUlwOdVV5h8Vkh7z/gC8RGwhsDeBOsjtfLihc2lVpsKtRaw7yTdukxsU40hRpZ/2Oc0+u5afFVFldxMFXSsINVU0ob2YAyQ/H1fA9qXQJeaEwIm7CLdNoJ8og8z1jbZ+CSbH4ZkKDa0jqCeYB7XicwSZHdcFpjvcJhxaMmP45qwoRVCPnxb6sxznIPjk4yEYyzsN6oVBZ1eTfmOO8nvekxPr7nM5KAzM1qfu6UzR/nMT6eHmIYMlNqP7S+VidtxU/k7rXBWb2XLdY7/5vPXyMjIyMjI6Ic+ACvOai+elUKLAAAAAElFTkSuQmCC",
-  "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
+  "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-11T23:01:32+09:00"
+  "updated_at": "2026-12-12T01:02:34+09:00"
 }
