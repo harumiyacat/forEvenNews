@@ -1,13 +1,13 @@
 {
-  "widget_weather": "4.7°C くもり 由利本荘\n最高7° 最低4° 雨79%\n風←東1.2m/s 体感2°",
+  "widget_weather": "4.2°C 晴れ 由利本荘\n最高7° 最低3° 雨79%\n風←東1.5m/s 体感2°",
   "widget_sun_time": "16:16",
   "widget_rain": "6時ごろから",
-  "widget_rain2": "明日4% 明後日67% 01:02時点",
+  "widget_rain2": "明日4% 明後日67% 03:02時点",
   "widget_weekly": "週間降水確率\n日4% 月67% 火75%\n水8% 木92% 金98%\n土81%",
-  "widget_news_short": "・VRツクヨミワールド正式公開\n・Vマドmini公開\n・着せ替えツールYM公開\n・ごちうさ街21日から公開\n・チークッション発売",
-  "widget_news": "・「超かぐや姫！」VRツクヨミ12日公開\n・VRChat映像を立体表示「Vマドmini」\n・アバター着せ替え「YM Tailor」公開\n・ごちうさ木組みの街21日から公開\n・Quest3用チークッション発売",
-  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAACWElEQVR42u2XLVQCQRDHDYQLBAKBQCBcIBgMBoPhAoFgIBgIFwgEA4FgMBjuvQsEA4FAMBgMBAOBYDAQDASCgUC4QCAQLhgIFy6s72YWRb3d21l8pv3Hndkfy+zOxx0dGRkZGRn9m4rNwWzDGIuDiV/L/Qmy8RyzPYXD48ORAfulcfUgZHnC0hR7BwShFjKBXku6zPZnMOP50Gt3vNFXLNaaIbjaAWZufrdm32744kaLWufnXDjflq3rd1xfaUSgwvf2ft1JeYaWFzp0isF0U0y5J6R2qUwX9zVTjZy6JQbAWsM2T2R+A3OfBm3htQvfeDVK7BHtqHOAnoodfHC4oTBt2DKReBTgqG8UaBegFzKXe3CpEKDjZMO7tGrUAOoq1+TuFP7bWP4+YsL9F/oRz25P7giv6kWpBta/ql1LIUQsHNjZN7TXOi7krg+7sjjIyx07+4VYEcpYIK2CDj9n9Nh2nEZGg9vrNLLaml+hz7CoEv1FtIo++4A4Xz2M0aVi1iUlwOdVV5h8Vkh7z/gC8RGwhsDeBOsjtfLihc2lVpsKtRaw7yTdukxsU40hRpZ/2Oc0+u5afFVFldxMFXSsINVU0ob2YAyQ/H1fA9qXQJeaEwIm7CLdNoJ8og8z1jbZ+CSbH4ZkKDa0jqCeYB7XicwSZHdcFpjvcJhxaMmP45qwoRVCPnxb6sxznIPjk4yEYyzsN6oVBZ1eTfmOO8nvekxPr7nM5KAzM1qfu6UzR/nMT6eHmIYMlNqP7S+VidtxU/k7rXBWb2XLdY7/5vPXyMjIyMjI6Ic+ACvOai+elUKLAAAAAElFTkSuQmCC",
+  "widget_news_short": "・ツクヨミワールド正式オープン\n・YM Tailor公開\n・ごちうさ街21日から無料\n・Quest3チークッション発売",
+  "widget_news": "・超かぐや姫ツクヨミワールド正式オープン\n・衣装自動フィット「YM Tailor」公開\n・ごちうさ木組みの街21日から無料公開\n・Quest3チークッション発売",
+  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADWUlEQVR42u2XK3DqQBSGj4hAICIQEQhEREVFBAKBqEBUIBCIKxAREYgKRAUCwUxFBaICUVGBqIiIQCCuqKhAICoqEAhEBAKBQEQgIk6HfUASQtglnSvu5Dd57ObLPs5rATL9U5Wdz67yy8yih4iDX4Y+IiJufxna30Mxg6ZR/t1bNpKgBWc3r0tC3xHRb56Haot9B10OujfLILW5f56FmYgdOegSw1TFRtxWIkxsyEEbfoQKlYYaZU5l/bbJqEZMm8OYeen9Z9QufVKrLbN+y5r8a5mcau2JDzM6ts0bGfjqaialfucA2hs8yikBWNczAYyulYP8BEPa3gMYPTOXyrWmGFHQJ67UBE+0K6dkttno7KZeKveoS+Ai1dxBpXu0YNaqPOE17hnRA2Vqhxcd8mKZCjo78aox+k5dOq0WH/tETQVAJeOyg823I11+bGWPb7INUCU36U3IOZpOBVrkqqeGfh6hDTDJtXTaq2AOp67rfjuPhgi0e/RHFerk5sTW7yb+8deLzmWrVQZb2nlWAbgld71wj9LfiIetJBed2P4yZEEt79RxbamQ9Ua+eYpdnqBmmkzwi7pl5xBVZqOn18maP37n5S1szDJJnTGWFoNUx+zNWAJaYttGTaBA44vfC6xyxaUd2hLUe2o988ASe7VwJJtyC5TIVDtEXJOyQac/iJZQeVoG9IVwmuOvLIDywn+mKzggH58W6Qb52UYkdNM6xADI3bA3q3PTHMbO4Cwz6E7Uvp5j+uqk5VWUiebBf2tOfCTY64vY6iVmgddgfKFMlvS82O4vpEkVM3peh2gf3HXmCbnMd5ID4S7MXBy8/DO2u8mbh0npax5k5ubH0BE/0kNISKyx6n6g/ZnHY9tx49d0GKjgEoaqdxp8JiXqSF9k32va2YkxWUKeRcuSjwSHuXEtFVRWcq6FiiKyS9tCUsWlBvfzj0gxSXq+JIXyIi8aSNeRAPTm4ulGDSf4uQCUlil3QstP4pgrEvwl9lQYqhDvmghBp6LTB+r3VZHqTnijyAkHcX25aiouxU+sOZrddy/J2GKHGb9YSdw8nHbc8+K5HFuCGfUVxWWLpmllJMz8kKh/HjwhpD+QOmNog81F5M42QFZGq9dPULt27cE6U6ZMmTL9T/oBTo99oGW7c2wAAAAASUVORK5CYII=",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-12T01:02:34+09:00"
+  "updated_at": "2026-12-12T03:02:19+09:00"
 }
