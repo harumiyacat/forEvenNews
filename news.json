@@ -1,36 +1,18 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T23:02:32+09:00",
+  "updated_at": "2026-12-13T01:01:32+09:00",
   "widget_icon": "晴れときどきくもり",
-  "widget_weather": "5.9°C 晴れときどきくもり 由利本荘\n最高6° 最低4° 雨100%\n風↘北北西3.7m/s 体感2°",
-  "widget_sun_kind": "日の出",
-  "widget_sun_time": "6:50",
+  "widget_weather": "5.9°C 晴れ 由利本荘\n最高6° 最低3° 雨20%\n風↘北西3.7m/s 体感2°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:16",
   "widget_rain": "24時間降らない",
-  "widget_rain2": "明日18% 明後日91% 23:02時点",
-  "widget_weekly": "週間降水確率\n日18% 月91% 火80%\n水2% 木96% 金98%\n土69%",
-  "widget_news_short": "・生成AIアバター販売停止\n・超かぐや姫！アイテム第2弾\n・VRツクヨミワールド開幕\n・bbno$年越しライブ開催へ",
-  "widget_news": "・VRChat、生成AIアバター販売停止\n・超かぐや姫！アイテム第2弾発売\n・VRツクヨミワールド12日オープン\n・bbno$、VRChatで年越しライブへ",
+  "widget_rain2": "明日88% 明後日68% 01:01時点",
+  "widget_weekly": "週間降水確率\n月88% 火68% 水0%\n木92% 金98% 土69%\n日77%",
+  "widget_news_short": "・超かぐや姫コラボ第2弾発売\n・生成AIアバター販売停止へ\n・VRツクヨミワールド開場",
+  "widget_news": "・超かぐや姫！コラボアイテム第2弾が発売\n・VRChat、生成AIアバターの販売停止へ\n・VRツクヨミワールドが12日にオープン",
   "items": [
-    {
-      "title": "VRChat、生成AIアバター販売停止・AI表示導入",
-      "source": "Yahoo!ニュース",
-      "published_at": "2026-12-12T12:01:53+09:00",
-      "url": "https://news.yahoo.co.jp/expert/articles/a92517b32822c7a985e503c5686ff453caa2fde5"
-    },
-    {
-      "title": "超かぐや姫！コラボアイテム第2弾がVRChatで発売",
-      "source": "ORICON NEWS",
-      "url": "https://www.oricon.co.jp/pressrelease/3131865/"
-    },
-    {
-      "title": "VRツクヨミワールドが12月12日にオープン",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/166233"
-    },
-    {
-      "title": "bbno$、VRChatで年越しライブ開催へ",
-      "source": "Steam",
-      "url": "https://store.steampowered.com/news/app/438100/view/737064457493021217"
-    }
+    {"title": "『超かぐや姫！』VRChatコラボアイテム第2弾が発売", "source": "にじめん", "published_at": "2026-12-12T14:51:19+09:00", "url": "https://nijimen.kusuguru.co.jp/topics/683764"},
+    {"title": "VRChatが生成AIアバター販売停止、ワールドにAI表示", "source": "Yahoo!ニュース", "published_at": "2026-12-12T12:01:53+09:00", "url": "https://news.yahoo.co.jp/expert/articles/a92517b32822c7a985e503c5686ff453caa2fde5"},
+    {"title": "VRツクヨミワールドが12月12日にオープン", "source": "PANORA", "url": "https://panora.tokyo/archives/166233"}
   ]
 }
