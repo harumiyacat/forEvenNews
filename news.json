@@ -1,1 +1,45 @@
-{"items":[{"published_at":"2026-12-11T21:30:00+09:00","source":"KAI-YOU","title":"『超かぐや姫！』VRツクヨミワールド正式オープン","url":"https://kai-you.net/article/97415"},{"published_at":"2026-12-11T17:30:00+09:00","source":"MoguLive","title":"VRChat向けアバターをPCで表示するソフト公開","url":"https://www.moguravr.com/vrc-avatar-viewer/"},{"published_at":"2026-12-11T17:00:00+09:00","source":"メタカル最前線","title":"衣装フィッティングツール「YM Tailor」リリース","url":"https://metacul-frontier.com/?p=41698"},{"published_at":"2026-12-11T16:00:00+09:00","source":"MoguLive","title":"VRChat映像を立体表示する「Vマド mini」公開","url":"https://www.moguravr.com/vmado-mini-vrchat-elf-mn1/"},{"published_at":"2026-12-10T19:00:00+09:00","source":"MoguLive","title":"「ごちうさ」VRChat特別展示が12月21日無料公開","url":"https://www.moguravr.com/gochiusa-vr-kigumi-town/"}],"updated_at":"2026-12-12T07:02:23+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・『超かぐや姫！』VRツクヨミワールド正式オープン\n・VRChat向けアバターをPCで表示するソフト公開\n・衣装フィッティング「YM Tailor」リリース\n・VRChat映像を立体表示「Vマド mini」公開\n・「ごちうさ」VRChat展示が12月21日無料公開","widget_news_short":"・VRツクヨミ正式オープン\n・VRCアバタービューアー公開\n・YM Tailorリリース\n・Vマド mini公開\n・ごちうさ展示12月21日","widget_rain":"9時ごろから","widget_rain2":"明日4% 明後日67% 07:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:16","widget_weather":"3.1°C 晴れときどきくもり 由利本荘\n最高7° 最低3° 雨79%\n風←東1.6m/s 体感1°","widget_weekly":"週間降水確率\n日4% 月67% 火75%\n水8% 木92% 金98%\n土81%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-12T09:02:32+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "4.4°C 小雨 由利本荘\n最高7° 最低3° 雨100%\n風↙東北東1.2m/s 体感2°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:16",
+  "widget_rain": "12時ごろやむ",
+  "widget_rain2": "明日12% 明後日82% 09:02時点",
+  "widget_weekly": "週間降水確率\n日12% 月82% 火84%\n水2% 木86% 金100%\n土77%",
+  "widget_news_short": "・VRツクヨミ正式オープン\n・VRCアバタービューアー公開\n・YM Tailorリリース\n・Vマド mini公開\n・ごちうさ展示12月21日",
+  "widget_news": "・『超かぐや姫！』VRツクヨミワールド正式オープン\n・VRChat向けアバターをPCで表示するソフト公開\n・衣装フィッティング「YM Tailor」リリース\n・VRChat映像を立体表示「Vマド mini」公開\n・「ごちうさ」VRChat展示が12月21日無料公開",
+  "items": [
+    {
+      "title": "『超かぐや姫！』VRツクヨミワールド正式オープン",
+      "source": "KAI-YOU",
+      "published_at": "2026-12-11T21:30:00+09:00",
+      "url": "https://kai-you.net/article/97415"
+    },
+    {
+      "title": "VRChat向けアバターをPCで表示するソフト公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-11T17:30:00+09:00",
+      "url": "https://www.moguravr.com/vrc-avatar-viewer/"
+    },
+    {
+      "title": "衣装フィッティングツール「YM Tailor」リリース",
+      "source": "メタカル最前線",
+      "published_at": "2026-12-11T17:00:00+09:00",
+      "url": "https://metacul-frontier.com/?p=41698"
+    },
+    {
+      "title": "VRChat映像を立体表示する「Vマド mini」公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-11T16:00:00+09:00",
+      "url": "https://www.moguravr.com/vmado-mini-vrchat-elf-mn1/"
+    },
+    {
+      "title": "「ごちうさ」VRChat特別展示が12月21日無料公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-10T19:00:00+09:00",
+      "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"
+    }
+  ]
+}
