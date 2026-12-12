@@ -1,62 +1,19 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T13:02:01+09:00",
+  "updated_at": "2026-12-12T15:01:32+09:00",
   "widget_icon": "雨",
-  "widget_weather": "5.1°C 小雨 由利本荘\n最高6° 最低4° 雨100%\n風↘北西1.6m/s 体感3°",
+  "widget_weather": "5.5°C 小雨 由利本荘\n最高6° 最低4° 雨100%\n風↘西北西2.1m/s 体感3°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:16",
   "widget_rain": "17時ごろやむ",
-  "widget_rain2": "明日8% 明後日73% 13:02時点",
+  "widget_rain2": "明日8% 明後日73% 15:01時点",
   "widget_weekly": "週間降水確率\n日8% 月73% 火75%\n水4% 木95% 金100%\n土77%",
-  "widget_news_short": "・生成AIアバター停止へ\n・超かぐや姫コラボ第2弾\n・VRツクヨミ正式オープン\n・VRCアバタービューアー公開\n・YM Tailorリリース",
-  "widget_news": "・VRChat、生成AIアバター取り扱い停止へ\n・「超かぐや姫！」コラボアイテム第2弾販売開始\n・『超かぐや姫！』VRツクヨミワールド正式オープン\n・VRChat向けアバターをPCで表示するソフト公開\n・衣装フィッティング「YM Tailor」リリース",
+  "widget_news_short": "・生成AIアバター販売停止へ\n・VRツクヨミワールド開幕\n・bbno$年越しライブ開催\n・ごちうさ展示21日から無料",
+  "widget_news": "・VRChat、生成AIアバター販売停止とAI表示へ\n・超かぐや姫VRツクヨミワールドがオープン\n・bbno$とIronmouseが年越しライブ開催\n・ごちうさVRChat展示、21日から無料公開",
   "items": [
-    {
-      "title": "VRChat、生成AIアバター停止とワールドAIラベル追加へ",
-      "source": "電ファミニコゲーマー",
-      "url": "https://news.denfaminicogamer.jp/news/261212a"
-    },
-    {
-      "title": "「超かぐや姫！」コラボアイテム第2弾がVRChat公式ストアで販売開始",
-      "source": "PR TIMES",
-      "published_at": "2026-12-12T10:00:00+09:00",
-      "url": "https://prtimes.jp/main/html/rd/p/000000118.000062459.html"
-    },
-    {
-      "title": "『超かぐや姫！』VRツクヨミワールド正式オープン",
-      "source": "KAI-YOU",
-      "published_at": "2026-12-11T21:30:00+09:00",
-      "url": "https://kai-you.net/article/97415"
-    },
-    {
-      "title": "VRChat向けアバターをPCで表示するソフト公開",
-      "source": "MoguLive",
-      "published_at": "2026-12-11T17:30:00+09:00",
-      "url": "https://www.moguravr.com/vrc-avatar-viewer/"
-    },
-    {
-      "title": "衣装フィッティングツール「YM Tailor」リリース",
-      "source": "メタカル最前線",
-      "published_at": "2026-12-11T17:00:00+09:00",
-      "url": "https://metacul-frontier.com/?p=41698"
-    },
-    {
-      "title": "VRChat映像を立体表示する「Vマド mini」公開",
-      "source": "MoguLive",
-      "published_at": "2026-12-11T16:00:00+09:00",
-      "url": "https://www.moguravr.com/vmado-mini-vrchat-elf-mn1/"
-    },
-    {
-      "title": "VRChat大晦日にbbno$とIronmouseが出演",
-      "source": "VRChat公式",
-      "published_at": "2026-12-11T02:27:45+09:00",
-      "url": "https://steamcommunity.com/games/vrchat/announcements/detail/737064457493021218"
-    },
-    {
-      "title": "「ごちうさ」VRChat特別展示が12月21日無料公開",
-      "source": "MoguLive",
-      "published_at": "2026-12-10T19:00:00+09:00",
-      "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"
-    }
+    {"title": "VRChat、生成AIアバター販売停止とワールドAI表示へ", "source": "Yahoo!ニュース", "published_at": "2026-12-12T12:01:53+09:00", "url": "https://news.yahoo.co.jp/expert/articles/a92517b32822c7a985e503c5686ff453caa2fde5"},
+    {"title": "超かぐや姫のVRツクヨミワールドが12月12日オープン", "source": "PANORA", "url": "https://panora.tokyo/archives/166233"},
+    {"title": "bbno$とIronmouse、VRChatで年越しライブ開催", "source": "VRChat公式（Steam）", "published_at": "2026-12-11T02:27:45+09:00", "url": "https://steamcommunity.com/games/vrchat/announcements/detail/737064457493021218"},
+    {"title": "ごちうさVRChat特別展示、12月21日から無料公開", "source": "MoguLive", "published_at": "2026-12-10T19:00:00+09:00", "url": "https://www.moguravr.com/gochiusa-vr-kigumi-town/"}
   ]
 }
