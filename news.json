@@ -1,1 +1,37 @@
-{"items":[{"published_at":"2026-12-13T16:58:37+09:00","source":"V/WIRE","title":"VRC音楽祭2026、出演者を11組まで発表 12月27日配信","url":"https://vtuberwire.com/articles/15090/"},{"published_at":"2026-12-12T12:01:53+09:00","source":"Yahoo!ニュース","title":"VRChat、生成AIアバター販売停止とワールドAI利用表示へ","url":"https://news.yahoo.co.jp/expert/articles/a92517b32822c7a985e503c5686ff453caa2fde5"},{"source":"PANORA","title":"VRChat公式ストアに「超かぐや姫！」コラボ第2弾登場","url":"https://panora.tokyo/archives/166564"}],"updated_at":"2026-12-14T05:02:09+09:00","version":1,"widget_icon":"雨","widget_news":"・VRC音楽祭2026、出演者を11組まで発表 12月27日配信\n・生成AIアバター販売停止、ワールドにAI表示\n・VRChat公式ストアに「超かぐや姫！」コラボ第2弾","widget_news_short":"・VRC音楽祭2026出演者11組発表\n・生成AIアバター販売停止へ\n・超かぐや姫コラボ第2弾発売","widget_rain":"14時ごろやむ","widget_rain2":"明日90% 明後日4% 05:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:16","widget_weather":"2.0°C 小雨 由利本荘\n最高4° 最低1° 雨100%\n風←東2.3m/s 体感-1°","widget_weekly":"週間降水確率\n火90% 水4% 木85%\n金100% 土41% 日75%\n月73%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-14T11:02:42+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "2.0°C 小雨 由利本荘\n最高4° 最低1° 雨100%\n風←東1.7m/s 体感-1°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:16",
+  "widget_rain": "13時ごろやむ",
+  "widget_rain2": "明日96% 明後日2% 11:02時点",
+  "widget_weekly": "週間降水確率\n火96% 水2% 木90%\n金100% 土58% 日70%\n月71%",
+  "widget_news_short": "・だまこや5周年プレゼント企画\n・VRC音楽祭出演者11組発表\n・生成AIアバター販売停止へ\n・超かぐや姫コラボ第2弾発売",
+  "widget_news": "・だまこや5周年プレゼント企画14〜22日\n・VRC音楽祭2026出演者11組、27日配信\n・生成AIアバター販売停止、ワールドにAI表示\n・VRChat公式ストアに「超かぐや姫！」コラボ第2弾",
+  "items": [
+    {
+      "title": "VRChatショップだまこや、5周年記念プレゼント企画を14〜22日に開催",
+      "source": "VRC Free Watch",
+      "url": "https://freevrc.com/guides/ai-avatar-policy-tsukuyomi-booth-2026-12-14?lang=ja"
+    },
+    {
+      "title": "VRC音楽祭2026、出演者を11組まで発表 12月27日配信",
+      "source": "V/WIRE",
+      "published_at": "2026-12-13T16:58:37+09:00",
+      "url": "https://vtuberwire.com/articles/15090/"
+    },
+    {
+      "title": "VRChat、生成AIアバター販売停止とワールドAI利用表示へ",
+      "source": "Yahoo!ニュース",
+      "published_at": "2026-12-12T12:01:53+09:00",
+      "url": "https://news.yahoo.co.jp/expert/articles/a92517b32822c7a985e503c5686ff453caa2fde5"
+    },
+    {
+      "title": "VRChat公式ストアに「超かぐや姫！」コラボ第2弾登場",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/166564"
+    }
+  ]
+}
