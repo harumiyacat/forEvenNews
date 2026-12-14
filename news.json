@@ -1,60 +1,31 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T03:02:11+09:00",
+  "updated_at": "2026-12-15T05:02:22+09:00",
   "widget_icon": "晴れときどきくもり",
-  "widget_weather": "0.1°C 晴れ時々くもり 由利本荘\n最高4° 最低-2° 雨100%\n風↙東北東2m/s 体感-4°",
+  "widget_weather": "-0.9°C 晴れ 由利本荘\n最高5° 最低-1° 雨100%\n風←東1.6m/s 体感-5°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:17",
   "widget_rain": "24時間降らない",
-  "widget_rain2": "明日0% 明後日99% 03:02時点",
+  "widget_rain2": "明日0% 明後日99% 05:02時点",
   "widget_weekly": "週間降水確率\n水0% 木99% 金100%\n土73% 日55% 月55%\n火31%",
-  "widget_news_short": "・きゃらけっと決選投票開始\n・生成AIアバター販売停止\n・だまこや5周年プレゼント企画\n・VketReal企業ブース公開\n・Vket出展企業第1弾公表",
-  "widget_news": "・きゃらけっとグランプリ決選投票が開始\n・生成AIアバター販売停止、AI申告制に\n・だまこや5周年プレゼント企画、22日まで\n・VketReal 2026 Winter企業ブース公開\n・Vket 2026 Winter出展企業第1弾公表",
+  "widget_news_short": "・だまこや5周年プレゼント企画\n・Booth週間TOP30発表\n・ツクヨミがVRChatにオープン",
+  "widget_news": "・だまこや5周年、プレゼント企画を開催\n・VRChat新作人気急上昇、Booth週間TOP30\n・『超かぐや姫！』ツクヨミがVRChatにオープン",
   "items": [
     {
-      "title": "きゃらけっとグランプリ決選投票開始、ファイナリスト3組決定",
-      "source": "PR TIMES",
-      "published_at": "2026-12-14T17:00:00+09:00",
-      "url": "https://news.infoseek.co.jp/article/prtimes_000000539_000034617/"
-    },
-    {
-      "title": "VRChat、生成AIアバター取り扱い停止、ワールドAI申告制に",
-      "source": "MoguLive",
-      "published_at": "2026-12-14T15:00:00+09:00",
-      "url": "https://www.moguravr.com/vrchat-generative-ai-avatar-marketplace-bbno/"
-    },
-    {
-      "title": "だまこや5周年プレゼント企画、12月22日まで開催",
+      "title": "だまこや、VRChat向けショップ5周年でプレゼント企画",
       "source": "MoguLive",
       "published_at": "2026-12-14T12:00:00+09:00",
       "url": "https://www.moguravr.com/damakoya-vrchat-5th-anniversary-campaign/"
     },
     {
-      "title": "VketReal 2026 Winter企業ブース情報公開",
-      "source": "VR Inside",
-      "published_at": "2026-12-14T07:07:29+09:00",
-      "url": "http://home.kingsoft.jp/news/app/vrinside/233690.html"
-    },
-    {
-      "title": "Vket 2026 Winter出展企業第1弾公表",
-      "source": "StartHome",
-      "published_at": "2026-12-14T01:01:59+09:00",
-      "url": "https://home.kingsoft.jp/news/app/vrinside/233630.html"
-    },
-    {
-      "title": "BOOTH週間TOP30、無料冬服SNOWFLAREが首位",
+      "title": "VRChat新作人気急上昇スナップショット、Booth週間TOP30",
       "source": "VRCFinder",
       "url": "https://vrcfinder.net/ja/blog/weekly-report/rising-snapshot-2026w51/"
     },
     {
-      "title": "「超かぐや姫！」コラボアイテム第2弾が公式ストアに",
-      "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-13/a/1ujsdmw"
-    },
-    {
-      "title": "ネオ日置で12月15日に移住トークイベント開催",
-      "source": "ひおきと",
-      "url": "https://hiokito.jp/tag/VRChat"
+      "title": "『超かぐや姫！』の仮想空間「ツクヨミ」がVRChatにオープン",
+      "source": "AppBank",
+      "url": "https://www.appbank.net/2026/12/13/iphone-news/3201443.php"
     }
   ]
 }
