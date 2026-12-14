@@ -1,20 +1,21 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T11:02:42+09:00",
-  "widget_icon": "雨",
-  "widget_weather": "2.0°C 小雨 由利本荘\n最高4° 最低1° 雨100%\n風←東1.7m/s 体感-1°",
+  "updated_at": "2026-12-14T13:02:49+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "3.3°C 晴れときどきくもり 由利本荘\n最高4° 最低1° 雨100%\n風↙北東1.4m/s 体感0°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:16",
-  "widget_rain": "13時ごろやむ",
-  "widget_rain2": "明日96% 明後日2% 11:02時点",
-  "widget_weekly": "週間降水確率\n火96% 水2% 木90%\n金100% 土58% 日70%\n月71%",
-  "widget_news_short": "・だまこや5周年プレゼント企画\n・VRC音楽祭出演者11組発表\n・生成AIアバター販売停止へ\n・超かぐや姫コラボ第2弾発売",
-  "widget_news": "・だまこや5周年プレゼント企画14〜22日\n・VRC音楽祭2026出演者11組、27日配信\n・生成AIアバター販売停止、ワールドにAI表示\n・VRChat公式ストアに「超かぐや姫！」コラボ第2弾",
+  "widget_rain": "24時間降らない",
+  "widget_rain2": "明日96% 明後日0% 13:02時点",
+  "widget_weekly": "週間降水確率\n火96% 水0% 木95%\n金100% 土69% 日70%\n月71%",
+  "widget_news_short": "・だまこや5周年プレゼント企画\n・VRC音楽祭出演者11組発表\n・映えるワールド「湯けむり温泉」\n・モチコンタクツ発売800円\n・超かぐや姫コラボ第2弾発売",
+  "widget_news": "・だまこや5周年プレゼント企画14〜22日\n・VRC音楽祭2026出演者11組、27日配信\n・映えるVRChatワールド「湯けむり温泉」紹介\n・MochiContacts発売、17日まで800円\n・VRChat公式ストアに「超かぐや姫！」コラボ第2弾",
   "items": [
     {
-      "title": "VRChatショップだまこや、5周年記念プレゼント企画を14〜22日に開催",
-      "source": "VRC Free Watch",
-      "url": "https://freevrc.com/guides/ai-avatar-policy-tsukuyomi-booth-2026-12-14?lang=ja"
+      "title": "VRChatショップだまこや、5周年プレゼント企画を14〜22日に開催",
+      "source": "MoguLive",
+      "published_at": "2026-12-14T12:00:00+09:00",
+      "url": "https://www.moguravr.com/damakoya-vrchat-5th-anniversary-campaign/"
     },
     {
       "title": "VRC音楽祭2026、出演者を11組まで発表 12月27日配信",
@@ -23,10 +24,15 @@
       "url": "https://vtuberwire.com/articles/15090/"
     },
     {
-      "title": "VRChat、生成AIアバター販売停止とワールドAI利用表示へ",
-      "source": "Yahoo!ニュース",
-      "published_at": "2026-12-12T12:01:53+09:00",
-      "url": "https://news.yahoo.co.jp/expert/articles/a92517b32822c7a985e503c5686ff453caa2fde5"
+      "title": "映えるVRChatワールド「湯けむり温泉」を紹介",
+      "source": "MoguLive",
+      "published_at": "2026-12-12T19:00:00+09:00",
+      "url": "https://www.moguravr.com/photogenic-vrchat-world-2026-1212/"
+    },
+    {
+      "title": "触れ合いギミック「MochiContacts」発売、17日まで800円",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/166577"
     },
     {
       "title": "VRChat公式ストアに「超かぐや姫！」コラボ第2弾登場",
