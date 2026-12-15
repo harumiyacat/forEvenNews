@@ -1,1 +1,55 @@
-{"items":[{"published_at":"2026-12-15T14:39:00+09:00","source":"キャラなた","title":"きゃらけっとグランプリ決選投票開催中","url":"https://natalie.mu/chara/news/702872"},{"published_at":"2026-12-15T12:00:35+09:00","source":"Real Sound","title":"『超かぐや姫！』VRツクヨミワールドを体験","url":"https://realsound.jp/tech/2026/12/post-2613090.html"},{"published_at":"2026-12-14T15:00:00+09:00","source":"MoguLive","title":"VRChat、生成AIアバターの取り扱いを停止、ワールドは申告制に","url":"https://www.moguravr.com/vrchat-generative-ai-avatar-marketplace-bbno/"},{"published_at":"2026-12-14T13:00:00+09:00","source":"MoguLive","title":"VRMアバターを可動フィギュアにできる「Click Joints Pro」公開","url":"https://www.moguravr.com/click-joints-pro-vroid-3dprint/"},{"published_at":"2026-12-14T12:00:00+09:00","source":"MoguLive","title":"だまこや、VRChat向けショップ5周年でプレゼント企画","url":"https://www.moguravr.com/damakoya-vrchat-5th-anniversary-campaign/"},{"source":"Vpick","title":"軽トラの荷台で眠るワールド「軽トラで寝る」、公開1日で2万回訪問","url":"https://vpick.jp/2026-12-14"},{"source":"VRCFinder","title":"VRChat新作人気急上昇スナップショット、Booth週間TOP30","url":"https://vrcfinder.net/ja/blog/weekly-report/rising-snapshot-2026w51/"}],"updated_at":"2026-12-15T17:02:52+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・きゃらけっとグランプリ決選投票開催中\n・『超かぐや姫！』VRツクヨミワールドを体験\n・VRChat、生成AIアバター取り扱いを停止\n・VRMを可動フィギュア化「Click Joints Pro」\n・だまこや5周年、プレゼント企画を開催","widget_news_short":"・きゃらけっと決選投票中\n・VRツクヨミワールド体験\n・生成AIアバター取り扱い停止\n・Click Joints公開\n・だまこや5周年プレゼント企画","widget_rain":"24時間降らない","widget_rain2":"明日0% 明後日100% 17:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:52","widget_weather":"1.5°C 晴れときどきくもり 由利本荘\n最高4° 最低-2° 雨100%\n風↙東北東1.5m/s 体感-2°","widget_weekly":"週間降水確率\n水0% 木100% 金100%\n土84% 日67% 月53%\n火34%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-15T19:02:17+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "0.8°C 晴れときどきくもり 由利本荘\n最高4° 最低-2° 雨100%\n風←東1.5m/s 体感-3°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:52",
+  "widget_rain": "24時間降らない",
+  "widget_rain2": "明日0% 明後日100% 19:02時点",
+  "widget_weekly": "週間降水確率\n水0% 木100% 金100%\n土84% 日67% 月53%\n火34%",
+  "widget_news_short": "・きゃらけっと決選投票中\n・VRツクヨミワールド体験\n・生成AIアバター取り扱い停止\n・Click Joints公開\n・だまこや5周年プレゼント企画",
+  "widget_news": "・きゃらけっとグランプリ決選投票開催中\n・『超かぐや姫！』VRツクヨミワールドを体験\n・VRChat、生成AIアバター取り扱いを停止\n・VRMを可動フィギュア化「Click Joints Pro」\n・だまこや5周年、プレゼント企画を開催",
+  "items": [
+    {
+      "title": "きゃらけっとグランプリ決選投票開催中",
+      "source": "キャラなた",
+      "published_at": "2026-12-15T14:39:00+09:00",
+      "url": "https://natalie.mu/chara/news/702872"
+    },
+    {
+      "title": "『超かぐや姫！』VRツクヨミワールドを体験",
+      "source": "Real Sound",
+      "published_at": "2026-12-15T12:00:35+09:00",
+      "url": "https://realsound.jp/tech/2026/12/post-2613090.html"
+    },
+    {
+      "title": "VRChat、生成AIアバターの取り扱いを停止、ワールドは申告制に",
+      "source": "MoguLive",
+      "published_at": "2026-12-14T15:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-generative-ai-avatar-marketplace-bbno/"
+    },
+    {
+      "title": "VRMアバターを可動フィギュアにできる「Click Joints Pro」公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-14T13:00:00+09:00",
+      "url": "https://www.moguravr.com/click-joints-pro-vroid-3dprint/"
+    },
+    {
+      "title": "だまこや、VRChat向けショップ5周年でプレゼント企画",
+      "source": "MoguLive",
+      "published_at": "2026-12-14T12:00:00+09:00",
+      "url": "https://www.moguravr.com/damakoya-vrchat-5th-anniversary-campaign/"
+    },
+    {
+      "title": "軽トラの荷台で眠るワールド「軽トラで寝る」、公開1日で2万回訪問",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-14"
+    },
+    {
+      "title": "VRChat新作人気急上昇スナップショット、Booth週間TOP30",
+      "source": "VRCFinder",
+      "url": "https://vrcfinder.net/ja/blog/weekly-report/rising-snapshot-2026w51/"
+    }
+  ]
+}
