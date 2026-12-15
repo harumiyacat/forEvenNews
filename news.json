@@ -1,16 +1,22 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T19:02:17+09:00",
+  "updated_at": "2026-12-15T21:02:47+09:00",
   "widget_icon": "晴れときどきくもり",
-  "widget_weather": "0.8°C 晴れときどきくもり 由利本荘\n最高4° 最低-2° 雨100%\n風←東1.5m/s 体感-3°",
+  "widget_weather": "-1.1°C 晴れときどきくもり 由利本荘\n最高4° 最低-2° 雨100%\n風←東1.6m/s 体感-5°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:52",
   "widget_rain": "24時間降らない",
-  "widget_rain2": "明日0% 明後日100% 19:02時点",
-  "widget_weekly": "週間降水確率\n水0% 木100% 金100%\n土84% 日67% 月53%\n火34%",
-  "widget_news_short": "・きゃらけっと決選投票中\n・VRツクヨミワールド体験\n・生成AIアバター取り扱い停止\n・Click Joints公開\n・だまこや5周年プレゼント企画",
-  "widget_news": "・きゃらけっとグランプリ決選投票開催中\n・『超かぐや姫！』VRツクヨミワールドを体験\n・VRChat、生成AIアバター取り扱いを停止\n・VRMを可動フィギュア化「Click Joints Pro」\n・だまこや5周年、プレゼント企画を開催",
+  "widget_rain2": "明日0% 明後日98% 21:02時点",
+  "widget_weekly": "週間降水確率\n水0% 木98% 金100%\n土93% 日50% 月43%\n火24%",
+  "widget_news_short": "・著名IPがVRChatに続々\n・きゃらけっと決選投票中\n・VRツクヨミワールド体験\n・新アバター『百鬼』発売\n・生成AIアバター取り扱い停止",
+  "widget_news": "・著名IPが続々とVRChatへ、ホロスターズENも\n・きゃらけっとグランプリ決選投票開催中\n・『超かぐや姫！』VRツクヨミワールドを体験\n・珍飯亭、新アバター『百鬼 / Mogi』発売\n・VRChat、生成AIアバター取り扱いを停止",
   "items": [
+    {
+      "title": "著名IPが続々とVRChatへ、ホロスターズENのボクシング対決も",
+      "source": "Real Sound",
+      "published_at": "2026-12-15T20:01:53+09:00",
+      "url": "https://news.yahoo.co.jp/articles/991f27bec564f473a5fdad7905c562ea7992b128"
+    },
     {
       "title": "きゃらけっとグランプリ決選投票開催中",
       "source": "キャラなた",
@@ -22,6 +28,12 @@
       "source": "Real Sound",
       "published_at": "2026-12-15T12:00:35+09:00",
       "url": "https://realsound.jp/tech/2026/12/post-2613090.html"
+    },
+    {
+      "title": "珍飯亭の新作アバター『百鬼 / Mogi』、12月15日発売",
+      "source": "メタカル最前線",
+      "published_at": "2026-12-14T18:00:00+09:00",
+      "url": "https://metacul-frontier.com/?p=41744"
     },
     {
       "title": "VRChat、生成AIアバターの取り扱いを停止、ワールドは申告制に",
