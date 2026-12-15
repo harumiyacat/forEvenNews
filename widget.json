@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-2.1°C 晴れ 由利本荘\n最高7° 最低-2° 雨0%\n風←東南東2.4m/s 体感-6°",
+  "widget_weather": "-1.4°C 晴れときどきくもり 由利本荘\n最高7° 最低-2° 雨0%\n風←東南東2.5m/s 体感-6°",
   "widget_sun_time": "16:17",
   "widget_rain": "24時間降らない",
-  "widget_rain2": "明日100% 明後日100% 05:01時点",
+  "widget_rain2": "明日100% 明後日100% 07:02時点",
   "widget_weekly": "週間降水確率\n木100% 金100% 土77%\n日58% 月57% 火24%\n水21%",
-  "widget_news_short": "・Quest単体で指トラ対応\n・著名IP続々VRChatへ\n・ヨコスカでVR演劇開催\n・生成AIアバター停止\n・可動フィギュア化アドオン",
-  "widget_news": "・Quest単体でVRChat指トラッキング対応\n・著名IPが続々VRChatへ、超かぐや姫！など\n・メタバースヨコスカでVRイマーシブシアター開催\n・VRChat、生成AIアバター停止・AI申告制に\n・VRMアバター可動フィギュア化アドオン公開",
-  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAB40lEQVR42u2YLbKDMBCAEQhEJbICieAICERlJaLH4AAIboFAIiIRCAQCwRE4QA+AqEBUILZDIDzekL4Jge2b6WRVm2S/WZLsXzRNiZIvkltR3I5mXgEArgdDswGaHQytBmiloF8PdVPiiUI9krpCzB6g98Wg/rBWhJoO6itqNIxGHCZAKgAlwKOeSoDyxGMCEYB6PZeq2TbXTug9kU3131Dllm1avpE5K7T6+yV6u5E5U8/svxMkVVVVSeCwkfNm5kRtxt9meIdZ7qE5jjabmZrmt9DQ4zbCDn5JFxr0MjTQ+ludVR+/3WlgJc24CWddMg5cOuBId9kTmy494zxqQuoH+9fvoDqTnc94Chpu/JxsdWSZxrSfufUzZuXTvhqS0HDUjzjxCiCUY5odj8monbnD0Hw9ke8wlfrR01pPWPS07lJHT+2JeVMxnZK5AAHV5CYgl04FInVdVk0S0bSR0DvPX0u9IKFpJmJaGacmvC3csJzzZ82H1nNuLRdq6/q1WDq3zaDkj+Q4QO2lVvEZKMrnoxwUzpX6yOVHcVOcgIIS+lCCNE46QUl8OCn68GICo+zBKNAwSkmMohejPMdoJDBaHpTmDKWNRGl4UVpzlEcE9dqjoB956kR5lEV5Plai5D/lBeJR44rOaJHmAAAAAElFTkSuQmCC",
+  "widget_news_short": "・AddCon+指トラ対応\n・著名IPがVRChatへ続々\n・超かぐや姫！コラボ第2弾\n・きゃらけっと決選投票中\n・ヨコスカでVR没入型演劇",
+  "widget_news": "・AddCon+、Quest単体で指トラッキング対応\n・著名IPが続々VRChatへ、超かぐや姫！など\n・『超かぐや姫！』コラボアイテム第2弾発売\n・きゃらけっとグランプリ決選投票開催中\n・メタバースヨコスカでVR没入型演劇を上演",
+  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADWUlEQVR42u2XK3DqQBSGj4hAICIQEQhEREVFBAKBqEBUIBCIKxAREYgKRAUCwUxFBaICUVGBqIiIQCCuqKhAICoqEAhEBAKBQEQgIk6HfUASQtglnSvu5Dd57ObLPs5rATL9U5Wdz67yy8yih4iDX4Y+IiJufxna30Mxg6ZR/t1bNpKgBWc3r0tC3xHRb56Haot9B10OujfLILW5f56FmYgdOegSw1TFRtxWIkxsyEEbfoQKlYYaZU5l/bbJqEZMm8OYeen9Z9QufVKrLbN+y5r8a5mcau2JDzM6ts0bGfjqaialfucA2hs8yikBWNczAYyulYP8BEPa3gMYPTOXyrWmGFHQJ67UBE+0K6dkttno7KZeKveoS+Ai1dxBpXu0YNaqPOE17hnRA2Vqhxcd8mKZCjo78aox+k5dOq0WH/tETQVAJeOyg823I11+bGWPb7INUCU36U3IOZpOBVrkqqeGfh6hDTDJtXTaq2AOp67rfjuPhgi0e/RHFerk5sTW7yb+8deLzmWrVQZb2nlWAbgld71wj9LfiIetJBed2P4yZEEt79RxbamQ9Ua+eYpdnqBmmkzwi7pl5xBVZqOn18maP37n5S1szDJJnTGWFoNUx+zNWAJaYttGTaBA44vfC6xyxaUd2hLUe2o988ASe7VwJJtyC5TIVDtEXJOyQac/iJZQeVoG9IVwmuOvLIDywn+mKzggH58W6Qb52UYkdNM6xADI3bA3q3PTHMbO4Cwz6E7Uvp5j+uqk5VWUiebBf2tOfCTY64vY6iVmgddgfKFMlvS82O4vpEkVM3peh2gf3HXmCbnMd5ID4S7MXBy8/DO2u8mbh0npax5k5ubH0BE/0kNISKyx6n6g/ZnHY9tx49d0GKjgEoaqdxp8JiXqSF9k32va2YkxWUKeRcuSjwSHuXEtFVRWcq6FiiKyS9tCUsWlBvfzj0gxSXq+JIXyIi8aSNeRAPTm4ulGDSf4uQCUlil3QstP4pgrEvwl9lQYqhDvmghBp6LTB+r3VZHqTnijyAkHcX25aiouxU+sOZrddy/J2GKHGb9YSdw8nHbc8+K5HFuCGfUVxWWLpmllJMz8kKh/HjwhpD+QOmNog81F5M42QFZGq9dPULt27cE6U6ZMmTL9T/oBTo99oGW7c2wAAAAASUVORK5CYII=",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-16T05:01:32+09:00"
+  "updated_at": "2026-12-16T07:02:59+09:00"
 }
