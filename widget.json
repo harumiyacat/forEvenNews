@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-2.1°C 晴れときどきくもり 由利本荘\n最高4° 最低-2° 雨100%\n風←東1.9m/s 体感-6°",
-  "widget_sun_time": "6:52",
+  "widget_weather": "-2.5°C 晴れときどきくもり 由利本荘\n最高6° 最低-3° 雨0%\n風←東2.0m/s 体感-7°",
+  "widget_sun_time": "16:17",
   "widget_rain": "24時間降らない",
-  "widget_rain2": "明日0% 明後日98% 23:02時点",
-  "widget_weekly": "週間降水確率\n水0% 木98% 金100%\n土93% 日50% 月43%\n火24%",
-  "widget_news_short": "・AddCon+指トラ対応\n・きゃらけっと決選投票中\n・VRツクヨミワールド体験\n・生成AIアバター取り扱い停止\n・Click Joints公開",
-  "widget_news": "・AddCon+、Quest単体で指トラッキング対応\n・きゃらけっとグランプリ決選投票開催中\n・『超かぐや姫！』VRツクヨミワールドを体験\n・VRChat、生成AIアバター取り扱いを停止\n・Click Joints Pro公開",
+  "widget_rain2": "明日100% 明後日100% 01:01時点",
+  "widget_weekly": "週間降水確率\n木100% 金100% 土77%\n日58% 月57% 火24%\n水21%",
+  "widget_news_short": "・AddCon+指トラ対応\n・きゃらけっと決選投票中\n・VRツクヨミワールド体験\n・新作アバター『百鬼』発売\n・生成AIアバター取り扱い停止",
+  "widget_news": "・AddCon+、Quest単体で指トラッキング対応\n・きゃらけっとグランプリ決選投票開催中\n・『超かぐや姫！』VRツクヨミワールドを体験\n・珍飯亭の新作アバター『百鬼 / Mogi』発売\n・VRChat、生成AIアバター取り扱いを停止",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADWUlEQVR42u2XK3DqQBSGj4hAICIQEQhEREVFBAKBqEBUIBCIKxAREYgKRAUCwUxFBaICUVGBqIiIQCCuqKhAICoqEAhEBAKBQEQgIk6HfUASQtglnSvu5Dd57ObLPs5rATL9U5Wdz67yy8yih4iDX4Y+IiJufxna30Mxg6ZR/t1bNpKgBWc3r0tC3xHRb56Haot9B10OujfLILW5f56FmYgdOegSw1TFRtxWIkxsyEEbfoQKlYYaZU5l/bbJqEZMm8OYeen9Z9QufVKrLbN+y5r8a5mcau2JDzM6ts0bGfjqaialfucA2hs8yikBWNczAYyulYP8BEPa3gMYPTOXyrWmGFHQJ67UBE+0K6dkttno7KZeKveoS+Ai1dxBpXu0YNaqPOE17hnRA2Vqhxcd8mKZCjo78aox+k5dOq0WH/tETQVAJeOyg823I11+bGWPb7INUCU36U3IOZpOBVrkqqeGfh6hDTDJtXTaq2AOp67rfjuPhgi0e/RHFerk5sTW7yb+8deLzmWrVQZb2nlWAbgld71wj9LfiIetJBed2P4yZEEt79RxbamQ9Ua+eYpdnqBmmkzwi7pl5xBVZqOn18maP37n5S1szDJJnTGWFoNUx+zNWAJaYttGTaBA44vfC6xyxaUd2hLUe2o988ASe7VwJJtyC5TIVDtEXJOyQac/iJZQeVoG9IVwmuOvLIDywn+mKzggH58W6Qb52UYkdNM6xADI3bA3q3PTHMbO4Cwz6E7Uvp5j+uqk5VWUiebBf2tOfCTY64vY6iVmgddgfKFMlvS82O4vpEkVM3peh2gf3HXmCbnMd5ID4S7MXBy8/DO2u8mbh0npax5k5ubH0BE/0kNISKyx6n6g/ZnHY9tx49d0GKjgEoaqdxp8JiXqSF9k32va2YkxWUKeRcuSjwSHuXEtFVRWcq6FiiKyS9tCUsWlBvfzj0gxSXq+JIXyIi8aSNeRAPTm4ulGDSf4uQCUlil3QstP4pgrEvwl9lQYqhDvmghBp6LTB+r3VZHqTnijyAkHcX25aiouxU+sOZrddy/J2GKHGb9YSdw8nHbc8+K5HFuCGfUVxWWLpmllJMz8kKh/HjwhpD+QOmNog81F5M42QFZGq9dPULt27cE6U6ZMmTL9T/oBTo99oGW7c2wAAAAASUVORK5CYII=",
-  "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
+  "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-15T23:02:42+09:00"
+  "updated_at": "2026-12-16T01:01:59+09:00"
 }
