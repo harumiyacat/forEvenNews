@@ -1,1 +1,49 @@
-{"items":[{"source":"PANORA","title":"Ironmouse、VRChat年越しライブに出演決定","url":"https://panora.tokyo/archives/166878"},{"published_at":"2026-12-15T22:43:34+09:00","source":"PANORA","title":"Shiftall、Quest単体で指トラ対応アプリ公開","url":"https://panora.tokyo/archives/166838"},{"published_at":"2026-12-15T20:00:25+09:00","source":"Real Sound","title":"著名IPが続々とVRChatに上陸する現在","url":"https://realsound.jp/tech/2026/12/post-2614554.html"},{"published_at":"2026-12-15T18:00:00+09:00","source":"メタカル最前線","title":"OVR、Space Orientと日本語UIに対応","url":"https://metacul-frontier.com/?p=41911"},{"published_at":"2026-12-15T11:00:00+09:00","source":"MoguLive","title":"横須賀市、VRChatでイマーシブ演劇を開催","url":"https://www.moguravr.com/yokosuka-metaverse-vr-immersive-theater-bloom-rebel/"}],"updated_at":"2026-12-16T19:02:25+09:00","version":1,"widget_icon":"晴れ","widget_news":"・Ironmouse、VRChat年越しライブ出演\n・Shiftall、Quest単体で指トラ対応\n・著名IPが続々とVRChatに上陸\n・OVR、Space Orientと日本語UI対応\n・横須賀市、VRChatでイマーシブ演劇開催","widget_news_short":"・Ironmouse年越し出演\n・Quest単体で指トラ対応\n・著名IPがVRChatに続々\n・OVR日本語UI対応\n・横須賀市がVR演劇開催","widget_rain":"明日9時ごろから","widget_rain2":"明日100% 明後日100% 19:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:53","widget_weather":"1.9°C 晴れ 由利本荘\n最高7° 最低-2° 雨0%\n風←東2.2m/s 体感-2°","widget_weekly":"週間降水確率\n木100% 金100% 土78%\n日83% 月84% 火39%\n水21%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-16T21:02:43+09:00",
+  "widget_icon": "晴れ",
+  "widget_weather": "0.2°C 晴れ 由利本荘\n最高7° 最低-2° 雨0%\n風←東南東2.4m/s 体感-4°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:53",
+  "widget_rain": "明日9時ごろから",
+  "widget_rain2": "明日100% 明後日100% 21:02時点",
+  "widget_weekly": "週間降水確率\n木100% 金100% 土96%\n日58% 月73% 火47%\n水16%",
+  "widget_news_short": "・Ironmouse年越し出演\n・Quest単体で指トラ対応\n・著名IPがVRChatに続々\n・OVR日本語UI対応\n・きゃらけっと決選投票開始",
+  "widget_news": "・Ironmouse、VRChat年越しライブ出演\n・Shiftall、Quest単体で指トラ対応\n・著名IPが続々とVRChatに上陸\n・OVR、Space Orientと日本語UI対応\n・きゃらけっとグランプリ決選投票開始",
+  "items": [
+    {
+      "title": "Ironmouse、VRChat年越しライブに出演決定",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/166878"
+    },
+    {
+      "title": "Shiftall、Quest単体で指トラ対応アプリ公開",
+      "source": "PANORA",
+      "published_at": "2026-12-15T22:43:34+09:00",
+      "url": "https://panora.tokyo/archives/166838"
+    },
+    {
+      "title": "著名IPが続々とVRChatに上陸する現在",
+      "source": "Real Sound",
+      "published_at": "2026-12-15T20:00:25+09:00",
+      "url": "https://realsound.jp/tech/2026/12/post-2614554.html"
+    },
+    {
+      "title": "OVR、Space Orientと日本語UIに対応",
+      "source": "メタカル最前線",
+      "published_at": "2026-12-15T18:00:00+09:00",
+      "url": "https://metacul-frontier.com/?p=41911"
+    },
+    {
+      "title": "きゃらけっとグランプリ決選投票が開始",
+      "source": "AppBank",
+      "url": "https://www.appbank.net/2026/12/15/iphone-news/3202338.php"
+    },
+    {
+      "title": "横須賀市、VRChatでイマーシブ演劇を開催",
+      "source": "MoguLive",
+      "published_at": "2026-12-15T11:00:00+09:00",
+      "url": "https://www.moguravr.com/yokosuka-metaverse-vr-immersive-theater-bloom-rebel/"
+    }
+  ]
+}
