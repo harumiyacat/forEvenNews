@@ -1,13 +1,13 @@
 {
-  "widget_weather": "3.4°C 晴れ 由利本荘\n最高7° 最低-2° 雨0%\n風↙東北東1.8m/s 体感0°",
+  "widget_weather": "1.9°C 晴れ 由利本荘\n最高7° 最低-2° 雨0%\n風←東2.2m/s 体感-2°",
   "widget_sun_time": "6:53",
   "widget_rain": "明日9時ごろから",
-  "widget_rain2": "明日100% 明後日100% 17:03時点",
+  "widget_rain2": "明日100% 明後日100% 19:02時点",
   "widget_weekly": "週間降水確率\n木100% 金100% 土78%\n日83% 月84% 火39%\n水21%",
-  "widget_news_short": "・Ironmouse年越し出演\n・著名IPが続々VRChatへ\n・きゃらけっと決選投票開始\n・横須賀VRイマーシブ演劇",
-  "widget_news": "・Ironmouse、VRChat年越しライブ出演決定\n・著名IPが続々VRChatへ 超かぐや姫！など\n・きゃらけっとグランプリ決選投票が開始\n・横須賀市がVRChatでイマーシブ演劇を開催",
+  "widget_news_short": "・Ironmouse年越し出演\n・Quest単体で指トラ対応\n・著名IPがVRChatに続々\n・OVR日本語UI対応\n・横須賀市がVR演劇開催",
+  "widget_news": "・Ironmouse、VRChat年越しライブ出演\n・Shiftall、Quest単体で指トラ対応\n・著名IPが続々とVRChatに上陸\n・OVR、Space Orientと日本語UI対応\n・横須賀市、VRChatでイマーシブ演劇開催",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAB40lEQVR42u2YLbKDMBCAEQhEJbICieAICERlJaLH4AAIboFAIiIRCAQCwRE4QA+AqEBUILZDIDzekL4Jge2b6WRVm2S/WZLsXzRNiZIvkltR3I5mXgEArgdDswGaHQytBmiloF8PdVPiiUI9krpCzB6g98Wg/rBWhJoO6itqNIxGHCZAKgAlwKOeSoDyxGMCEYB6PZeq2TbXTug9kU3131Dllm1avpE5K7T6+yV6u5E5U8/svxMkVVVVSeCwkfNm5kRtxt9meIdZ7qE5jjabmZrmt9DQ4zbCDn5JFxr0MjTQ+ludVR+/3WlgJc24CWddMg5cOuBId9kTmy494zxqQuoH+9fvoDqTnc94Chpu/JxsdWSZxrSfufUzZuXTvhqS0HDUjzjxCiCUY5odj8monbnD0Hw9ke8wlfrR01pPWPS07lJHT+2JeVMxnZK5AAHV5CYgl04FInVdVk0S0bSR0DvPX0u9IKFpJmJaGacmvC3csJzzZ82H1nNuLRdq6/q1WDq3zaDkj+Q4QO2lVvEZKMrnoxwUzpX6yOVHcVOcgIIS+lCCNE46QUl8OCn68GICo+zBKNAwSkmMohejPMdoJDBaHpTmDKWNRGl4UVpzlEcE9dqjoB956kR5lEV5Plai5D/lBeJR44rOaJHmAAAAAElFTkSuQmCC",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-16T17:03:52+09:00"
+  "updated_at": "2026-12-16T19:02:25+09:00"
 }
