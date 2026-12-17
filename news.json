@@ -1,22 +1,49 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T09:01:32+09:00",
-  "widget_icon": "晴れときどきくもり",
-  "widget_weather": "5.6°C 晴れときどきくもり 由利本荘\n最高12° 最低1° 雨100%\n風↖東南東3.5m/s 体感2°",
+  "updated_at": "2026-12-17T11:03:24+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "5.2°C 小雨 由利本荘\n最高13° 最低1° 雨100%\n風←東南東3.6m/s 体感2°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:17",
-  "widget_rain": "10時ごろから",
-  "widget_rain2": "明日100% 明後日98% 09:01時点",
+  "widget_rain": "13時ごろやむ",
+  "widget_rain2": "明日100% 明後日98% 11:03時点",
   "widget_weekly": "週間降水確率\n金100% 土98% 日78%\n月33% 火37% 水10%\n木38%",
-  "widget_news_short": "・Ironmouse年越し出演\n・Sobaベータ開始解説\n・Quest単体で指トラ対応\n・超かぐや姫！年間大賞\n・OVR大型アップデート",
-  "widget_news": "・Ironmouse、VRChat年越しライブ出演\n・VRChat「Soba」ベータ開始を解説\n・AddCon+、Quest単体で指トラ対応\n・「超かぐや姫！」ネット流行語年間大賞\n・OVR大型更新、日本語とSpaceOrient",
+  "widget_news_short": "・Sobaベータ開始\n・Ironmouse年越し出演\n・超かぐや姫コラボ第2弾\n・AddCon+単体指トラ対応\n・IPがVRChatに続々上陸",
+  "widget_news": "・VRChat新基盤Soba、クローズドベータ開始\n・Ironmouse、VRChat年越し出演\n・超かぐや姫！VRChatコラボ第2弾発売\n・AddCon+公開、Quest単体指トラ対応\n・著名IPが続々VRChatに上陸、ごちうさなど",
   "items": [
-    {"title": "Ironmouse、VRChat年越しライブに出演決定", "source": "PANORA", "url": "https://panora.tokyo/archives/166878"},
-    {"title": "VRChat「Soba」ベータ開始、Udon併存の新基盤", "source": "キセノンテンター", "published_at": "2026-12-16T12:00:00+09:00", "url": "https://xenontenter.com/vrchat-soba-closed-beta/"},
-    {"title": "AddCon+専用アプリ公開、Quest単体で指トラ対応", "source": "Shiftall", "url": "https://ja.shiftall.net/news/20261215"},
-    {"title": "「超かぐや姫！」がネット流行語100年間大賞に", "source": "映画ナタリー", "published_at": "2026-12-15T21:30:12+09:00", "url": "https://news.yahoo.co.jp/articles/eccb0910dc16d2dc17ad3f5c89588721534020a8"},
-    {"title": "OVR大型アップデート、日本語UIとSpace Orient", "source": "メタカル最前線", "published_at": "2026-12-15T00:00:00+09:00", "url": "https://metacul-frontier.com/?p=41911"},
-    {"title": "著名IPが続々V上陸するVRChatの現在", "source": "リアルサウンド", "url": "https://news.yahoo.co.jp/articles/991f27bec564f473a5fdad7905c562ea7992b128"},
-    {"title": "メタバースヨコスカでVR没入型演劇を上演へ", "source": "Vpick", "url": "https://vpick.jp/2026-12-15"}
+    {
+      "title": "VRChat新スクリプト基盤「Soba」クローズドベータ開始",
+      "source": "キセノンテンター",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "url": "https://xenontenter.com/vrchat-soba-closed-beta/"
+    },
+    {
+      "title": "Ironmouse、VRChat年越しライブに出演決定",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/166878"
+    },
+    {
+      "title": "『超かぐや姫！』VRChatコラボアイテム第2弾発売",
+      "source": "StartHome",
+      "published_at": "2026-12-16T09:09:43+09:00",
+      "url": "http://home.kingsoft.jp/news/ent/nijimen/683764.html"
+    },
+    {
+      "title": "AddCon+専用アプリ公開、Quest単体で指トラッキング対応",
+      "source": "PANORA",
+      "published_at": "2026-12-15T22:43:34+09:00",
+      "url": "https://panora.tokyo/archives/166838"
+    },
+    {
+      "title": "著名IPが続々VRChatに上陸、ごちうさや超かぐや姫！",
+      "source": "Real Sound",
+      "published_at": "2026-12-15T20:00:25+09:00",
+      "url": "https://realsound.jp/tech/2026/12/post-2614554.html"
+    },
+    {
+      "title": "OVR大型更新、日本語UIとSpace Orient実装",
+      "source": "メタカル最前線",
+      "url": "https://metacul-frontier.com/?p=41911"
+    }
   ]
 }
