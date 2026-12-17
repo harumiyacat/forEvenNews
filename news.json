@@ -1,1 +1,49 @@
-{"items":[{"published_at":"2026-12-17T17:17:00+09:00","source":"eltha","title":"VketReal 2026 Winter、12月19日から新宿で開催","url":"https://beauty.oricon.co.jp/pressrelease/3140091/"},{"published_at":"2026-12-17T17:00:00+09:00","source":"MANTANWEB","title":"バーチャルピューロランドに涼宮ハルヒワールド、1月下旬公開へ","url":"https://mantan-web.jp/prtimes/article/20261217prt00m200001066a.html"},{"published_at":"2026-12-17T13:03:22+09:00","source":"VRChat NEWS","title":"Modular Avatar 1.20.0公開、顔トラッキング設定を統合可能に","url":"https://bsky.app/profile/vrchatnews.bsky.social/post/3n4tlwjv5cc2i"},{"source":"PANORA","title":"2026年VR流行語大賞、12月27日まで投稿募集","url":"https://panora.tokyo/archives/167088"},{"source":"PANORA","title":"Ironmouse、VRChat年越しライブに出演決定","url":"https://panora.tokyo/archives/166878"},{"published_at":"2026-12-16T07:35:16+09:00","source":"V/WIRE","title":"VRChat、ワールド公開に生成AI使用申告が必要に","url":"https://vtuberwire.com/articles/15855/"},{"published_at":"2026-12-15T20:00:25+09:00","source":"Real Sound","title":"著名IPが続々とV上陸するVRChatの現在を特集","url":"https://realsound.jp/tech/2026/12/post-2614554.html"}],"updated_at":"2026-12-17T19:02:46+09:00","version":1,"widget_icon":"雨","widget_news":"・VketReal、19日から新宿開催\n・バーチャルピューロに涼宮ハルヒワールド\n・Modular Avatar 1.20.0公開\n・2026年VR流行語大賞、投稿募集\n・Ironmouse、VRChat年越しライブ出演","widget_news_short":"・VketReal19日新宿開催\n・涼宮ハルヒワールド公開へ\n・ModularAvatar更新\n・VR流行語大賞を募集\n・Ironmouse年越し出演","widget_rain":"21時ごろやむ","widget_rain2":"明日100% 明後日92% 19:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:54","widget_weather":"7.1°C 小雨 由利本荘\n最高12° 最低1° 雨100%\n風↖東南東1.3m/s 体感6°","widget_weekly":"週間降水確率\n金100% 土92% 日63%\n月47% 火45% 水9%\n木38%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-17T21:04:02+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "11.8°C 晴れ 由利本荘\n最高12° 最低1° 雨100%\n風→西6.1m/s 体感8°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:54",
+  "widget_rain": "明日1時ごろから",
+  "widget_rain2": "明日100% 明後日94% 21:04時点",
+  "widget_weekly": "週間降水確率\n金100% 土94% 日55%\n月56% 火44% 水28%\n木52%",
+  "widget_news_short": "・涼宮ハルヒワールド公開へ\n・VketReal19日新宿開催\n・ModularAvatar更新\n・VR流行語大賞を募集\n・Ironmouse年越し出演",
+  "widget_news": "・バーチャルピューロに涼宮ハルヒワールド\n・VketReal、19日から新宿開催\n・Modular Avatar 1.20.0公開\n・2026年VR流行語大賞、投稿募集\n・Ironmouse、VRChat年越しライブ出演",
+  "items": [
+    {
+      "title": "涼宮ハルヒ公式VRChatワールド、バーチャルピューロランドに登場へ",
+      "source": "KAI-YOU",
+      "published_at": "2026-12-17T18:24:00+09:00",
+      "url": "https://kai-you.net/article/97478"
+    },
+    {
+      "title": "VketReal 2026 Winter、12月19日から新宿で開催",
+      "source": "eltha",
+      "published_at": "2026-12-17T17:17:00+09:00",
+      "url": "https://beauty.oricon.co.jp/pressrelease/3140091/"
+    },
+    {
+      "title": "Modular Avatar 1.20.0公開、顔トラッキング設定を統合可能に",
+      "source": "VRChat NEWS",
+      "published_at": "2026-12-17T13:03:22+09:00",
+      "url": "https://bsky.app/profile/vrchatnews.bsky.social/post/3n4tlwjv5cc2i"
+    },
+    {
+      "title": "2026年VR流行語大賞、12月27日まで投稿募集",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167088"
+    },
+    {
+      "title": "Ironmouse、VRChat年越しライブに出演決定",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/166878"
+    },
+    {
+      "title": "VRChat、ワールド公開に生成AI使用申告が必要に",
+      "source": "V/WIRE",
+      "published_at": "2026-12-16T07:35:16+09:00",
+      "url": "https://vtuberwire.com/articles/15855/"
+    }
+  ]
+}
