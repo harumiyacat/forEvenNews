@@ -1,25 +1,36 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T11:03:07+09:00",
+  "updated_at": "2026-12-18T13:03:10+09:00",
   "widget_icon": "雨",
-  "widget_weather": "7.2°C 小雨 由利本荘\n最高11° 最低4° 雨100%\n風→西北西8.4m/s 体感1°",
+  "widget_weather": "7.5°C 小雨 由利本荘\n最高11° 最低4° 雨100%\n風→西北西8.4m/s 体感1°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:18",
   "widget_rain": "15時ごろやむ",
-  "widget_rain2": "明日96% 明後日80% 11:03時点",
-  "widget_weekly": "週間降水確率\n土96% 日80% 月39%\n火38% 水21% 木68%\n金72%",
-  "widget_news_short": "・VRChat年内最後の開発更新、年越しと新機能予告\n・涼宮ハルヒワールド、2027年1月下旬公開へ",
-  "widget_news": "・VRChat年内最後の開発更新、年越しと新機能予告\n・涼宮ハルヒのVRChatワールド、2027年1月下旬公開へ",
+  "widget_rain2": "明日91% 明後日92% 13:03時点",
+  "widget_weekly": "週間降水確率\n土91% 日92% 月27%\n火41% 水19% 木68%\n金72%",
+  "widget_news_short": "・VRChat年内最後の開発更新\n・涼宮ハルヒワールド公開決定\n・VR流行語大賞の投稿募集開始\n・年越しにIronmouse出演",
+  "widget_news": "・VRChat年内最後の開発更新、新機能は1〜2月予定\n・涼宮ハルヒのVRChatワールド、来年1月下旬公開へ\n・2026年VR流行語大賞、12月27日まで投稿募集\n・bbno$の年越しライブにIronmouseが出演へ",
   "items": [
     {
-      "title": "VRChat年内最後の開発更新、年越しと新機能予告",
+      "title": "VRChat年内最後の開発更新、新機能は1〜2月予定",
       "source": "VRChat公式",
       "url": "https://ask.vrchat.com/t/developer-update-17-december-2026/49720"
     },
     {
-      "title": "涼宮ハルヒのVRChatワールド、2027年1月下旬公開へ",
+      "title": "涼宮ハルヒのVRChatワールド、来年1月下旬公開へ",
       "source": "MoguLive",
       "url": "https://www.moguravr.com/virtual-sanrio-puroland-suzumiya-haruhi-vrchat-world/"
+    },
+    {
+      "title": "2026年VR流行語大賞、12月27日まで投稿募集",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167088"
+    },
+    {
+      "title": "bbno$の年越しライブにIronmouseが出演へ",
+      "source": "MoguLive",
+      "published_at": "2026-12-17T17:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-nye27-bbnos-ironmouse-live/"
     }
   ]
 }
