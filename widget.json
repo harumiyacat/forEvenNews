@@ -1,13 +1,13 @@
 {
-  "widget_weather": "7.4°C 小雨 由利本荘\n最高11° 最低4° 雨100%\n風→西北西9.2m/s 体感1°",
+  "widget_weather": "7.2°C 小雨 由利本荘\n最高11° 最低4° 雨100%\n風→西北西8.4m/s 体感1°",
   "widget_sun_time": "16:18",
   "widget_rain": "15時ごろやむ",
-  "widget_rain2": "明日96% 明後日80% 09:03時点",
+  "widget_rain2": "明日96% 明後日80% 11:03時点",
   "widget_weekly": "週間降水確率\n土96% 日80% 月39%\n火38% 水21% 木68%\n金72%",
-  "widget_news_short": "・VRChat開発更新12/17\n・SpiritValley突破\n・Sillage接客レポ\n・超かぐや姫コーレス動画\n・涼宮ハルヒワールド決定",
-  "widget_news": "・VRChat開発更新、音声刷新など予告\n・Spirit Valley、訪問100万回突破\n・VRChat接客イベント「Sillage」レポ\n・超かぐや姫、ツクヨミ感謝祭コーレス動画公開\n・涼宮ハルヒワールド、1月下旬公開決定",
+  "widget_news_short": "・VRChat年内最後の開発更新、年越しと新機能予告\n・涼宮ハルヒワールド、2027年1月下旬公開へ",
+  "widget_news": "・VRChat年内最後の開発更新、年越しと新機能予告\n・涼宮ハルヒのVRChatワールド、2027年1月下旬公開へ",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAC2klEQVR42u1YEZw6QRReCBaCIAiChSBYOAiCIDg4WAiCg4MgOAiCIAj6/Q4OgiA4CIKDIAiChYMgCILgIFhYCA6CYCFYmP9v32xbc//dmXlbcLDPdufNNzPv2/nee6soiSUmtIxW1rV7AhY6iwPxzN1+GOpdIGtf5NoOg9zNkA8r8ttOvdRtmF2XhNi2eAOkOiPh5jzGxwyOfpx16tXH5mBzfuHW44JOz6etB5Rrw5O/13LMePrTm8xbzaSv99k4mDrlaPcfKX2KOo0DuoSpVshX2aaoVTxmlZ5dDxsbw9gGD0pD1wodS9swiOYqT3mPuDs1GB1jQV9hWiNqeAcygAWFu+RESlIP1nzAIKZqE8ebZEbrDP8gIdaw/KvUj14WPuKRtFzlLvrJ2YmNEteiTWRA12e9aklgZi0iBXpxm4pjsPBd1++N1yFH3w6XpWcizGdf7EqiwBPXds6oXYHzN11bmDKL1ZSiFH1xPRW4vhVw+pZOw/oPTJhwnQZYTStCDE5png8kJQtz+eh9fea57NHik4WrNeS5CC5nmG29KXOeB7D5hs86S57HTrhsjJ3O4TpnEJhpcUxb6KC2xeznYF23Io2pHWECv7CYUD17ki2HdzKSkvdVYiqz2Xyferu6wLEZVIvWkm/rn7Pru3D5IcGaKZGp3pCYi7RM9I09AlK6AVDbliSk81HAFKetwaeAKHPcfbpPU5VYYn/NSit7flV+FkzbvGrUclN7hW8lMwemV0p5emyrTBY9oltJmq+CrRps66SLc1NkAXipkmjhGujHCB6xbX+Z7WrzkBLXgZBBwttj/3tM2AKwz9brjRgFkqJkoALaBTSBcB9Vpo9w87Fo6rA0jViaFvFoyrI06SxNRkJTQlNCk2zDcWealF+/8myGJto4oWmizWSFbVhfgsdP77GHzk6GwzSopQMhi8vONJuQTRoNquTqTGuQqTFpUzWqN/7pTuxv2D/B1njRMFi2YgAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-18T09:03:15+09:00"
+  "updated_at": "2026-12-18T11:03:07+09:00"
 }
