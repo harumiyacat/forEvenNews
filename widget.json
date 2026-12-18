@@ -1,13 +1,13 @@
 {
-  "widget_weather": "4.2°C くもり 由利本荘\n最高5° 最低2° 雨100%\n風↘西北西6.5m/s 体感-2°",
+  "widget_weather": "3.4°C くもり 由利本荘\n最高5° 最低2° 雨100%\n風↘西北西6.1m/s 体感-2°",
   "widget_sun_time": "16:18",
   "widget_rain": "15時ごろから",
-  "widget_rain2": "明日94% 明後日16% 03:02時点",
+  "widget_rain2": "明日94% 明後日16% 07:03時点",
   "widget_weekly": "週間降水確率\n日94% 月16% 火34%\n水12% 木84% 金65%\n土90%",
-  "widget_news_short": "・PANORAツクヨミ無料ツアー\n・ぽこぽこファーム1915万回\n・新音声基盤など1〜2月へ\n・ピューロに涼宮ハルヒ登場\n・VR流行語大賞、募集開始",
-  "widget_news": "・PANORA、ツクヨミ初心者ツアー12/21〜25\n・ぽこぽこファーム1915万回、制作者に訊く\n・VRChat開発更新、新音声基盤など1〜2月へ\n・バーチャルピューロに涼宮ハルヒ、1月下旬\n・2026年VR流行語大賞、12/27まで募集",
+  "widget_news_short": "・涼宮ハルヒワールド来月下旬\n・新音声基盤など1〜2月提供へ\n・VR流行語大賞27日まで募集\n・年越しにIronmouse出演",
+  "widget_news": "・涼宮ハルヒワールド、サンリオVRに来年1月下旬登場\n・VRChat、新音声基盤など来年1〜2月に順次提供へ\n・2026年VR流行語大賞、12月27日まで投稿募集\n・VRChat年越しにIronmouse出演、元日13時40分から",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAACWElEQVR42u2XLVQCQRDHDYQLBAKBQCBcIBgMBoPhAoFgIBgIFwgEA4FgMBjuvQsEA4FAMBgMBAOBYDAQDASCgUC4QCAQLhgIFy6s72YWRb3d21l8pv3Hndkfy+zOxx0dGRkZGRn9m4rNwWzDGIuDiV/L/Qmy8RyzPYXD48ORAfulcfUgZHnC0hR7BwShFjKBXku6zPZnMOP50Gt3vNFXLNaaIbjaAWZufrdm32744kaLWufnXDjflq3rd1xfaUSgwvf2ft1JeYaWFzp0isF0U0y5J6R2qUwX9zVTjZy6JQbAWsM2T2R+A3OfBm3htQvfeDVK7BHtqHOAnoodfHC4oTBt2DKReBTgqG8UaBegFzKXe3CpEKDjZMO7tGrUAOoq1+TuFP7bWP4+YsL9F/oRz25P7giv6kWpBta/ql1LIUQsHNjZN7TXOi7krg+7sjjIyx07+4VYEcpYIK2CDj9n9Nh2nEZGg9vrNLLaml+hz7CoEv1FtIo++4A4Xz2M0aVi1iUlwOdVV5h8Vkh7z/gC8RGwhsDeBOsjtfLihc2lVpsKtRaw7yTdukxsU40hRpZ/2Oc0+u5afFVFldxMFXSsINVU0ob2YAyQ/H1fA9qXQJeaEwIm7CLdNoJ8og8z1jbZ+CSbH4ZkKDa0jqCeYB7XicwSZHdcFpjvcJhxaMmP45qwoRVCPnxb6sxznIPjk4yEYyzsN6oVBZ1eTfmOO8nvekxPr7nM5KAzM1qfu6UzR/nMT6eHmIYMlNqP7S+VidtxU/k7rXBWb2XLdY7/5vPXyMjIyMjI6Ic+ACvOai+elUKLAAAAAElFTkSuQmCC",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-19T03:02:35+09:00"
+  "updated_at": "2026-12-19T07:03:55+09:00"
 }
