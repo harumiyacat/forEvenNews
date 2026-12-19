@@ -1,1 +1,55 @@
-{"items":[{"published_at":"2026-12-19T01:01:26+09:00","source":"VR Inside","title":"涼宮ハルヒワールド、バーチャルピューロランドに登場へ","url":"https://home.kingsoft.jp/news/app/vrinside/233708.html?from=rss_list_vrinside"},{"published_at":"2026-12-19T00:00:00+09:00","source":"GAME Watch","title":"「超かぐや姫！」ツクヨミ感謝祭、12/26にVRChatで無料ライブ","url":"https://game.watch.impress.co.jp/docs/feature/2164118.html"},{"published_at":"2026-12-18T13:00:00+09:00","source":"MoguLive","title":"VketReal 2026 Winter、新宿で12/19・20開催","url":"https://www.moguravr.com/hikky-vketreal-2026-winter-shinjuku/"},{"published_at":"2026-12-18T13:00:00+09:00","source":"MoguLive","title":"VRChat、2027年1〜2月に新音声基盤や画像アップロードを提供へ","url":"https://www.moguravr.com/vrchat-dev-update-dec-2026-voice-stack-sdk/"},{"source":"PANORA","title":"アバターとおそろいの指輪を現実でも、ユイ宝飾「SIESTAR」","url":"https://panora.tokyo/archives/167646"},{"source":"PANORA","title":"PANORA、VRChat初心者向け無料ツアーを12/21〜25開催","url":"https://panora.tokyo/archives/167238"},{"published_at":"2026-12-18T00:00:00+09:00","source":"Vpick","title":"Modular Avatar 1.20.0が公開","url":"https://vpick.jp/2026-12-18"}],"updated_at":"2026-12-19T19:02:00+09:00","version":1,"widget_icon":"雨","widget_news":"・涼宮ハルヒワールド、来年1月下旬登場へ\n・ツクヨミ感謝祭、12/26にVRChatで無料\n・VketReal新宿で12/19・20開催\n・新音声基盤など来年1〜2月に提供へ\n・アバターとおそろいの指輪「SIESTAR」","widget_news_short":"・涼宮ハルヒワールド登場へ\n・ツクヨミ感謝祭12/26開催\n・VketReal新宿で開催中\n・新音声基盤は来年1〜2月\n・アバターとおそろい指輪","widget_rain":"明日3時ごろやむ","widget_rain2":"明日100% 明後日6% 19:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:55","widget_weather":"1.9°C 小雨 由利本荘\n最高5° 最低2° 雨100%\n風↘北西4.2m/s 体感-2°","widget_weekly":"週間降水確率\n日100% 月6% 火52%\n水38% 木90% 金65%\n土86%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-19T21:03:08+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "1.7°C 小雨 由利本荘\n最高5° 最低2° 雨100%\n風↘北西4.1m/s 体感-3°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:55",
+  "widget_rain": "明日3時ごろやむ",
+  "widget_rain2": "明日96% 明後日12% 21:03時点",
+  "widget_weekly": "週間降水確率\n日96% 月12% 火58%\n水72% 木90% 金73%\n土98%",
+  "widget_news_short": "・DIGICONXにVR相談窓口\n・涼宮ハルヒワールド登場へ\n・ツクヨミ感謝祭12/26開催\n・VketReal新宿で開催中\n・新音声基盤は来年1〜2月",
+  "widget_news": "・DIGICONX 2027にVR相談窓口\n・涼宮ハルヒワールド、来年1月下旬登場へ\n・ツクヨミ感謝祭、12/26にVRChatで無料\n・VketReal新宿で12/19・20開催\n・新音声基盤など来年1〜2月に提供へ",
+  "items": [
+    {
+      "title": "TOKYO DIGICONX 2027にVRビジネス相談窓口",
+      "source": "財経新聞",
+      "published_at": "2026-12-19T11:45:33+09:00",
+      "url": "https://www.zaikei.co.jp/releases/3775822/"
+    },
+    {
+      "title": "涼宮ハルヒワールド、バーチャルピューロランドに登場へ",
+      "source": "VR Inside",
+      "published_at": "2026-12-19T01:01:26+09:00",
+      "url": "https://home.kingsoft.jp/news/app/vrinside/233708.html?from=rss_list_vrinside"
+    },
+    {
+      "title": "「超かぐや姫！」ツクヨミ感謝祭、12/26にVRChatで無料ライブ",
+      "source": "GAME Watch",
+      "published_at": "2026-12-19T00:00:00+09:00",
+      "url": "https://game.watch.impress.co.jp/docs/feature/2164118.html"
+    },
+    {
+      "title": "VketReal 2026 Winter、新宿で12/19・20開催",
+      "source": "AppBank",
+      "published_at": "2026-12-18T18:40:00+09:00",
+      "url": "https://www.appbank.net/2026/12/18/iphone-news/3207564.php"
+    },
+    {
+      "title": "VRChat、2027年1〜2月に新音声基盤や画像アップロードを提供へ",
+      "source": "MoguLive",
+      "published_at": "2026-12-18T13:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-dev-update-dec-2026-voice-stack-sdk/"
+    },
+    {
+      "title": "アバターとおそろいの指輪を現実でも、ユイ宝飾「SIESTAR」",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167646"
+    },
+    {
+      "title": "PANORA、VRChat初心者向け無料ツアーを12/21〜25開催",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167238"
+    }
+  ]
+}
