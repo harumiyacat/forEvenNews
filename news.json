@@ -1,1 +1,44 @@
-{"items":[{"published_at":"2026-12-18T22:28:00+09:00","source":"PANORA","title":"VRChatアバターとおそろいの指輪「SIESTAR」本格展開","url":"https://panora.tokyo/archives/167646"},{"published_at":"2026-12-18T20:00:00+09:00","source":"PANORA","title":"「ぽこぽこファーム」訪問1915万回、制作者に訊く","url":"https://panora.tokyo/archives/167014"},{"published_at":"2026-12-18T19:00:00+09:00","source":"PANORA","title":"PANORA、VRChat初心者向け無料ツアーを12/21〜25開催","url":"https://panora.tokyo/archives/167238"},{"published_at":"2026-12-18T13:00:00+09:00","source":"MoguLive","title":"VketReal 2026 Winter、新宿で12月19・20日開催","url":"https://www.moguravr.com/hikky-vketreal-2026-winter-shinjuku/"},{"published_at":"2026-12-18T13:00:00+09:00","source":"MoguLive","title":"VRChat、新音声基盤などを2027年1〜2月に提供へ","url":"https://www.moguravr.com/vrchat-dev-update-dec-2026-voice-stack-sdk/"},{"published_at":"2026-12-17T23:00:00+09:00","source":"PANORA","title":"VRChatお姉さん接客イベント「Sillage」体験レポート","url":"https://panora.tokyo/archives/167240"},{"published_at":"2026-12-17T21:00:00+09:00","source":"PANORA","title":"「超かぐや姫！」コール練習動画、12/26感謝祭向け","url":"https://panora.tokyo/archives/167105"},{"published_at":"2026-12-17T18:00:00+09:00","source":"MoguLive","title":"涼宮ハルヒワールド、バーチャルピューロに1月下旬公開","url":"https://www.moguravr.com/virtual-sanrio-puroland-suzumiya-haruhi-vrchat-world/"},{"published_at":"2026-12-17T18:00:00+09:00","source":"メタカル最前線","title":"Modular Avatar 1.20.0がリリース","url":"https://metacul-frontier.com/?p=41974"},{"published_at":"2026-12-17T13:16:00+09:00","source":"PANORA","title":"2026年VR流行語大賞、12月27日まで投稿募集","url":"https://panora.tokyo/archives/167088"}],"updated_at":"2026-12-19T11:15:08+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・VRChatアバターとおそろいの指輪SIESTAR\n・ぽこぽこファーム訪問1915万回\n・VRChat初心者ツアー12/21〜25開催\n・VketReal 2026 Winter新宿開催\n・VRChat新音声基盤を1〜2月に提供へ","widget_news_short":"・SIESTAR指輪本格展開\n・ぽこぽこファーム大流行\n・VRChat初心者ツアー開催\n・VketReal新宿で開催\n・新音声基盤1〜2月提供へ","widget_rain":"15時ごろから","widget_rain2":"明日100% 明後日18% 11:15時点","widget_sun_kind":"日の入り","widget_sun_time":"16:18","widget_weather":"3.9°C 晴れときどきくもり 由利本荘\n最高5° 最低2° 雨100%\n風↘北西4.9m/s 体感-1°","widget_weekly":"週間降水確率\n日100% 月18% 火43%\n水36% 木79% 金65%\n土86%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-19T13:01:32+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "4.1°C 晴れときどきくもり 由利本荘\n最高5° 最低2° 雨100%\n風↘西北西4.8m/s 体感-1°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:18",
+  "widget_rain": "15時ごろから",
+  "widget_rain2": "明日100% 明後日6% 13:01時点",
+  "widget_weekly": "週間降水確率\n日100% 月6% 火52%\n水38% 木90% 金65%\n土86%",
+  "widget_news_short": "・PANORA初心者ツアー開催\n・新音声基盤は来年1〜2月\n・ピューロに涼宮ハルヒ登場\n・MA 1.20.0が公開\n・VketReal新宿で開催中",
+  "widget_news": "・PANORA初心者ツアー12/21〜25開催\n・新音声基盤など来年1〜2月に提供へ\n・ピューロランドに涼宮ハルヒ登場へ\n・Modular Avatar 1.20.0公開\n・VketReal新宿で12/19・20開催",
+  "items": [
+    {
+      "title": "PANORA、VRChat初心者向け無料ツアーを12/21〜25開催",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167238"
+    },
+    {
+      "title": "VRChat、2027年1〜2月に新音声基盤や画像アップロードを提供へ",
+      "source": "MoguLive",
+      "published_at": "2026-12-18T13:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-dev-update-dec-2026-voice-stack-sdk/"
+    },
+    {
+      "title": "バーチャルピューロランドに涼宮ハルヒのワールド登場へ",
+      "source": "Vpick",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "url": "https://vpick.jp/2026-12-18"
+    },
+    {
+      "title": "Modular Avatar 1.20.0が公開",
+      "source": "Vpick",
+      "published_at": "2026-12-18T00:00:00+09:00",
+      "url": "https://vpick.jp/2026-12-18"
+    },
+    {
+      "title": "VketReal 2026 Winter、新宿で12/19・20開催",
+      "source": "antenna",
+      "published_at": "2026-12-17T17:00:00+09:00",
+      "url": "https://antenna.jp/articles/36773326?utm_source=app"
+    }
+  ]
+}
