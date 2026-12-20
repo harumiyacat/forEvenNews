@@ -1,13 +1,13 @@
 {
-  "widget_weather": "0.5°C くもり 由利本荘\n最高3° 最低-2° 雨100%\n風↓北2.6m/s 体感-4°",
-  "widget_sun_time": "16:18",
+  "widget_weather": "-0.5°C くもり 由利本荘\n最高3° 最低-3° 雨100%\n風↙北東2.2m/s 体感-5°",
+  "widget_sun_time": "6:55",
   "widget_rain": "24時間降らない",
-  "widget_rain2": "明日20% 明後日69% 15:02時点",
+  "widget_rain2": "明日20% 明後日69% 17:03時点",
   "widget_weekly": "週間降水確率\n月20% 火69% 水78%\n木96% 金86% 土100%\n日100%",
-  "widget_news_short": "・VketRealロボランウェイ\n・初心者ツアー12/21〜25",
-  "widget_news": "・VketRealでロボのランウェイ開催\n・PANORA、VRChat初心者向け無料ツアー12/21〜25開催",
+  "widget_news_short": "・VketReal新宿で開催中\n・Vketスペイン企業ブース\n・初心者ツアー12/21〜25",
+  "widget_news": "・VketReal 2026 Winter現地レポート\n・Vketパラリアルスペイン企業ブース紹介\n・PANORA、VRChat初心者ツアー12/21〜25開催",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAACWElEQVR42u2XLVQCQRDHDYQLBAKBQCBcIBgMBoPhAoFgIBgIFwgEA4FgMBjuvQsEA4FAMBgMBAOBYDAQDASCgUC4QCAQLhgIFy6s72YWRb3d21l8pv3Hndkfy+zOxx0dGRkZGRn9m4rNwWzDGIuDiV/L/Qmy8RyzPYXD48ORAfulcfUgZHnC0hR7BwShFjKBXku6zPZnMOP50Gt3vNFXLNaaIbjaAWZufrdm32744kaLWufnXDjflq3rd1xfaUSgwvf2ft1JeYaWFzp0isF0U0y5J6R2qUwX9zVTjZy6JQbAWsM2T2R+A3OfBm3htQvfeDVK7BHtqHOAnoodfHC4oTBt2DKReBTgqG8UaBegFzKXe3CpEKDjZMO7tGrUAOoq1+TuFP7bWP4+YsL9F/oRz25P7giv6kWpBta/ql1LIUQsHNjZN7TXOi7krg+7sjjIyx07+4VYEcpYIK2CDj9n9Nh2nEZGg9vrNLLaml+hz7CoEv1FtIo++4A4Xz2M0aVi1iUlwOdVV5h8Vkh7z/gC8RGwhsDeBOsjtfLihc2lVpsKtRaw7yTdukxsU40hRpZ/2Oc0+u5afFVFldxMFXSsINVU0ob2YAyQ/H1fA9qXQJeaEwIm7CLdNoJ8og8z1jbZ+CSbH4ZkKDa0jqCeYB7XicwSZHdcFpjvcJhxaMmP45qwoRVCPnxb6sxznIPjk4yEYyzsN6oVBZ1eTfmOO8nvekxPr7nM5KAzM1qfu6UzR/nMT6eHmIYMlNqP7S+VidtxU/k7rXBWb2XLdY7/5vPXyMjIyMjI6Ic+ACvOai+elUKLAAAAAElFTkSuQmCC",
-  "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
+  "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-20T15:02:49+09:00"
+  "updated_at": "2026-12-20T17:03:22+09:00"
 }
