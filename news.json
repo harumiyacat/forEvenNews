@@ -1,1 +1,43 @@
-{"items":[{"source":"ツバメヤロク","title":"ワールド紹介ポストまとめ2026年12月13日〜19日","url":"https://tsubameyaroku.com/entry/2026/12/21/world-261213/"},{"published_at":"2026-12-20T23:05:26+09:00","source":"Virtual Market","title":"Vket 2026 Winterが1日延長、21日まで開催","url":"https://bsky.app/profile/en.vket.com/post/3n546xurrjc2n"},{"source":"ツバメヤロク","title":"Vket「パラリアルスペイン」企業ブース紹介","url":"https://tsubameyaroku.com/entry/2026/12/20/vket-26w-spain/"},{"published_at":"2026-12-20T11:47:13+09:00","source":"IR-Visions","title":"VketReal 2026 Winter現地レポート","url":"https://ir-visions.com/2026/12/20/vketreal-2026-winter-report/"},{"published_at":"2026-12-19T19:41:02+09:00","source":"ツバメヤロク","title":"Vket「パラリアル横浜」企業ブース紹介","url":"https://tsubameyaroku.com/entry/2026/12/19/vket-26s-yokohama/"},{"published_at":"2026-12-19T17:26:21+09:00","source":"なたで日記","title":"VRChatのAIタグ騒動を調査した記事","url":"https://blog.natade.net/2026/12/19/vrchat-ai-label-controversy/"}],"updated_at":"2026-12-21T17:04:19+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・ワールド紹介ポストまとめ12/13〜19日\n・Vket 2026 Winterが1日延長、21日まで\n・Vket「パラリアルスペイン」企業ブース紹介\n・VketReal 2026 Winter現地レポート\n・Vket「パラリアル横浜」企業ブース紹介","widget_news_short":"・ワールド紹介まとめ\n・Vketが1日延長、21日まで\n・パラリアルスペイン紹介\n・VketReal現地レポート\n・パラリアル横浜紹介","widget_rain":"明日14時ごろから","widget_rain2":"明日96% 明後日94% 17:04時点","widget_sun_kind":"日の出","widget_sun_time":"6:56","widget_weather":"2.2°C 晴れときどきくもり 由利本荘\n最高3° 最低-3° 雨22%\n風↘北北西1.4m/s 体感-1°","widget_weekly":"週間降水確率\n火96% 水94% 木100%\n金94% 土100% 日100%\n月91%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-21T19:02:11+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "1.5°C 晴れときどきくもり 由利本荘\n最高3° 最低-3° 雨22%\n風↖東南東0.8m/s 体感-2°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:56",
+  "widget_rain": "明日14時ごろから",
+  "widget_rain2": "明日96% 明後日94% 19:02時点",
+  "widget_weekly": "週間降水確率\n火96% 水94% 木100%\n金94% 土100% 日100%\n月91%",
+  "widget_news_short": "・ワールド紹介まとめ\n・Vketが1日延長、21日まで\n・パラリアルスペイン紹介\n・VketReal現地レポート\n・パラリアル横浜紹介",
+  "widget_news": "・ワールド紹介ポストまとめ12/13〜19日\n・Vket 2026 Winterが1日延長、21日まで\n・Vket「パラリアルスペイン」企業ブース紹介\n・VketReal 2026 Winter現地レポート\n・Vket「パラリアル横浜」企業ブース紹介",
+  "items": [
+    {
+      "title": "ワールド紹介ポストまとめ2026年12月13日〜19日",
+      "source": "ツバメヤロク",
+      "url": "https://tsubameyaroku.com/entry/2026/12/21/world-261213/"
+    },
+    {
+      "title": "Vket 2026 Winterが1日延長、21日まで開催",
+      "source": "Virtual Market",
+      "published_at": "2026-12-20T23:05:26+09:00",
+      "url": "https://bsky.app/profile/en.vket.com/post/3n546xurrjc2n"
+    },
+    {
+      "title": "Vket「パラリアルスペイン」企業ブース紹介",
+      "source": "ツバメヤロク",
+      "url": "https://tsubameyaroku.com/entry/2026/12/20/vket-26w-spain/"
+    },
+    {
+      "title": "VketReal 2026 Winter現地レポート",
+      "source": "IR-Visions",
+      "published_at": "2026-12-20T11:47:13+09:00",
+      "url": "https://ir-visions.com/2026/12/20/vketreal-2026-winter-report/"
+    },
+    {
+      "title": "Vket「パラリアル横浜」企業ブース紹介",
+      "source": "ツバメヤロク",
+      "published_at": "2026-12-19T19:41:02+09:00",
+      "url": "https://tsubameyaroku.com/entry/2026/12/19/vket-26s-yokohama/"
+    }
+  ]
+}
