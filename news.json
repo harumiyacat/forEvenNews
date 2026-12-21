@@ -1,1 +1,59 @@
-{"items": [{"published_at": "2026-12-21T20:54:00+09:00", "source": "KAI-YOU", "title": "VRChatアバター向けサンリオキャラ振袖、12月23日発売", "url": "https://kai-you.net/article/97508"}, {"source": "MoguLive", "title": "Sanrio Virtual Festival 2027開催決定、2月20日から", "url": "https://www.moguravr.com/sanrio-virtual-festival-2027-announced/"}, {"source": "PANORA", "title": "VRChatに「ごちうさ」が来た！「VR木組みの街」先行レポート", "url": "https://panora.tokyo/archives/167766"}, {"source": "ツバメヤロク", "title": "ワールド紹介ポストまとめ2026年12月13日〜19日", "url": "https://tsubameyaroku.com/entry/2026/12/21/world-261213/"}, {"published_at": "2026-12-21T06:06:56+09:00", "source": "StartHome", "title": "涼宮ハルヒワールドがバーチャルピューロに登場へ", "url": "https://home.kingsoft.jp/news/app/vrinside/233708.html"}, {"published_at": "2026-12-20T23:05:26+09:00", "source": "Virtual Market", "title": "Vket 2026 Winterが1日延長、21日まで開催", "url": "https://bsky.app/profile/en.vket.com/post/3n546xurrjc2n"}, {"source": "ツバメヤロク", "title": "Vket「パラリアルスペイン」企業ブース紹介", "url": "https://tsubameyaroku.com/entry/2026/12/20/vket-26w-spain/"}, {"published_at": "2026-12-20T11:47:13+09:00", "source": "IR-Visions", "title": "VketReal 2026 Winter現地レポート", "url": "https://ir-visions.com/2026/12/20/vketreal-2026-winter-report/"}], "updated_at": "2026-12-21T21:02:54+09:00", "version": 1, "widget_icon": "晴れときどきくもり", "widget_news": "・VRChat向けサンリオキャラ振袖、23日発売\n・サンリオVフェス2027、2月開催決定\n・ごちうさ「VR木組みの街」展示開始\n・ワールド紹介ポストまとめ12/13〜19日\n・Vket2026 Winterが1日延長、21日まで", "widget_news_short": "・サンリオ振袖、23日発売\n・サンリオVフェス2027決定\n・ごちうさVR木組みの街開始\n・ワールド紹介まとめ\n・Vketが1日延長、21日まで", "widget_rain": "明日14時ごろから", "widget_rain2": "明日100% 明後日88% 21:02時点", "widget_sun_kind": "日の出", "widget_sun_time": "6:56", "widget_weather": "-0.4°C 晴れときどきくもり 由利本荘\n最高3° 最低-3° 雨12%\n風↖東南東1.8m/s 体感-4°", "widget_weekly": "週間降水確率\n火100% 水88% 木99%\n金96% 土100% 日96%\n月91%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-21T23:02:17+09:00",
+  "widget_icon": "晴れ",
+  "widget_weather": "-1.5°C 晴れ 由利本荘\n最高3° 最低-3° 雨12%\n風←東南東2.0m/s 体感-5°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:56",
+  "widget_rain": "明日15時ごろから",
+  "widget_rain2": "明日100% 明後日88% 23:02時点",
+  "widget_weekly": "週間降水確率\n火100% 水88% 木99%\n金96% 土100% 日96%\n月91%",
+  "widget_news_short": "・サンリオ振袖、23日発売\n・サンリオVフェス2027決定\n・ごちうさVR木組みの街開始\n・ワールド紹介まとめ\n・Vketが1日延長、21日まで",
+  "widget_news": "・VRChat向けサンリオキャラ振袖、23日発売\n・サンリオVフェス2027、2月開催決定\n・ごちうさ「VR木組みの街」展示開始\n・ワールド紹介ポストまとめ12/13〜19日\n・Vket2026 Winterが1日延長、21日まで",
+  "items": [
+    {
+      "title": "VRChatアバター向けサンリオキャラ振袖、12月23日発売",
+      "source": "KAI-YOU",
+      "published_at": "2026-12-21T20:54:00+09:00",
+      "url": "https://kai-you.net/article/97508"
+    },
+    {
+      "title": "Sanrio Virtual Festival 2027開催決定、2月20日から",
+      "source": "MoguLive",
+      "url": "https://www.moguravr.com/sanrio-virtual-festival-2027-announced/"
+    },
+    {
+      "title": "VRChatに「ごちうさ」が来た！「VR木組みの街」先行レポート",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167766"
+    },
+    {
+      "title": "ワールド紹介ポストまとめ2026年12月13日〜19日",
+      "source": "ツバメヤロク",
+      "url": "https://tsubameyaroku.com/entry/2026/12/21/world-261213/"
+    },
+    {
+      "title": "涼宮ハルヒワールドがバーチャルピューロに登場へ",
+      "source": "StartHome",
+      "published_at": "2026-12-21T06:06:56+09:00",
+      "url": "https://home.kingsoft.jp/news/app/vrinside/233708.html"
+    },
+    {
+      "title": "Vket 2026 Winterが1日延長、21日まで開催",
+      "source": "Virtual Market",
+      "published_at": "2026-12-20T23:05:26+09:00",
+      "url": "https://bsky.app/profile/en.vket.com/post/3n546xurrjc2n"
+    },
+    {
+      "title": "Vket「パラリアルスペイン」企業ブース紹介",
+      "source": "ツバメヤロク",
+      "url": "https://tsubameyaroku.com/entry/2026/12/20/vket-26w-spain/"
+    },
+    {
+      "title": "VketReal 2026 Winter現地レポート",
+      "source": "IR-Visions",
+      "published_at": "2026-12-20T11:47:13+09:00",
+      "url": "https://ir-visions.com/2026/12/20/vketreal-2026-winter-report/"
+    }
+  ]
+}
