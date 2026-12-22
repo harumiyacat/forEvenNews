@@ -1,42 +1,37 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T17:03:37+09:00",
-  "widget_icon": "雨",
-  "widget_weather": "4.4°C 小雨 由利本荘\n最高7° 最低-1° 雨98%\n風←東北東1.9m/s 体感2°",
+  "updated_at": "2026-12-22T19:03:11+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "3.7°C 晴れ 由利本荘\n最高7° 最低-1° 雨98%\n風←東1.6m/s 体感1°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:56",
-  "widget_rain": "19時ごろやむ",
-  "widget_rain2": "明日100% 明後日100% 17:03時点",
+  "widget_rain": "明日3時ごろから",
+  "widget_rain2": "明日100% 明後日100% 19:03時点",
   "widget_weekly": "週間降水確率\n水100% 木100% 金94%\n土100% 日98% 月90%\n火89%",
-  "widget_news_short": "・ツクヨミワールドレビュー\n・サンリオ振袖23日発売\n・サンリオVfes2027決定\n・BOOTHトレンド公開\n・ごちうさVR展示開始",
-  "widget_news": "・「超かぐや姫！」VRツクヨミワールドレビュー\n・サンリオキャラ振袖、VRChat向けに23日発売\n・サンリオVfes 2027、2月20日から開催\n・BOOTH新作トレンド、Etofeliaが1位\n・ごちうさ「VR木組みの街」先行レポート",
+  "widget_news_short": "・RONINアバター24日発売\n・VR自治体連合が受賞\n・ツクヨミ感謝祭の操作解説\n・BOOTH注目新作ランキング",
+  "widget_news": "・YOYOGI MORI「RONIN」24日発売\n・VR自治体連合がXR Kaigi Award受賞\n・ツクヨミ感謝祭向けVRChat操作解説\n・BOOTH注目新作ランキング12月21日版",
   "items": [
     {
-      "title": "「超かぐや姫！」VRツクヨミワールドレビュー公開",
-      "source": "ツバメヤロク",
-      "published_at": "2026-12-22T12:28:38+09:00",
-      "url": "https://tsubameyaroku.com/entry/2026/12/22/vr-tsukuyomi-world/"
+      "title": "YOYOGI MORI新アバター「RONIN」24日発売",
+      "source": "MANTANWEB",
+      "published_at": "2026-12-22T18:00:00+09:00",
+      "url": "https://mantan-web.jp/prtimes/article/20261222prt00m200001130a.html"
     },
     {
-      "title": "サンリオキャラ振袖、VRChat向けに12月23日発売",
+      "title": "VR自治体連合がXR Kaigi Award 2026受賞",
+      "source": "iza",
+      "published_at": "2026-12-22T17:00:00+09:00",
+      "url": "https://www.iza.ne.jp/pressrelease/prtimes/FWOV7FXRIZKJ3H4B4VFLWAHRQE/"
+    },
+    {
+      "title": "ツクヨミ感謝祭向けVRChat操作解説",
       "source": "PANORA",
-      "url": "https://panora.tokyo/archives/168083"
+      "url": "https://panora.tokyo/archives/167745"
     },
     {
-      "title": "Sanrio Virtual Festival 2027開催決定、2月20日から",
-      "source": "MoguLive",
-      "url": "https://www.moguravr.com/sanrio-virtual-festival-2027-announced/"
-    },
-    {
-      "title": "BOOTH新作トレンド12月21日版、Etofeliaが1位",
+      "title": "BOOTH注目新作ランキング12月21日版",
       "source": "VRCFinder",
-      "published_at": "2026-12-21",
       "url": "https://vrcfinder.net/en/blog/weekly-report/rising-snapshot-2026w52/"
-    },
-    {
-      "title": "ごちうさ「VR木組みの街」先行レポート公開",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/167766"
     }
   ]
 }
