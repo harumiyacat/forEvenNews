@@ -1,1 +1,18 @@
-{"items":[{"published_at":"2026-12-22T20:05:00+09:00","source":"PR Newswire","title":"非対応衣装を自動調整「My Fit Dresser」β開始","url":"https://www.prnewswire.com/news-releases/transcosmos-and-sankyu-system-launch-closed-beta-test-on-geek-jack-for-b2c-automated-fitting-tool-to-resolve-the-issue-of-unwearable-vrchat-outfits-302973456.html"},{"published_at":"2026-12-22T20:00:59+09:00","source":"ライブドアニュース","title":"涼宮ハルヒ公式ワールド、VRChatに来年1月下旬","url":"https://news.livedoor.com/article/detail/33127743/"},{"published_at":"2026-12-22T18:00:00+09:00","source":"MANTANWEB","title":"YOYOGI MORI新アバター「RONIN」24日発売","url":"https://mantan-web.jp/prtimes/article/20261222prt00m200001130a.html"},{"published_at":"2026-12-22T17:00:00+09:00","source":"iza","title":"VR自治体連合がXR Kaigi Award 2026受賞","url":"https://www.iza.ne.jp/pressrelease/prtimes/FWOV7FXRIZKJ3H4B4VFLWAHRQE/"},{"source":"PANORA","title":"ツクヨミ感謝祭向けVRChat操作解説","url":"https://panora.tokyo/archives/167745"},{"source":"VRCFinder","title":"BOOTH注目新作ランキング12月21日版","url":"https://vrcfinder.net/ja/blog/weekly-report/rising-snapshot-2026w52/"}],"updated_at":"2026-12-23T01:02:11+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・非対応衣装の自動フィットβ開始\n・涼宮ハルヒ公式ワールド来年1月下旬公開\n・YOYOGI MORI「RONIN」24日発売\n・VR自治体連合がXR Kaigi Award受賞\n・ツクヨミ感謝祭向けVRChat操作解説","widget_news_short":"・衣装自動フィットβ開始\n・涼宮ハルヒワールド来月公開\n・RONINアバター24日発売\n・VR自治体連合が受賞\n・ツクヨミ感謝祭の操作解説","widget_rain":"9時ごろから","widget_rain2":"明日100% 明後日94% 01:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:20","widget_weather":"3.5°C 晴れ 由利本荘\n最高12° 最低4° 雨99%\n風←東南東2.2m/s 体感1°","widget_weekly":"週間降水確率\n木100% 金94% 土100%\n日99% 月96% 火89%\n水90%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-23T03:01:00+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "3.5°C 小雨 由利本荘\n最高11° 最低3° 雨99%\n風←東南東1.8m/s 体感1°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:20",
+  "widget_rain": "5時ごろやむ",
+  "widget_rain2": "明日100% 明後日94% 03:01時点",
+  "widget_weekly": "週間降水確率\n木100% 金94% 土100%\n日99% 月96% 火89%\n水90%",
+  "widget_news_short": "・RONINアバター24日発売\n・VRツクヨミワールド完成\n・ワールド紹介まとめ13〜19日",
+  "widget_news": "・YOYOGI MORI「RONIN」24日発売\n・『超かぐや姫！』VRツクヨミ完成\n・ワールド紹介まとめ12月13〜19日分",
+  "items": [
+    {"title": "YOYOGI MORI新作アバター「RONIN」24日発売", "source": "MANTANWEB", "published_at": "2026-12-22T18:00:00+09:00", "url": "https://mantan-web.jp/prtimes/article/20261222prt00m200001130a.html"},
+    {"title": "『超かぐや姫！』VRツクヨミワールド完成レビュー", "source": "ツバメヤロク", "published_at": "2026-12-22T12:28:38+09:00", "url": "https://tsubameyaroku.com/entry/2026/12/22/vr-tsukuyomi-world/"},
+    {"title": "VRChatワールド紹介まとめ 12月13〜19日分", "source": "ツバメヤロク", "url": "https://tsubameyaroku.com/entry/2026/12/21/world-261213/"}
+  ]
+}
