@@ -1,53 +1,39 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:03:21+09:00",
-  "widget_icon": "雨",
-  "widget_weather": "5.8°C 小雨 由利本荘\n最高11° 最低3° 雨100%\n風↖東南東2.6m/s 体感3°",
+  "updated_at": "2026-12-23T11:03:08+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "8.5°C 晴れ 由利本荘\n最高11° 最低3° 雨100%\n風↖南東1.7m/s 体感6°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:20",
-  "widget_rain": "10時ごろやむ",
-  "widget_rain2": "明日100% 明後日90% 09:03時点",
+  "widget_rain": "13時ごろから",
+  "widget_rain2": "明日100% 明後日90% 11:03時点",
   "widget_weekly": "週間降水確率\n木100% 金90% 土100%\n日98% 月92% 火96%\n水96%",
-  "widget_news_short": "・涼宮ハルヒ、VRChatへ\n・RONINアバター24日発売\n・VRツクヨミワールド完成\n・サンリオ振袖23日発売\n・ごちうさVR木組みの街",
-  "widget_news": "・涼宮ハルヒ公式ワールド、1月下旬オープンへ\n・YOYOGI MORI「RONIN」24日発売\n・『超かぐや姫！』VRツクヨミワールド完成\n・Kimonowaサンリオコラボ振袖、23日発売\n・ごちうさ「VR木組みの街」先行レポート",
+  "widget_news_short": "・自動試着ツールβ発表\n・サンリオVフェス決定\n・RONIN 12/24発売\n・サンリオ振袖12/23発売",
+  "widget_news": "・VRChat衣装自動フィッティングβ発表\n・サンリオVフェス2027、2/20から開催\n・YOYOGI MORI「RONIN」12/24発売\n・サンリオキャラ振袖が12/23発売",
   "items": [
     {
-      "title": "涼宮ハルヒ公式ワールドがVRChatに上陸へ",
-      "source": "ライブドアニュース",
-      "published_at": "2026-12-22T20:00:59+09:00",
-      "url": "https://news.livedoor.com/article/detail/33127743/"
+      "title": "VRChat衣装の自動フィッティング「My Fit Dresser」β発表",
+      "source": "PR Newswire",
+      "published_at": "2026-12-22T11:05:00Z",
+      "url": "https://www.prnewswire.com/news-releases/transcosmos-and-sankyu-system-launch-closed-beta-test-on-geek-jack-for-b2c-automated-fitting-tool-to-resolve-the-issue-of-unwearable-vrchat-outfits-302973456.html"
     },
     {
-      "title": "YOYOGI MORI新作アバター「RONIN」24日発売",
+      "title": "Sanrio Virtual Festival 2027開催決定、2月20日から",
+      "source": "Real Sound",
+      "published_at": "2026-12-22T20:00:59+09:00",
+      "url": "https://realsound.jp/tech/2026/12/post-2624743.html"
+    },
+    {
+      "title": "YOYOGI MORI新作アバター「RONIN」12月24日発売",
       "source": "PANORA",
       "published_at": "2026-12-22T18:00:00+09:00",
       "url": "https://panora.tokyo/archives/168252"
     },
     {
-      "title": "『超かぐや姫！』VRツクヨミワールド完成レビュー",
-      "source": "ツバメヤロク",
-      "published_at": "2026-12-22T12:28:38+09:00",
-      "url": "https://tsubameyaroku.com/entry/2026/12/22/vr-tsukuyomi-world/"
-    },
-    {
-      "title": "Kimonowa、サンリオコラボ振袖を23日に発売",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/168083"
-    },
-    {
-      "title": "VRChatに「ごちうさ」が来た！VR木組みの街レポート",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/167766"
-    },
-    {
-      "title": "Sanrio Virtual Festival 2027開催決定",
-      "source": "Mogura VR",
-      "url": "https://www.moguravr.com/sanrio-virtual-festival-2027-announced/"
-    },
-    {
-      "title": "VRChatワールド紹介まとめ 12月13〜19日分",
-      "source": "ツバメヤロク",
-      "url": "https://tsubameyaroku.com/entry/2026/12/21/world-261213/"
+      "title": "サンリオキャラ振袖「MyFurisode 2027」12月23日発売",
+      "source": "KAI-YOU",
+      "published_at": "2026-12-21T20:54:00+09:00",
+      "url": "https://kai-you.net/article/97508"
     }
   ]
 }
