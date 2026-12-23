@@ -1,24 +1,30 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T19:02:39+09:00",
+  "updated_at": "2026-12-23T21:02:27+09:00",
   "widget_icon": "晴れときどきくもり",
-  "widget_weather": "10.3°C 晴れときどきくもり 由利本荘\n最高11° 最低3° 雨100%\n風↗南西2.3m/s 体感8°",
+  "widget_weather": "8.2°C 晴れくもり 由利本荘\n最高11° 最低3° 雨100%\n風↖南東2.1m/s 体感6°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:57",
   "widget_rain": "明日0時ごろから",
-  "widget_rain2": "明日100% 明後日93% 19:02時点",
-  "widget_weekly": "週間降水確率\n木100% 金93% 土100%\n日92% 月90% 火96%\n水96%",
-  "widget_news_short": "・マツケンサンバ年末年始開催\n・新作アバター「ゆのは」発売\n・「RONIN」12月24日発売\n・サンリオコラボ振袖発売\n・ツクヨミ感謝祭の操作解説",
-  "widget_news": "・VRChatでマツケンサンバⅡ年末年始イベント\n・ニラレテル新作「ゆのは」発売、1＋1実施\n・YOYOGI MORI「RONIN」12月24日発売\n・Kimonowaサンリオ振袖12月23日発売\n・ツクヨミ感謝祭に向けVRChat操作解説",
+  "widget_rain2": "明日100% 明後日98% 21:02時点",
+  "widget_weekly": "週間降水確率\n木100% 金98% 土100%\n日98% 月94% 火92%\n水83%",
+  "widget_news_short": "・マツケンサンバ年末年始開催\n・宇宙スカイボックス生成ツール\n・新アバター「ゆのは」発売\n・「RONIN」12月24日発売\n・サンリオ振袖12月23日発売",
+  "widget_news": "・マツケンサンバⅡ年末年始イベント開催決定\n・360度宇宙スカイボックス生成ツール公開\n・新アバター「ゆのは」5日間1＋1で発売\n・YOYOGI MORI「RONIN」12月24日発売\n・サンリオキャラ振袖4種が12月23日発売",
   "items": [
     {
-      "title": "VRChatでマツケンサンバⅡ年末年始イベント開催",
-      "source": "サードニュース",
-      "published_at": "2026-12-23T14:47:37+09:00",
-      "url": "https://news.3rd-in.co.jp/article/5c25c1a4-fe94-11f1-ad57-9ca3ba09c411"
+      "title": "マツケンサンバⅡ年末年始イベントをVRChatで開催",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T19:00:00+09:00",
+      "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
     },
     {
-      "title": "ニラレテル新作アバター「ゆのは」発売、1＋1実施",
+      "title": "360度宇宙スカイボックス生成ツール公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T13:00:00+09:00",
+      "url": "https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"
+    },
+    {
+      "title": "新作アバター「ゆのは」発売、5日間限定1＋1",
       "source": "バーチャルライフマガジン",
       "url": "https://vr-lifemagazine.com/nirareteruinterview/"
     },
@@ -29,14 +35,9 @@
       "url": "https://panora.tokyo/archives/168252"
     },
     {
-      "title": "Kimonowaサンリオコラボ振袖を12月23日発売",
+      "title": "サンリオキャラ振袖4種を12月23日発売",
       "source": "PANORA",
       "url": "https://panora.tokyo/archives/168083"
-    },
-    {
-      "title": "ツクヨミ感謝祭に向けVRChat操作解説",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/167745"
     }
   ]
 }
