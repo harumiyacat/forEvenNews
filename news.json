@@ -1,1 +1,58 @@
-{"items":[{"published_at":"2026-12-23T19:00:00+09:00","source":"MoguLive","title":"マツケンサンバⅡがVRChatに再登場、12月28日から","url":"https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"},{"source":"Vpick","title":"クリスマスワールド「十二月の灯り」25日だけ特別エリア","url":"https://vpick.jp/2026-12-23/a/10wdt46"},{"source":"Vpick","title":"UFO目撃の町で失踪者を追うワールド「サナギ」","url":"https://vpick.jp/2026-12-23/a/0klbb7p"},{"source":"Vpick","title":"サンリオコラボのVRChat向け振袖が12月23日発売","url":"https://vpick.jp/2026-12-23/a/0q95uru"},{"published_at":"2026-12-23T13:00:00+09:00","source":"MoguLive","title":"宇宙スカイボックス生成ツール「Sky Forge」公開","url":"https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"},{"source":"バーチャルライフマガジン","title":"新作アバター「ゆのは」発売、5日間1＋1キャンペーン","url":"https://vr-lifemagazine.com/nirareteruinterview/"},{"published_at":"2026-12-22T18:00:00+09:00","source":"PANORA","title":"YOYOGI MORI新作アバター「RONIN」12月24日発売","url":"https://panora.tokyo/archives/168252"},{"source":"PANORA","title":"ツクヨミ感謝祭に備える初心者向けVRChat操作解説","url":"https://panora.tokyo/archives/167745"}],"updated_at":"2026-12-24T05:02:17+09:00","version":1,"widget_icon":"雨","widget_news":"・マツケンサンバⅡがVRChatに再登場\n・クリスマスワールド「十二月の灯り」25日特別エリア\n・UFO目撃の町で失踪者を追うワールド「サナギ」\n・サンリオコラボのVRChat向け振袖が発売\n・宇宙スカイボックス生成ツール「Sky Forge」公開","widget_news_short":"・マツケンサンバⅡ再登場\n・十二月の灯り25日特別公開\n・UFOの町ワールド「サナギ」\n・サンリオ振袖12月23日発売\n・SkyForge宇宙背景生成","widget_rain":"9時ごろやむ","widget_rain2":"明日96% 明後日100% 05:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:20","widget_weather":"7.4°C 雨 由利本荘\n最高11° 最低4° 雨100%\n風↑南南西2.6m/s 体感5°","widget_weekly":"週間降水確率\n金96% 土100% 日98%\n月98% 火92% 水83%\n木92%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-24T07:02:27+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "9.5°C 小雨 由利本荘\n最高11° 最低4° 雨100%\n風→西北西2.6m/s 体感7°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:20",
+  "widget_rain": "9時ごろやむ",
+  "widget_rain2": "明日96% 明後日100% 07:02時点",
+  "widget_weekly": "週間降水確率\n金96% 土100% 日98%\n月98% 火92% 水83%\n木92%",
+  "widget_news_short": "・マツケンサンバⅡ再登場\n・十二月の灯り25日特別公開\n・UFOの町ワールド「サナギ」\n・サンリオ振袖12月23日発売\n・SkyForge宇宙背景生成",
+  "widget_news": "・マツケンサンバⅡがVRChatに再登場\n・クリスマスワールド「十二月の灯り」25日特別エリア\n・UFO目撃の町で失踪者を追うワールド「サナギ」\n・サンリオコラボのVRChat向け振袖が発売\n・宇宙スカイボックス生成ツール「Sky Forge」公開",
+  "items": [
+    {
+      "title": "マツケンサンバⅡがVRChatに再登場、12月28日から",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T19:00:00+09:00",
+      "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
+    },
+    {
+      "title": "クリスマスワールド「十二月の灯り」25日だけ特別エリア",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-23/a/10wdt46"
+    },
+    {
+      "title": "UFO目撃の町で失踪者を追うワールド「サナギ」",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-23/a/0klbb7p"
+    },
+    {
+      "title": "サンリオコラボのVRChat向け振袖が12月23日発売",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-23/a/0q95uru"
+    },
+    {
+      "title": "宇宙スカイボックス生成ツール「Sky Forge」公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T13:00:00+09:00",
+      "url": "https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"
+    },
+    {
+      "title": "新作アバター「ゆのは」発売、5日間1＋1キャンペーン",
+      "source": "バーチャルライフマガジン",
+      "url": "https://vr-lifemagazine.com/nirareteruinterview/"
+    },
+    {
+      "title": "YOYOGI MORI新作アバター「RONIN」12月24日発売",
+      "source": "PANORA",
+      "published_at": "2026-12-22T18:00:00+09:00",
+      "url": "https://panora.tokyo/archives/168252"
+    },
+    {
+      "title": "ツクヨミ感謝祭に備える初心者向けVRChat操作解説",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167745"
+    }
+  ]
+}
