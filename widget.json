@@ -1,13 +1,13 @@
 {
-  "widget_weather": "10.3°C 小雨 由利本荘\n最高11° 最低3° 雨100%\n風↗南南西3.1m/s 体感8°",
+  "widget_weather": "10.4°C 小雨 由利本荘\n最高11° 最低3° 雨100%\n風↗南西3.1m/s 体感8°",
   "widget_sun_time": "16:20",
-  "widget_rain": "17時ごろやむ",
-  "widget_rain2": "明日100% 明後日93% 13:03時点",
+  "widget_rain": "16時ごろやむ",
+  "widget_rain2": "明日100% 明後日93% 15:03時点",
   "widget_weekly": "週間降水確率\n木100% 金93% 土100%\n日92% 月90% 火96%\n水96%",
-  "widget_news_short": "・自動試着ツールβ発表\n・サンリオVフェス決定\n・RONIN 12/24発売\n・サンリオ振袖12/23発売",
-  "widget_news": "・VRChat衣装自動フィッティングβ発表\n・サンリオVフェス2027、2/20から開催\n・YOYOGI MORI「RONIN」12/24発売\n・サンリオキャラ振袖が12/23発売",
+  "widget_news_short": "・マツケンサンバ年末年始開催\n・自動試着ツールβ発表\n・サンリオVフェス決定\n・RONIN 12/24発売\n・サンリオ振袖12/23発売",
+  "widget_news": "・マツケンサンバⅡ年末年始イベント開催\n・VRChat衣装自動フィッティングβ発表\n・サンリオVフェス2027、2/20から開催\n・YOYOGI MORI「RONIN」12/24発売\n・サンリオキャラ振袖が12/23発売",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAC2klEQVR42u1YEZw6QRReCBaCIAiChSBYOAiCIDg4WAiCg4MgOAiCIAj6/Q4OgiA4CIKDIAiChYMgCILgIFhYCA6CYCFYmP9v32xbc//dmXlbcLDPdufNNzPv2/nee6soiSUmtIxW1rV7AhY6iwPxzN1+GOpdIGtf5NoOg9zNkA8r8ttOvdRtmF2XhNi2eAOkOiPh5jzGxwyOfpx16tXH5mBzfuHW44JOz6etB5Rrw5O/13LMePrTm8xbzaSv99k4mDrlaPcfKX2KOo0DuoSpVshX2aaoVTxmlZ5dDxsbw9gGD0pD1wodS9swiOYqT3mPuDs1GB1jQV9hWiNqeAcygAWFu+RESlIP1nzAIKZqE8ebZEbrDP8gIdaw/KvUj14WPuKRtFzlLvrJ2YmNEteiTWRA12e9aklgZi0iBXpxm4pjsPBd1++N1yFH3w6XpWcizGdf7EqiwBPXds6oXYHzN11bmDKL1ZSiFH1xPRW4vhVw+pZOw/oPTJhwnQZYTStCDE5png8kJQtz+eh9fea57NHik4WrNeS5CC5nmG29KXOeB7D5hs86S57HTrhsjJ3O4TpnEJhpcUxb6KC2xeznYF23Io2pHWECv7CYUD17ki2HdzKSkvdVYiqz2Xyferu6wLEZVIvWkm/rn7Pru3D5IcGaKZGp3pCYi7RM9I09AlK6AVDbliSk81HAFKetwaeAKHPcfbpPU5VYYn/NSit7flV+FkzbvGrUclN7hW8lMwemV0p5emyrTBY9oltJmq+CrRps66SLc1NkAXipkmjhGujHCB6xbX+Z7WrzkBLXgZBBwttj/3tM2AKwz9brjRgFkqJkoALaBTSBcB9Vpo9w87Fo6rA0jViaFvFoyrI06SxNRkJTQlNCk2zDcWealF+/8myGJto4oWmizWSFbVhfgsdP77GHzk6GwzSopQMhi8vONJuQTRoNquTqTGuQqTFpUzWqN/7pTuxv2D/B1njRMFi2YgAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-23T13:03:10+09:00"
+  "updated_at": "2026-12-23T15:03:35+09:00"
 }
