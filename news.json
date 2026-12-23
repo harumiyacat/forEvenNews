@@ -1,45 +1,42 @@
 {
+  "version": 1,
+  "updated_at": "2026-12-23T19:02:39+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "10.3°C 晴れときどきくもり 由利本荘\n最高11° 最低3° 雨100%\n風↗南西2.3m/s 体感8°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:57",
+  "widget_rain": "明日0時ごろから",
+  "widget_rain2": "明日100% 明後日93% 19:02時点",
+  "widget_weekly": "週間降水確率\n木100% 金93% 土100%\n日92% 月90% 火96%\n水96%",
+  "widget_news_short": "・マツケンサンバ年末年始開催\n・新作アバター「ゆのは」発売\n・「RONIN」12月24日発売\n・サンリオコラボ振袖発売\n・ツクヨミ感謝祭の操作解説",
+  "widget_news": "・VRChatでマツケンサンバⅡ年末年始イベント\n・ニラレテル新作「ゆのは」発売、1＋1実施\n・YOYOGI MORI「RONIN」12月24日発売\n・Kimonowaサンリオ振袖12月23日発売\n・ツクヨミ感謝祭に向けVRChat操作解説",
   "items": [
     {
-      "published_at": "2026-12-23T15:00:00+09:00",
-      "source": "メタカル最前線",
-      "title": "『マツケンサンバⅡ』年末年始イベントを12/28から開催",
-      "url": "https://metacul-frontier.com/?p=42296"
+      "title": "VRChatでマツケンサンバⅡ年末年始イベント開催",
+      "source": "サードニュース",
+      "published_at": "2026-12-23T14:47:37+09:00",
+      "url": "https://news.3rd-in.co.jp/article/5c25c1a4-fe94-11f1-ad57-9ca3ba09c411"
     },
     {
-      "published_at": "2026-12-23T13:00:00+09:00",
-      "source": "MoguLive",
-      "title": "宇宙スカイボックス生成ツール「Sky Forge」公開",
-      "url": "https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"
+      "title": "ニラレテル新作アバター「ゆのは」発売、1＋1実施",
+      "source": "バーチャルライフマガジン",
+      "url": "https://vr-lifemagazine.com/nirareteruinterview/"
     },
     {
-      "published_at": "2026-12-22T20:00:59+09:00",
-      "source": "ライブドアニュース",
-      "title": "「涼宮ハルヒ」公式ワールドがVRChatに来年1月下旬オープンへ",
-      "url": "https://news.livedoor.com/article/detail/33127743/"
-    },
-    {
-      "published_at": "2026-12-22T18:00:00+09:00",
+      "title": "YOYOGI MORI「RONIN」12月24日発売",
       "source": "PANORA",
-      "title": "YOYOGI MORI、VRChat対応アバター「RONIN」を12/24発売",
+      "published_at": "2026-12-22T18:00:00+09:00",
       "url": "https://panora.tokyo/archives/168252"
     },
     {
-      "published_at": "2026-12-21T20:54:00+09:00",
-      "source": "KAI-YOU",
-      "title": "VRChatアバター向け「サンリオキャラ振袖」が12/23発売",
-      "url": "https://kai-you.net/article/97508"
+      "title": "Kimonowaサンリオコラボ振袖を12月23日発売",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/168083"
+    },
+    {
+      "title": "ツクヨミ感謝祭に向けVRChat操作解説",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/167745"
     }
-  ],
-  "updated_at": "2026-12-23T17:02:43+09:00",
-  "version": 1,
-  "widget_icon": "晴れときどきくもり",
-  "widget_news": "・マツケンサンバⅡ年末年始イベ12/28から\n・宇宙スカイボックス生成ツール公開\n・涼宮ハルヒ公式ワールド来年1月下旬公開\n・新アバター「RONIN」12/24発売\n・サンリオキャラ振袖12/23発売",
-  "widget_news_short": "・マツケンサンバ年末年始イベ\n・宇宙スカイボックス生成ツール\n・涼宮ハルヒ公式ワールド来月公開\n・新アバターRONINあす発売\n・サンリオキャラ振袖きょう発売",
-  "widget_rain": "明日0時ごろから",
-  "widget_rain2": "明日100% 明後日93% 17:02時点",
-  "widget_sun_kind": "日の出",
-  "widget_sun_time": "6:57",
-  "widget_weather": "10.9°C 晴れ 由利本荘\n最高11° 最低3° 雨100%\n風↗西南西3.9m/s 体感8°",
-  "widget_weekly": "週間降水確率\n木100% 金93% 土100%\n日92% 月90% 火96%\n水96%"
+  ]
 }
