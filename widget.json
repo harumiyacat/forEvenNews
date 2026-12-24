@@ -1,13 +1,13 @@
 {
-  "widget_weather": "7.5°C 晴れときどきくもり 由利本荘\n最高11° 最低4° 雨100%\n風↘北西7.0m/s 体感2°",
+  "widget_weather": "7.1°C 晴れときどきくもり 由利本荘\n最高11° 最低4° 雨100%\n風↘西北西6.7m/s 体感1°",
   "widget_sun_time": "16:20",
-  "widget_rain": "24時間降らない",
-  "widget_rain2": "明日100% 明後日100% 13:02時点",
+  "widget_rain": "明日14時ごろから",
+  "widget_rain2": "明日100% 明後日100% 15:02時点",
   "widget_weekly": "週間降水確率\n金100% 土100% 日98%\n月100% 火92% 水87%\n木87%",
-  "widget_news_short": "・瞬足ドラゴン発売\n・サンリオ振袖・袴発売\n・UDCAP Liteレビュー\n・マツケンサンバ再登場\n・宇宙スカイボックス公開",
-  "widget_news": "・「家庭科のドラゴン」×「瞬足」発売\n・Kimonowaサンリオ振袖・袴発売\n・UDCAP VRグローブLiteをレビュー\n・『マツケンサンバⅡ』年末年始に再登場\n・宇宙スカイボックス生成ツール公開",
+  "widget_news_short": "・家庭科ドラゴン×瞬足登場\n・十二月の灯り25日特別エリア\n・サンリオコラボ振袖発売\n・サナギ、UFOの町の物語\n・新ボイスシステム来年初め",
+  "widget_news": "・家庭科のドラゴン×瞬足がVRChatに登場\n・クリスマスワールド「十二月の灯り」25日特別エリア\n・サンリオコラボのVRChat向け振袖が発売\n・UFO目撃の町で行方不明者を追う「サナギ」\n・VRChat新ボイスシステム、2027年初め投入へ",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADWUlEQVR42u2XK3DqQBSGj4hAICIQEQhEREVFBAKBqEBUIBCIKxAREYgKRAUCwUxFBaICUVGBqIiIQCCuqKhAICoqEAhEBAKBQEQgIk6HfUASQtglnSvu5Dd57ObLPs5rATL9U5Wdz67yy8yih4iDX4Y+IiJufxna30Mxg6ZR/t1bNpKgBWc3r0tC3xHRb56Haot9B10OujfLILW5f56FmYgdOegSw1TFRtxWIkxsyEEbfoQKlYYaZU5l/bbJqEZMm8OYeen9Z9QufVKrLbN+y5r8a5mcau2JDzM6ts0bGfjqaialfucA2hs8yikBWNczAYyulYP8BEPa3gMYPTOXyrWmGFHQJ67UBE+0K6dkttno7KZeKveoS+Ai1dxBpXu0YNaqPOE17hnRA2Vqhxcd8mKZCjo78aox+k5dOq0WH/tETQVAJeOyg823I11+bGWPb7INUCU36U3IOZpOBVrkqqeGfh6hDTDJtXTaq2AOp67rfjuPhgi0e/RHFerk5sTW7yb+8deLzmWrVQZb2nlWAbgld71wj9LfiIetJBed2P4yZEEt79RxbamQ9Ua+eYpdnqBmmkzwi7pl5xBVZqOn18maP37n5S1szDJJnTGWFoNUx+zNWAJaYttGTaBA44vfC6xyxaUd2hLUe2o988ASe7VwJJtyC5TIVDtEXJOyQac/iJZQeVoG9IVwmuOvLIDywn+mKzggH58W6Qb52UYkdNM6xADI3bA3q3PTHMbO4Cwz6E7Uvp5j+uqk5VWUiebBf2tOfCTY64vY6iVmgddgfKFMlvS82O4vpEkVM3peh2gf3HXmCbnMd5ID4S7MXBy8/DO2u8mbh0npax5k5ubH0BE/0kNISKyx6n6g/ZnHY9tx49d0GKjgEoaqdxp8JiXqSF9k32va2YkxWUKeRcuSjwSHuXEtFVRWcq6FiiKyS9tCUsWlBvfzj0gxSXq+JIXyIi8aSNeRAPTm4ulGDSf4uQCUlil3QstP4pgrEvwl9lQYqhDvmghBp6LTB+r3VZHqTnijyAkHcX25aiouxU+sOZrddy/J2GKHGb9YSdw8nHbc8+K5HFuCGfUVxWWLpmllJMz8kKh/HjwhpD+QOmNog81F5M42QFZGq9dPULt27cE6U6ZMmTL9T/oBTo99oGW7c2wAAAAASUVORK5CYII=",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-24T13:02:54+09:00"
+  "updated_at": "2026-12-24T15:02:48+09:00"
 }
