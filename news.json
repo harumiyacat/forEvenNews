@@ -1,1 +1,50 @@
-{"items":[{"published_at":"2026-12-24T14:21:00+09:00","source":"KAI-YOU","title":"家庭科のドラゴン×瞬足のVRChat向け靴が発売","url":"https://kai-you.net/article/97540"},{"published_at":"2026-12-24T11:20:34+09:00","source":"Dtimes","title":"Kimonowa×サンリオのVRChat向け振袖・袴が発売","url":"https://dtimes.jp/post-1520948/"},{"published_at":"2026-12-24T04:18:00+09:00","source":"2game.info","title":"VRChatで「超かぐや姫！」無料ライブ、26日21時から","url":"https://www.2game.info/news/20261224-vrchat-cosmic-princess-kaguya-live.html"},{"published_at":"2026-12-23T19:00:00+09:00","source":"MoguLive","title":"『マツケンサンバⅡ』がVRChatに再登場、28日から","url":"https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"},{"published_at":"2026-12-23T13:00:00+09:00","source":"MoguLive","title":"宇宙スカイボックス生成ツール「Sky Forge」公開","url":"https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"},{"source":"バーチャルライフマガジン","title":"ニラレテル新作アバター「ゆのは」発売、1＋1企画も","url":"https://vr-lifemagazine.com/nirareteruinterview/"}],"updated_at":"2026-12-25T03:02:19+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・家庭科のドラゴン×瞬足のVRChat向け靴が発売\n・Kimonowa×サンリオの振袖・袴が発売\n・VRChatで「超かぐや姫！」無料ライブ26日21時\n・『マツケンサンバⅡ』VRChatに再登場、28日から\n・宇宙スカイボックス生成「Sky Forge」公開","widget_news_short":"・家庭科ドラゴン×瞬足の靴発売\n・サンリオ柄の振袖・袴が発売\n・超かぐや姫！無料ライブ26日\n・マツケンサンバⅡ再登場28日\n・宇宙スカイボックス生成公開","widget_rain":"13時ごろから","widget_rain2":"明日100% 明後日100% 03:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:21","widget_weather":"3.3°C 晴れときどきくもり 由利本荘\n最高7° 最低1° 雨100%\n風↓北北東1.4m/s 体感0°","widget_weekly":"週間降水確率\n土100% 日100% 月100%\n火96% 水88% 木85%\n金97%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-25T05:02:38+09:00",
+  "widget_icon": "くもり",
+  "widget_weather": "1.6°C くもり 由利本荘\n最高10° 最低1° 雨100%\n風←東1.9m/s 体感-2°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:21",
+  "widget_rain": "12時ごろから",
+  "widget_rain2": "明日100% 明後日100% 05:02時点",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火96% 水88% 木85%\n金97%",
+  "widget_news_short": "・瞬足ドラゴンの靴が発売\n・サンリオ柄振袖・袴発売\n・超かぐや姫ワールド更新\n・犬アバターRustyRe発売\n・マツケンサンバⅡ再登場",
+  "widget_news": "・家庭科のドラゴン×瞬足のVRChat向け靴が発売\n・Kimonowa×サンリオの振袖・袴が発売\n・「超かぐや姫！」VRツクヨミワールドが更新\n・犬の男の子アバター「RustyRe」が発売\n・『マツケンサンバⅡ』がVRChatに再登場",
+  "items": [
+    {
+      "title": "家庭科のドラゴン×瞬足のVRChat向け靴が発売",
+      "source": "KAI-YOU",
+      "published_at": "2026-12-24T14:21:00+09:00",
+      "url": "https://kai-you.net/article/97540"
+    },
+    {
+      "title": "Kimonowa×サンリオのVRChat向け振袖・袴が発売",
+      "source": "Dtimes",
+      "published_at": "2026-12-24T11:20:34+09:00",
+      "url": "https://dtimes.jp/post-1520948/"
+    },
+    {
+      "title": "「超かぐや姫！」VRツクヨミワールドがアップデート",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/168592"
+    },
+    {
+      "title": "犬の男の子アバター「RustyRe」が発売",
+      "source": "Vpick",
+      "published_at": "2026-12-24T00:00:00+09:00",
+      "url": "https://vpick.jp/2026-12-24/a/0wwa8u9"
+    },
+    {
+      "title": "『マツケンサンバⅡ』がVRChatに再登場、28日から",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T19:00:00+09:00",
+      "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
+    },
+    {
+      "title": "宇宙スカイボックス生成ツール「Sky Forge」公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T13:00:00+09:00",
+      "url": "https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"
+    }
+  ]
+}
