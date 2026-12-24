@@ -1,13 +1,13 @@
 {
-  "widget_weather": "1.6°C くもり 由利本荘\n最高10° 最低1° 雨100%\n風←東1.9m/s 体感-2°",
+  "widget_weather": "1.5°C くもり 由利本荘\n最高10° 最低1° 雨100%\n風←東2.2m/s 体感-2°",
   "widget_sun_time": "16:21",
   "widget_rain": "12時ごろから",
-  "widget_rain2": "明日100% 明後日100% 05:02時点",
+  "widget_rain2": "明日100% 明後日100% 07:02時点",
   "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火96% 水88% 木85%\n金97%",
-  "widget_news_short": "・瞬足ドラゴンの靴が発売\n・サンリオ柄振袖・袴発売\n・超かぐや姫ワールド更新\n・犬アバターRustyRe発売\n・マツケンサンバⅡ再登場",
-  "widget_news": "・家庭科のドラゴン×瞬足のVRChat向け靴が発売\n・Kimonowa×サンリオの振袖・袴が発売\n・「超かぐや姫！」VRツクヨミワールドが更新\n・犬の男の子アバター「RustyRe」が発売\n・『マツケンサンバⅡ』がVRChatに再登場",
+  "widget_news_short": "・サンリオ振袖・袴が発売\n・瞬足ドラゴン発売\n・新アバターRONIN発売\n・マツケンサンバ再登場\n・宇宙スカイボックス生成",
+  "widget_news": "・Kimonowa×サンリオ振袖・袴発売\n・家庭科のドラゴン×瞬足アイテム発売\n・YOYOGI MORI新アバターRONIN発売\n・マツケンサンバⅡが年末年始に再登場\n・宇宙スカイボックス生成ツール公開",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAACWElEQVR42u2XLVQCQRDHDYQLBAKBQCBcIBgMBoPhAoFgIBgIFwgEA4FgMBjuvQsEA4FAMBgMBAOBYDAQDASCgUC4QCAQLhgIFy6s72YWRb3d21l8pv3Hndkfy+zOxx0dGRkZGRn9m4rNwWzDGIuDiV/L/Qmy8RyzPYXD48ORAfulcfUgZHnC0hR7BwShFjKBXku6zPZnMOP50Gt3vNFXLNaaIbjaAWZufrdm32744kaLWufnXDjflq3rd1xfaUSgwvf2ft1JeYaWFzp0isF0U0y5J6R2qUwX9zVTjZy6JQbAWsM2T2R+A3OfBm3htQvfeDVK7BHtqHOAnoodfHC4oTBt2DKReBTgqG8UaBegFzKXe3CpEKDjZMO7tGrUAOoq1+TuFP7bWP4+YsL9F/oRz25P7giv6kWpBta/ql1LIUQsHNjZN7TXOi7krg+7sjjIyx07+4VYEcpYIK2CDj9n9Nh2nEZGg9vrNLLaml+hz7CoEv1FtIo++4A4Xz2M0aVi1iUlwOdVV5h8Vkh7z/gC8RGwhsDeBOsjtfLihc2lVpsKtRaw7yTdukxsU40hRpZ/2Oc0+u5afFVFldxMFXSsINVU0ob2YAyQ/H1fA9qXQJeaEwIm7CLdNoJ8og8z1jbZ+CSbH4ZkKDa0jqCeYB7XicwSZHdcFpjvcJhxaMmP45qwoRVCPnxb6sxznIPjk4yEYyzsN6oVBZ1eTfmOO8nvekxPr7nM5KAzM1qfu6UzR/nMT6eHmIYMlNqP7S+VidtxU/k7rXBWb2XLdY7/5vPXyMjIyMjI6Ic+ACvOai+elUKLAAAAAElFTkSuQmCC",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-25T05:02:38+09:00"
+  "updated_at": "2026-12-25T07:02:22+09:00"
 }
