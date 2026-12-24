@@ -1,1 +1,44 @@
-{"items":[{"published_at":"2026-12-24T10:30:00+09:00","source":"PANORA","title":"「家庭科のドラゴン」×「瞬足」がVRChatに登場","url":"https://panora.tokyo/archives/168542"},{"source":"Vpick","title":"クリスマスワールド「十二月の灯り」25日だけ特別エリア","url":"https://vpick.jp/2026-12-23/a/10wdt46"},{"source":"Vpick","title":"サンリオキャラクターズとコラボしたVRChat向け振袖が発売","url":"https://vpick.jp/2026-12-23/a/0q95uru"},{"source":"Vpick","title":"UFO目撃の町で行方不明者を追うワールド「サナギ」","url":"https://vpick.jp/2026-12-23/a/0klbb7p"},{"source":"The Metaverse Chronicle","title":"VRChat、新ボイスシステムを2027年初めに投入へ","url":"https://themetaversechronicle.com/article/vrchat-voice-audio-stack-2027"},{"source":"Game*Spark","title":"YOYOGI MORIの新作アバター「RONIN」12月24日に発売","url":"https://www.gamespark.jp/release/prtimes/20261222/338129.html"}],"updated_at":"2026-12-24T15:02:48+09:00","version":1,"widget_icon":"晴れときどきくもり","widget_news":"・家庭科のドラゴン×瞬足がVRChatに登場\n・クリスマスワールド「十二月の灯り」25日特別エリア\n・サンリオコラボのVRChat向け振袖が発売\n・UFO目撃の町で行方不明者を追う「サナギ」\n・VRChat新ボイスシステム、2027年初め投入へ","widget_news_short":"・家庭科ドラゴン×瞬足登場\n・十二月の灯り25日特別エリア\n・サンリオコラボ振袖発売\n・サナギ、UFOの町の物語\n・新ボイスシステム来年初め","widget_rain":"明日14時ごろから","widget_rain2":"明日100% 明後日100% 15:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:20","widget_weather":"7.1°C 晴れときどきくもり 由利本荘\n最高11° 最低4° 雨100%\n風↘西北西6.7m/s 体感1°","widget_weekly":"週間降水確率\n金100% 土100% 日98%\n月100% 火92% 水87%\n木87%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-24T17:02:42+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "6.1°C 晴れときどきくもり 由利本荘\n最高11° 最低4° 雨100%\n風↘西北西5.0m/s 体感1°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:57",
+  "widget_rain": "明日12時ごろから",
+  "widget_rain2": "明日100% 明後日100% 17:02時点",
+  "widget_weekly": "週間降水確率\n金100% 土100% 日98%\n月100% 火92% 水87%\n木87%",
+  "widget_news_short": "・VRツクヨミワールド更新\n・家庭科ドラゴン×瞬足登場\n・マツケンサンバⅡ再登場へ\n・宇宙スカイボックス生成公開\n・新アバターRONIN発売",
+  "widget_news": "・「超かぐや姫！」VRツクヨミワールド更新\n・家庭科のドラゴン×瞬足がVRChatに登場\n・マツケンサンバⅡがVRChatに再登場\n・360度宇宙スカイボックス生成ツール公開\n・YOYOGI MORI新アバターRONIN発売",
+  "items": [
+    {
+      "title": "「超かぐや姫！」VRツクヨミワールドがアップデート",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/168592"
+    },
+    {
+      "title": "「家庭科のドラゴン」×「瞬足」がVRChatに登場",
+      "source": "毎日キレイ",
+      "published_at": "2026-12-24T10:30:00+09:00",
+      "url": "https://mainichikirei.jp/prtimes/article/20261224prt00m100000249a.html?photo=001"
+    },
+    {
+      "title": "『マツケンサンバⅡ』がVRChatに再登場、年末年始イベント",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T19:00:00+09:00",
+      "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
+    },
+    {
+      "title": "360度宇宙スカイボックス生成ツール「Sky Forge」公開",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T13:00:00+09:00",
+      "url": "https://www.moguravr.com/oddwave-lab-sky-forge-vrchat-skybox/"
+    },
+    {
+      "title": "YOYOGI MORI、VRChat対応アバター「RONIN」を発売",
+      "source": "PANORA",
+      "published_at": "2026-12-22T18:00:00+09:00",
+      "url": "https://panora.tokyo/archives/168252"
+    }
+  ]
+}
