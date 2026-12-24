@@ -1,41 +1,35 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T05:02:38+09:00",
+  "updated_at": "2026-12-25T07:02:22+09:00",
   "widget_icon": "くもり",
-  "widget_weather": "1.6°C くもり 由利本荘\n最高10° 最低1° 雨100%\n風←東1.9m/s 体感-2°",
+  "widget_weather": "1.5°C くもり 由利本荘\n最高10° 最低1° 雨100%\n風←東2.2m/s 体感-2°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:21",
   "widget_rain": "12時ごろから",
-  "widget_rain2": "明日100% 明後日100% 05:02時点",
+  "widget_rain2": "明日100% 明後日100% 07:02時点",
   "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火96% 水88% 木85%\n金97%",
-  "widget_news_short": "・瞬足ドラゴンの靴が発売\n・サンリオ柄振袖・袴発売\n・超かぐや姫ワールド更新\n・犬アバターRustyRe発売\n・マツケンサンバⅡ再登場",
-  "widget_news": "・家庭科のドラゴン×瞬足のVRChat向け靴が発売\n・Kimonowa×サンリオの振袖・袴が発売\n・「超かぐや姫！」VRツクヨミワールドが更新\n・犬の男の子アバター「RustyRe」が発売\n・『マツケンサンバⅡ』がVRChatに再登場",
+  "widget_news_short": "・サンリオ振袖・袴が発売\n・瞬足ドラゴン発売\n・新アバターRONIN発売\n・マツケンサンバ再登場\n・宇宙スカイボックス生成",
+  "widget_news": "・Kimonowa×サンリオ振袖・袴発売\n・家庭科のドラゴン×瞬足アイテム発売\n・YOYOGI MORI新アバターRONIN発売\n・マツケンサンバⅡが年末年始に再登場\n・宇宙スカイボックス生成ツール公開",
   "items": [
     {
-      "title": "家庭科のドラゴン×瞬足のVRChat向け靴が発売",
-      "source": "KAI-YOU",
-      "published_at": "2026-12-24T14:21:00+09:00",
-      "url": "https://kai-you.net/article/97540"
+      "title": "Kimonowa×サンリオのVRChat向け振袖・袴発売",
+      "source": "にじめん",
+      "published_at": "2026-12-24T21:09:26+09:00",
+      "url": "http://home.kingsoft.jp/amp/news/ent/nijimen/693126"
     },
     {
-      "title": "Kimonowa×サンリオのVRChat向け振袖・袴が発売",
-      "source": "Dtimes",
-      "published_at": "2026-12-24T11:20:34+09:00",
-      "url": "https://dtimes.jp/post-1520948/"
+      "title": "「家庭科のドラゴン」×「瞬足」VRChatアイテム発売",
+      "source": "MANTANWEB",
+      "published_at": "2026-12-24T10:30:00+09:00",
+      "url": "https://mantan-web.jp/prtimes/article/20261224prt00m200000313a.html"
     },
     {
-      "title": "「超かぐや姫！」VRツクヨミワールドがアップデート",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/168592"
-    },
-    {
-      "title": "犬の男の子アバター「RustyRe」が発売",
+      "title": "YOYOGI MORI新アバター「RONIN」発売",
       "source": "Vpick",
-      "published_at": "2026-12-24T00:00:00+09:00",
-      "url": "https://vpick.jp/2026-12-24/a/0wwa8u9"
+      "url": "https://vpick.jp/2026-12-24"
     },
     {
-      "title": "『マツケンサンバⅡ』がVRChatに再登場、28日から",
+      "title": "マツケンサンバⅡがVRChatに再登場、年末年始イベント",
       "source": "MoguLive",
       "published_at": "2026-12-23T19:00:00+09:00",
       "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
