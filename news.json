@@ -1,38 +1,43 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T17:03:03+09:00",
+  "updated_at": "2026-12-25T19:02:32+09:00",
   "widget_icon": "雨",
-  "widget_weather": "2.6°C 小雨 由利本荘\n最高10° 最低2° 雨100%\n風←東南東3.6m/s 体感-1°",
+  "widget_weather": "3.0°C 小雨 由利本荘\n最高10° 最低2° 雨100%\n風↖東南東3.3m/s 体感-1°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:58",
   "widget_rain": "23時ごろやむ",
-  "widget_rain2": "明日100% 明後日100% 17:03時点",
+  "widget_rain2": "明日100% 明後日100% 19:02時点",
   "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火94% 水96% 木68%\n金92%",
-  "widget_news_short": "・ツクヨミ感謝祭は明日26日\n・家庭科のドラゴン×瞬足登場\n・運動ワールドしゃくらパンチ食堂\n・マツケンサンバⅡが再登場",
-  "widget_news": "・ツクヨミ感謝祭は26日 サンリオ振袖・袴も\n・家庭科のドラゴン×瞬足 VRChatアイテム発売\n・フルトラ運動ワールド「しゃくらパンチ食堂」\n・マツケンサンバⅡ再登場 年末年始30分ごと",
+  "widget_news_short": "・ゆっくり霊夢・魔理沙販売\n・メゾン・ド・ナイトメアVR化\n・ツクヨミ感謝祭は26日\n・ツリーと灯りの街へ\n・いいねが伸びたアイテム",
+  "widget_news": "・ゆっくり霊夢・魔理沙アバター販売開始\n・メゾン・ド・ナイトメアVRChat化へ\n・ツクヨミ感謝祭26日・サンリオ振袖\n・クリスマスイブ、ツリーと灯りの街へ\n・いいねが伸びたVRChatアイテムTOP30",
   "items": [
     {
-      "title": "ツクヨミ感謝祭は12月26日 サンリオの振袖と袴も登場",
+      "title": "ゆっくり霊夢・魔理沙のVRChat向けアバター販売開始",
+      "source": "産経ニュース",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "url": "https://www.sankei.com/pressrelease/prtimes/QCA57BIJDRI7PDU6UCKYODBSOM/"
+    },
+    {
+      "title": "『メゾン・ド・ナイトメア』VRChat化へ資金調達開始",
+      "source": "サンスポ",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "url": "https://www.sanspo.com/pressrelease/atpress/TOCC7KBODBNUXOYZFXZNVOAICQ/"
+    },
+    {
+      "title": "ツクヨミ感謝祭は12月26日、サンリオの振袖と袴も登場",
       "source": "ぶいなび",
       "published_at": "2026-12-25T09:26:14+09:00",
       "url": "https://vrnavi.jp/weekly-2026-12-25/"
     },
     {
-      "title": "家庭科のドラゴン×瞬足 VRChat向けアイテム発売",
-      "source": "毎日キレイ",
-      "published_at": "2026-12-24T10:30:00+09:00",
-      "url": "https://mainichikirei.jp/prtimes/article/20261224prt00m100000249a.html?photo=001"
+      "title": "クリスマスイブ、ツリーと灯りの街へ",
+      "source": "AstroLens Daily",
+      "url": "https://www.astrolens.dev/daily/202612/24/"
     },
     {
-      "title": "フルトラ運動ワールド「しゃくらパンチ食堂」",
-      "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-24/a/06bjl0k"
-    },
-    {
-      "title": "マツケンサンバⅡがVRChatに再登場 年末年始30分ごとにライブ",
-      "source": "MoguLive",
-      "published_at": "2026-12-23T19:00:00+09:00",
-      "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
+      "title": "12/17〜12/24にいいねが伸びたVRChatアイテムTOP30",
+      "source": "VRC Zapper",
+      "url": "https://vrc-zapper.com/reports/weekly/2026-12-24"
     }
   ]
 }
