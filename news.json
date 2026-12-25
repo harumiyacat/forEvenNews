@@ -1,53 +1,45 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T01:02:05+09:00",
+  "updated_at": "2026-12-26T03:01:32+09:00",
   "widget_icon": "雨",
-  "widget_weather": "3.5°C 小雨 由利本荘\n最高5° 最低-3° 雨100%\n風↘北西7.3m/s 体感-2°",
+  "widget_weather": "2.3°C 小雨 由利本荘\n最高6° 最低-3° 雨100%\n風↘北西8.6m/s 体感-4°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:22",
   "widget_rain": "24時間以上つづく",
-  "widget_rain2": "明日100% 明後日100% 01:02時点",
+  "widget_rain2": "明日100% 明後日100% 03:01時点",
   "widget_weekly": "週間降水確率\n日100% 月100% 火92%\n水97% 木50% 金100%\n土100%",
-  "widget_news_short": "・メゾン・ド・ナイトメア開始\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭は26日\n・萌え袖ニット28日まで無料\n・ツクヨミ試着スポット新設",
-  "widget_news": "・「VRメゾン・ド・ナイトメア」クラファン開始\n・ゆっくり霊夢・魔理沙アバター発売\n・ツクヨミ感謝祭は26日、サンリオ振袖も\n・萌え袖ニット「Melty Snowy Knit」無料\n・VRツクヨミに試着スポット新設",
+  "widget_news_short": "・ゆっくり霊夢・魔理沙発売\n・メゾン・ド・ナイトメアCF\n・ツクヨミ感謝祭は今夜21時\n・マツケンサンバⅡは28日から\n・家庭科ドラゴン×瞬足発売",
+  "widget_news": "・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・メゾン・ド・ナイトメアVRChat化CF開始\n・ツクヨミ感謝祭は12月26日21時開演\n・マツケンサンバⅡ年末年始イベント28日から\n・家庭科のドラゴン×瞬足VRChat向け靴発売",
   "items": [
     {
-      "title": "「VRメゾン・ド・ナイトメア」クラファン開始",
-      "source": "dtimes",
-      "published_at": "2026-12-25T18:35:26+09:00",
-      "url": "https://dtimes.jp/post-1525248/"
+      "title": "ゆっくり霊夢・魔理沙のVRChatアバター販売開始",
+      "source": "産経ニュース",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "url": "https://www.sankei.com/pressrelease/prtimes/QCA57BIJDRI7PDU6UCKYODBSOM/"
     },
     {
-      "title": "ゆっくり霊夢・魔理沙アバター発売",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/168930"
+      "title": "メゾン・ド・ナイトメアVRChat化、クラファン開始",
+      "source": "サンスポ",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "url": "https://www.sanspo.com/pressrelease/atpress/TOCC7KBODBNUXOYZFXZNVOAICQ/"
     },
     {
-      "title": "ツクヨミ感謝祭は26日、サンリオ振袖も登場",
+      "title": "今週のVRCニュース、ツクヨミ感謝祭は12月26日",
       "source": "ぶいなび",
       "published_at": "2026-12-25T09:26:14+09:00",
       "url": "https://vrnavi.jp/weekly-2026-12-25/"
     },
     {
-      "title": "萌え袖ニット「Melty Snowy Knit」28日まで無料",
-      "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-25/a/0x4yhg9"
+      "title": "マツケンサンバⅡ年末年始イベント、12月28日から",
+      "source": "GameWith",
+      "published_at": "2026-12-24T16:06:02+09:00",
+      "url": "https://gamewith.jp/gamedb/11583/articles/67890"
     },
     {
-      "title": "VRツクヨミワールドに試着スポット新設",
-      "source": "PANORA",
-      "url": "https://panora.tokyo/archives/168592"
-    },
-    {
-      "title": "家庭科のドラゴン×瞬足アイテム発売",
-      "source": "KAI-YOU",
-      "published_at": "2026-12-24T18:20:00+09:00",
-      "url": "https://news.yahoo.co.jp/articles/0b40d64d896a2fe54dc8add770b9651c6da79c1b"
-    },
-    {
-      "title": "マツケンサンバⅡ年末年始ライブは28日から",
-      "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-24"
+      "title": "家庭科のドラゴン×瞬足、VRChat向け靴を発売",
+      "source": "MANTANWEB",
+      "published_at": "2026-12-24T10:30:00+09:00",
+      "url": "https://mantan-web.jp/prtimes/article/20261224prt00m200000313a.html"
     }
   ]
 }
