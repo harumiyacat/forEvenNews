@@ -1,1 +1,38 @@
-{"items":[{"published_at":"2026-12-25T11:11:56+09:00","source":"StartHome","title":"「涼宮ハルヒワールド」がサンリオのVRテーマパークに登場へ","url":"https://home.kingsoft.jp/news/app/vrinside/233708.html"},{"published_at":"2026-12-25T09:26:14+09:00","source":"VRNavi","title":"ツクヨミ感謝祭は12月26日、サンリオ振袖・袴も登場","url":"https://vrnavi.jp/weekly-2026-12-25/"},{"source":"Vpick","title":"フルトラ運動ワールド「しゃくらパンチ食堂」","url":"https://vpick.jp/2026-12-24/a/06bjl0k"},{"published_at":"2026-12-24T10:30:00+09:00","source":"MANTANWEB","title":"「家庭科のドラゴン」と「瞬足」のVRChatアイテム発売","url":"https://mantan-web.jp/prtimes/article/20261224prt00m200000313a.html"},{"published_at":"2026-12-23T19:00:00+09:00","source":"MoguLive","title":"『マツケンサンバⅡ』がVRChatに再登場、年末年始にライブ","url":"https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"}],"updated_at":"2026-12-25T13:02:51+09:00","version":1,"widget_icon":"雨","widget_news":"・涼宮ハルヒワールド、1月下旬に登場予定\n・ツクヨミ感謝祭26日21時、サンリオ振袖も\n・フルトラ運動ワールド「しゃくらパンチ食堂」\n・家庭科のドラゴン×瞬足アイテム発売\n・マツケンサンバⅡ、28日から30分ごとライブ","widget_news_short":"・涼宮ハルヒワールド登場へ\n・ツクヨミ感謝祭は26日21時\n・フルトラ運動ワールド登場\n・瞬足ドラゴンのアイテム発売\n・マツケンサンバⅡ再登場へ","widget_rain":"19時ごろやむ","widget_rain2":"明日100% 明後日100% 13:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:21","widget_weather":"2.2°C 小雨 由利本荘\n最高9° 最低2° 雨100%\n風↖東南東4.1m/s 体感-2°","widget_weekly":"週間降水確率\n土100% 日100% 月100%\n火94% 水96% 木68%\n金92%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-25T15:01:32+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "1.9°C 小雨 由利本荘\n最高9° 最低2° 雨100%\n風↖東南東3.9m/s 体感-2°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:21",
+  "widget_rain": "23時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 15:01時点",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火94% 水96% 木68%\n金92%",
+  "widget_news_short": "・ツクヨミ感謝祭は明日26日\n・家庭科のドラゴン×瞬足登場\n・運動ワールドしゃくらパンチ食堂\n・マツケンサンバⅡが再登場",
+  "widget_news": "・ツクヨミ感謝祭は26日 サンリオ振袖・袴も\n・家庭科のドラゴン×瞬足 VRChatアイテム発売\n・フルトラ運動ワールド「しゃくらパンチ食堂」\n・マツケンサンバⅡ再登場 年末年始30分ごと",
+  "items": [
+    {
+      "title": "ツクヨミ感謝祭は12月26日 サンリオの振袖と袴も登場",
+      "source": "ぶいなび",
+      "published_at": "2026-12-25T09:26:14+09:00",
+      "url": "https://vrnavi.jp/weekly-2026-12-25/"
+    },
+    {
+      "title": "家庭科のドラゴン×瞬足 VRChat向けアイテム発売",
+      "source": "毎日キレイ",
+      "published_at": "2026-12-24T10:30:00+09:00",
+      "url": "https://mainichikirei.jp/prtimes/article/20261224prt00m100000249a.html?photo=001"
+    },
+    {
+      "title": "フルトラ運動ワールド「しゃくらパンチ食堂」",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-24/a/06bjl0k"
+    },
+    {
+      "title": "マツケンサンバⅡがVRChatに再登場 年末年始30分ごとにライブ",
+      "source": "MoguLive",
+      "published_at": "2026-12-23T19:00:00+09:00",
+      "url": "https://www.moguravr.com/arrova-vrchat-matsuken-samba-2-new-year-event/"
+    }
+  ]
+}
