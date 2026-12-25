@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T07:02:22+09:00",
+  "updated_at": "2026-12-25T09:02:48+09:00",
   "widget_icon": "くもり",
-  "widget_weather": "1.5°C くもり 由利本荘\n最高10° 最低1° 雨100%\n風←東2.2m/s 体感-2°",
+  "widget_weather": "2.3°C くもり 由利本荘\n最高9° 最低1° 雨100%\n風←東2.4m/s 体感-2°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:21",
   "widget_rain": "12時ごろから",
-  "widget_rain2": "明日100% 明後日100% 07:02時点",
-  "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火96% 水88% 木85%\n金97%",
+  "widget_rain2": "明日100% 明後日100% 09:02時点",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火86% 水90% 木68%\n金92%",
   "widget_news_short": "・サンリオ振袖・袴が発売\n・瞬足ドラゴン発売\n・新アバターRONIN発売\n・マツケンサンバ再登場\n・宇宙スカイボックス生成",
   "widget_news": "・Kimonowa×サンリオ振袖・袴発売\n・家庭科のドラゴン×瞬足アイテム発売\n・YOYOGI MORI新アバターRONIN発売\n・マツケンサンバⅡが年末年始に再登場\n・宇宙スカイボックス生成ツール公開",
   "items": [
@@ -15,13 +15,13 @@
       "title": "Kimonowa×サンリオのVRChat向け振袖・袴発売",
       "source": "にじめん",
       "published_at": "2026-12-24T21:09:26+09:00",
-      "url": "http://home.kingsoft.jp/amp/news/ent/nijimen/693126"
+      "url": "http://home.kingsoft.jp/news/ent/nijimen/693126.html"
     },
     {
       "title": "「家庭科のドラゴン」×「瞬足」VRChatアイテム発売",
-      "source": "MANTANWEB",
+      "source": "毎日キレイ",
       "published_at": "2026-12-24T10:30:00+09:00",
-      "url": "https://mantan-web.jp/prtimes/article/20261224prt00m200000313a.html"
+      "url": "https://mainichikirei.jp/prtimes/article/20261224prt00m100000249a.html"
     },
     {
       "title": "YOYOGI MORI新アバター「RONIN」発売",
