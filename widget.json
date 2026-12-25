@@ -1,13 +1,13 @@
 {
-  "widget_weather": "3.7°C くもり 由利本荘\n最高9° 最低2° 雨100%\n風←東南東2.9m/s 体感0°",
+  "widget_weather": "2.2°C 小雨 由利本荘\n最高9° 最低2° 雨100%\n風↖東南東4.1m/s 体感-2°",
   "widget_sun_time": "16:21",
-  "widget_rain": "13時ごろから",
-  "widget_rain2": "明日100% 明後日100% 11:02時点",
-  "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火86% 水90% 木68%\n金92%",
-  "widget_news_short": "・ツクヨミ感謝祭は26日21時\n・フルトラ運動ワールド登場\n・瞬足ドラゴンのアイテム発売\n・マツケンサンバⅡ再登場へ\n・宇宙スカイボックス生成ツール",
-  "widget_news": "・ツクヨミ感謝祭26日21時、サンリオ振袖も\n・フルトラ運動ワールド「しゃくらパンチ食堂」\n・家庭科のドラゴン×瞬足アイテム発売\n・マツケンサンバⅡ、28日から30分ごとライブ\n・宇宙スカイボックス生成ツール「Sky Forge」",
-  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAACWElEQVR42u2XLVQCQRDHDYQLBAKBQCBcIBgMBoPhAoFgIBgIFwgEA4FgMBjuvQsEA4FAMBgMBAOBYDAQDASCgUC4QCAQLhgIFy6s72YWRb3d21l8pv3Hndkfy+zOxx0dGRkZGRn9m4rNwWzDGIuDiV/L/Qmy8RyzPYXD48ORAfulcfUgZHnC0hR7BwShFjKBXku6zPZnMOP50Gt3vNFXLNaaIbjaAWZufrdm32744kaLWufnXDjflq3rd1xfaUSgwvf2ft1JeYaWFzp0isF0U0y5J6R2qUwX9zVTjZy6JQbAWsM2T2R+A3OfBm3htQvfeDVK7BHtqHOAnoodfHC4oTBt2DKReBTgqG8UaBegFzKXe3CpEKDjZMO7tGrUAOoq1+TuFP7bWP4+YsL9F/oRz25P7giv6kWpBta/ql1LIUQsHNjZN7TXOi7krg+7sjjIyx07+4VYEcpYIK2CDj9n9Nh2nEZGg9vrNLLaml+hz7CoEv1FtIo++4A4Xz2M0aVi1iUlwOdVV5h8Vkh7z/gC8RGwhsDeBOsjtfLihc2lVpsKtRaw7yTdukxsU40hRpZ/2Oc0+u5afFVFldxMFXSsINVU0ob2YAyQ/H1fA9qXQJeaEwIm7CLdNoJ8og8z1jbZ+CSbH4ZkKDa0jqCeYB7XicwSZHdcFpjvcJhxaMmP45qwoRVCPnxb6sxznIPjk4yEYyzsN6oVBZ1eTfmOO8nvekxPr7nM5KAzM1qfu6UzR/nMT6eHmIYMlNqP7S+VidtxU/k7rXBWb2XLdY7/5vPXyMjIyMjI6Ic+ACvOai+elUKLAAAAAElFTkSuQmCC",
+  "widget_rain": "19時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 13:02時点",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月100%\n火94% 水96% 木68%\n金92%",
+  "widget_news_short": "・涼宮ハルヒワールド登場へ\n・ツクヨミ感謝祭は26日21時\n・フルトラ運動ワールド登場\n・瞬足ドラゴンのアイテム発売\n・マツケンサンバⅡ再登場へ",
+  "widget_news": "・涼宮ハルヒワールド、1月下旬に登場予定\n・ツクヨミ感謝祭26日21時、サンリオ振袖も\n・フルトラ運動ワールド「しゃくらパンチ食堂」\n・家庭科のドラゴン×瞬足アイテム発売\n・マツケンサンバⅡ、28日から30分ごとライブ",
+  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAC2klEQVR42u1YEZw6QRReCBaCIAiChSBYOAiCIDg4WAiCg4MgOAiCIAj6/Q4OgiA4CIKDIAiChYMgCILgIFhYCA6CYCFYmP9v32xbc//dmXlbcLDPdufNNzPv2/nee6soiSUmtIxW1rV7AhY6iwPxzN1+GOpdIGtf5NoOg9zNkA8r8ttOvdRtmF2XhNi2eAOkOiPh5jzGxwyOfpx16tXH5mBzfuHW44JOz6etB5Rrw5O/13LMePrTm8xbzaSv99k4mDrlaPcfKX2KOo0DuoSpVshX2aaoVTxmlZ5dDxsbw9gGD0pD1wodS9swiOYqT3mPuDs1GB1jQV9hWiNqeAcygAWFu+RESlIP1nzAIKZqE8ebZEbrDP8gIdaw/KvUj14WPuKRtFzlLvrJ2YmNEteiTWRA12e9aklgZi0iBXpxm4pjsPBd1++N1yFH3w6XpWcizGdf7EqiwBPXds6oXYHzN11bmDKL1ZSiFH1xPRW4vhVw+pZOw/oPTJhwnQZYTStCDE5png8kJQtz+eh9fea57NHik4WrNeS5CC5nmG29KXOeB7D5hs86S57HTrhsjJ3O4TpnEJhpcUxb6KC2xeznYF23Io2pHWECv7CYUD17ki2HdzKSkvdVYiqz2Xyferu6wLEZVIvWkm/rn7Pru3D5IcGaKZGp3pCYi7RM9I09AlK6AVDbliSk81HAFKetwaeAKHPcfbpPU5VYYn/NSit7flV+FkzbvGrUclN7hW8lMwemV0p5emyrTBY9oltJmq+CrRps66SLc1NkAXipkmjhGujHCB6xbX+Z7WrzkBLXgZBBwttj/3tM2AKwz9brjRgFkqJkoALaBTSBcB9Vpo9w87Fo6rA0jViaFvFoyrI06SxNRkJTQlNCk2zDcWealF+/8myGJto4oWmizWSFbVhfgsdP77GHzk6GwzSopQMhi8vONJuQTRoNquTqTGuQqTFpUzWqN/7pTuxv2D/B1njRMFi2YgAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-25T11:02:22+09:00"
+  "updated_at": "2026-12-25T13:02:51+09:00"
 }
