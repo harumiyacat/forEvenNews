@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-2.8°C 雪 由利本荘\n最高6° 最低-3° 雨100%\n風↘北西4.6m/s 体感-8°",
+  "widget_weather": "-2.4°C 雪 由利本荘\n最高6° 最低-3° 雨100%\n風↘西北西4.4m/s 体感-8°",
   "widget_sun_time": "6:58",
-  "widget_rain": "24時間以上つづく",
-  "widget_rain2": "明日100% 明後日100% 21:02時点",
+  "widget_rain": "明日7時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 23:01時点",
   "widget_weekly": "週間降水確率\n日100% 月100% 火96%\n水100% 木61% 金100%\n土100%",
   "widget_news_short": "・ゆっくり霊夢・魔理沙発売\n・メゾン・ド・ナイトメアCF\n・ツクヨミ感謝祭21時開演",
   "widget_news": "・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・メゾン・ド・ナイトメアVRChat化CF開始\n・ツクヨミ感謝祭は12月26日21時開演",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADJUlEQVR42u1YH3zrUBS+MAgUAoNCIRAoBAaFQuFCoTAoDAaDwmAQGBQKhf1+g0KhMBgUAg8KhUEgUCg8KAwCgUKgEBgUBoFA4LxfT9I/by+5f9LAg36Yc+537z3n3O+eG0IuuIALVWsaWpmEet/ewg6x+36rlELZXcAptuPq2ZQ3v+EnouHVeZyDGDLg1s+gVOaQjbBdnPOw9e95/462H8ef+w/xXVHS2X63d4eUa5MoXWuzYDzT4Y9/fdWc5HNwXYTTSHK0/icpLwnrrAjpEof6GVX5nLBSeU6a7N3Isk3R9ilPmoTOzLRVNmiUzlUtyXvO2emidSpL+oTDennmNcqALCmepTBXkoY4540M41XXCneDnHydYW8kAz0/PUov+dNiEb8Jy1X1qJ+MlWykxLW+ARHS1V6vTAHOax+ESI9uM34M7NR1Neo9TRj6tj1OPedx3qdi1+AFHuJNuGcdcJy9ZG7ulVmnV4TUU3GNdKZvC5084WvY+MIBFtNpLKtpdYxBVGH54KXkyxy+5Lzes1wCafG5xqM1YblwDmcW3N2QD5YHZvNV/tZZsjzW3GkLrPQDj7MqwVnhx9SUDuozP/tVnDduCXNq3ziA3VhYiZ51RNvhtYik1FKVmIkstvaSeMcGx/Hx0C36SzZWX3vXEXf6CcjCEbipXiU57YpI9G8DCUrhB4Dy7AtShu+6THNqjn9xEuVMB51yHlUXXPA/QaEqIVru86OpEaJS2dK3wVP0EPrZ1j6EuuKBLUnqAgwcgLds6xuAMwBwJUkfAKL8dk6P0Pwg9zKjFJt0m9KM61qlFFvjDaU1if4oPIrbKr/d30mf+PtcP/25w+zMQUJOHywLR3qWlVFVTcvChntrWXJRTf4gBDmVqARCN/NPLADmPsAwt9P15wAL6TqNat2TOm1UCKk0Tuq0W4uk67QxbRNiTqqHt0CgqgGM9y3XxCSkPW2cJwUOwGjEelUXQQcgigA6pUoWxRryKC3vTvaOxe6Vxame/JmM1bJYe4slto1fy0WvxKiq2IV/q6VmfwLgupxHSJE6bbXKrlPDNgkxbYNccAEHfwAxrPjJWU/7dwAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-26T21:02:40+09:00"
+  "updated_at": "2026-12-26T23:01:57+09:00"
 }
