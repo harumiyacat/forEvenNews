@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-2.4°C 雪 由利本荘\n最高6° 最低-3° 雨100%\n風↘西北西7.5m/s 体感-9°",
+  "widget_weather": "-3.0°C 雪 由利本荘\n最高6° 最低-3° 雨100%\n風↘西北西7.4m/s 体感-10°",
   "widget_sun_time": "16:22",
   "widget_rain": "24時間以上つづく",
-  "widget_rain2": "明日100% 明後日100% 11:02時点",
-  "widget_weekly": "週間降水確率\n日100% 月100% 火96%\n水99% 木52% 金100%\n土100%",
-  "widget_news_short": "・ゆっくり霊夢・魔理沙発売\n・メゾン・ド・ナイトメアCF\n・ツクヨミ感謝祭は今夜21時\n・マツケンサンバⅡは28日から",
-  "widget_news": "・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・メゾン・ド・ナイトメアVRChat化CF開始\n・ツクヨミ感謝祭は12月26日21時開演\n・マツケンサンバⅡ年末年始イベント28日から",
+  "widget_rain2": "明日100% 明後日100% 13:02時点",
+  "widget_weekly": "週間降水確率\n日100% 月100% 火93%\n水99% 木66% 金100%\n土100%",
+  "widget_news_short": "・メゾン・ド・ナイトメアVR化\n・ゆっくり霊夢・魔理沙発売\n・無料ニット28日まで\n・ツクヨミ感謝祭は今夜21時\n・Pose Editor無料公開",
+  "widget_news": "・『メゾン・ド・ナイトメア』VRChatワールド化へ\n・「ゆっくり霊夢」「ゆっくり魔理沙」アバター発売\n・「Melty Snowy Knit」28日まで無料\n・今週のVRCニュース ツクヨミ感謝祭は今夜21時\n・ドラッグでポーズ「Pose Editor」無料公開",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADJUlEQVR42u1YH3zrUBS+MAgUAoNCIRAoBAaFQuFCoTAoDAaDwmAQGBQKhf1+g0KhMBgUAg8KhUEgUCg8KAwCgUKgEBgUBoFA4LxfT9I/by+5f9LAg36Yc+537z3n3O+eG0IuuIALVWsaWpmEet/ewg6x+36rlELZXcAptuPq2ZQ3v+EnouHVeZyDGDLg1s+gVOaQjbBdnPOw9e95/462H8ef+w/xXVHS2X63d4eUa5MoXWuzYDzT4Y9/fdWc5HNwXYTTSHK0/icpLwnrrAjpEof6GVX5nLBSeU6a7N3Isk3R9ilPmoTOzLRVNmiUzlUtyXvO2emidSpL+oTDennmNcqALCmepTBXkoY4540M41XXCneDnHydYW8kAz0/PUov+dNiEb8Jy1X1qJ+MlWykxLW+ARHS1V6vTAHOax+ESI9uM34M7NR1Neo9TRj6tj1OPedx3qdi1+AFHuJNuGcdcJy9ZG7ulVmnV4TUU3GNdKZvC5084WvY+MIBFtNpLKtpdYxBVGH54KXkyxy+5Lzes1wCafG5xqM1YblwDmcW3N2QD5YHZvNV/tZZsjzW3GkLrPQDj7MqwVnhx9SUDuozP/tVnDduCXNq3ziA3VhYiZ51RNvhtYik1FKVmIkstvaSeMcGx/Hx0C36SzZWX3vXEXf6CcjCEbipXiU57YpI9G8DCUrhB4Dy7AtShu+6THNqjn9xEuVMB51yHlUXXPA/QaEqIVru86OpEaJS2dK3wVP0EPrZ1j6EuuKBLUnqAgwcgLds6xuAMwBwJUkfAKL8dk6P0Pwg9zKjFJt0m9KM61qlFFvjDaU1if4oPIrbKr/d30mf+PtcP/25w+zMQUJOHywLR3qWlVFVTcvChntrWXJRTf4gBDmVqARCN/NPLADmPsAwt9P15wAL6TqNat2TOm1UCKk0Tuq0W4uk67QxbRNiTqqHt0CgqgGM9y3XxCSkPW2cJwUOwGjEelUXQQcgigA6pUoWxRryKC3vTvaOxe6Vxame/JmM1bJYe4slto1fy0WvxKiq2IV/q6VmfwLgupxHSJE6bbXKrlPDNgkxbYNccAEHfwAxrPjJWU/7dwAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-26T11:02:22+09:00"
+  "updated_at": "2026-12-26T13:02:30+09:00"
 }
