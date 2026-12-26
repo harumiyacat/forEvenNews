@@ -1,1 +1,56 @@
-{"items":[{"published_at":"2026-12-25T18:15:00+09:00","source":"エキサイトニュース","title":"ゆっくり霊夢・魔理沙のVRChatアバター発売","url":"http://www.excite.co.jp/news/article/prtimes_2026-12-25-101057-26/"},{"published_at":"2026-12-25T18:00:00+09:00","source":"StartHome","title":"メゾン・ド・ナイトメアがVRChatワールド化へ","url":"https://home.kingsoft.jp/news/life/prenew_life/657387.html"},{"published_at":"2026-12-25T11:00:00+09:00","source":"AIGamer","title":"VRChat、ワールドのAI利用申告を必須化","url":"https://www.aigamer.gg/news/vrchat-ai-usage-labels-worlds-avatar-marketplace"},{"source":"VRNavi","title":"ツクヨミ感謝祭は26日、サンリオ振袖も登場","url":"https://vrnavi.jp/weekly-2026-12-25/?vnt_lang=en"}],"updated_at":"2026-12-27T03:02:03+09:00","version":1,"widget_icon":"雪","widget_news":"・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・メゾン・ド・ナイトメアがVRChatワールド化へ\n・VRChat、ワールドのAI利用申告を必須化\n・ツクヨミ感謝祭は26日、サンリオ振袖も登場","widget_news_short":"・ゆっくり霊夢・魔理沙アバター発売\n・メゾン・ド・ナイトメアVR化へ\n・VRChat、AI利用申告を必須化\n・ツクヨミ感謝祭は26日開催","widget_rain":"7時ごろやむ","widget_rain2":"明日100% 明後日100% 03:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:22","widget_weather":"-1.1°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風↘西北西3.2m/s 体感-6°","widget_weekly":"週間降水確率\n月100% 火94% 水100%\n木68% 金100% 土100%\n日100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-27T05:02:21+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-0.3°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風↘西北西3.5m/s 体感-5°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:22",
+  "widget_rain": "7時ごろやむ",
+  "widget_rain2": "明日100% 明後日94% 05:02時点",
+  "widget_weekly": "週間降水確率\n月100% 火94% 水100%\n木68% 金100% 土100%\n日100%",
+  "widget_news_short": "・ゆっくり霊夢・魔理沙発売\n・振袖「羊華」セール中\n・よけるアヒル無料配布\n・メゾン・ド・ナイトメアCF\n・マツケンサンバ28日から",
+  "widget_news": "・ゆっくり霊夢・魔理沙発売 各1200Credits\n・振袖「羊華」1月10日まで単品900円から\n・なでるとよける無料アヒル「ちかよんなダック」\n・『メゾン・ド・ナイトメア』VRChat化へCF開始\n・「マツケンサンバⅡ」28日から30分ごとライブ",
+  "items": [
+    {
+      "title": "ゆっくり霊夢・魔理沙のVRChatアバター発売",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-26/a/1ad9pp8"
+    },
+    {
+      "title": "振袖「羊華」1月10日までセール、単品900円から",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-26/a/1ad9pp8"
+    },
+    {
+      "title": "なでるとよける無料アヒル「ちかよんなダック」",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-26/a/1ad9pp8"
+    },
+    {
+      "title": "『メゾン・ド・ナイトメア』VRChatワールド化へCF開始",
+      "source": "StartHome",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "url": "https://home.kingsoft.jp/news/life/prenew_life/657387.html"
+    },
+    {
+      "title": "「マツケンサンバⅡ」28日から30分ごとにライブ",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-25/a/00gyghe"
+    },
+    {
+      "title": "萌え袖ニット「Melty Snowy Knit」28日まで無料",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-25/a/00gyghe"
+    },
+    {
+      "title": "YOYOGI MORI新作アバター「RONIN」発売",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-25/a/00gyghe"
+    },
+    {
+      "title": "Unityでポーズ付けできる無料ツール「Pose Editor」",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-25/a/00gyghe"
+    }
+  ]
+}
