@@ -1,1 +1,33 @@
-{"items":[{"published_at":"2026-12-25T19:20:00+09:00","source":"KAI-YOU","title":"ゆっくり霊夢・魔理沙のVRChatアバター販売開始","url":"https://kai-you.net/article/97562"},{"published_at":"2026-12-25T18:00:00+09:00","source":"サンスポ","title":"メゾン・ド・ナイトメアVRChat化、クラファン開始","url":"https://www.sanspo.com/pressrelease/atpress/TOCC7KBODBNUXOYZFXZNVOAICQ/"},{"published_at":"2026-12-25T09:26:14+09:00","source":"ぶいなび","title":"今週のVRCニュース、ツクヨミ感謝祭は12月26日","url":"https://vrnavi.jp/weekly-2026-12-25/"}],"updated_at":"2026-12-26T21:02:40+09:00","version":1,"widget_icon":"雪","widget_news":"・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・メゾン・ド・ナイトメアVRChat化CF開始\n・ツクヨミ感謝祭は12月26日21時開演","widget_news_short":"・ゆっくり霊夢・魔理沙発売\n・メゾン・ド・ナイトメアCF\n・ツクヨミ感謝祭21時開演","widget_rain":"24時間以上つづく","widget_rain2":"明日100% 明後日100% 21:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:58","widget_weather":"-2.8°C 雪 由利本荘\n最高6° 最低-3° 雨100%\n風↘北西4.6m/s 体感-8°","widget_weekly":"週間降水確率\n日100% 月100% 火96%\n水100% 木61% 金100%\n土100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-26T23:01:57+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-2.4°C 雪 由利本荘\n最高6° 最低-3° 雨100%\n風↘西北西4.4m/s 体感-8°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:58",
+  "widget_rain": "明日7時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 23:01時点",
+  "widget_weekly": "週間降水確率\n日100% 月100% 火96%\n水100% 木61% 金100%\n土100%",
+  "widget_news_short": "・ゆっくり霊夢・魔理沙発売\n・メゾン・ド・ナイトメアCF\n・ツクヨミ感謝祭21時開演",
+  "widget_news": "・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・メゾン・ド・ナイトメアVRChat化CF開始\n・ツクヨミ感謝祭は12月26日21時開演",
+  "items": [
+    {
+      "title": "ゆっくり霊夢・魔理沙のVRChatアバター販売開始",
+      "source": "KAI-YOU",
+      "published_at": "2026-12-25T19:20:00+09:00",
+      "url": "https://kai-you.net/article/97562"
+    },
+    {
+      "title": "メゾン・ド・ナイトメアVRChat化、クラファン開始",
+      "source": "サンスポ",
+      "published_at": "2026-12-25T18:00:00+09:00",
+      "url": "https://www.sanspo.com/pressrelease/atpress/TOCC7KBODBNUXOYZFXZNVOAICQ/"
+    },
+    {
+      "title": "今週のVRCニュース、ツクヨミ感謝祭は12月26日",
+      "source": "ぶいなび",
+      "published_at": "2026-12-25T09:26:14+09:00",
+      "url": "https://vrnavi.jp/weekly-2026-12-25/"
+    }
+  ]
+}
