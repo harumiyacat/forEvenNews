@@ -1,1 +1,51 @@
-{"items":[{"published_at":"2026-12-27","source":"livestreamers.co.jp","title":"ネズミのアバター「ハニチュ」、元日0時にBOOTH発売","url":"https://livestreamers.co.jp/vrchat/news/honeychu-mouse-avatar-booth-2027-launch"},{"published_at":"2026-12-27","source":"livestreamers.co.jp","title":"頭の内側を隠すギミック「ゴッツン」がBOOTHに登場","url":"https://livestreamers.co.jp/vrchat/news/gottsun-shader-gimmick-head-inside-hidden-booth"},{"published_at":"2026-12-27","source":"RBB TODAY","title":"「ツクヨミ感謝祭」VRChatアーカイブは1月17日まで","url":"https://www.rbbtoday.com/release/prtimes2-today/20261227/1438045.html"},{"published_at":"2026-12-26","source":"Vpick","title":"ゆっくり霊夢・魔理沙のVRChatアバター発売","url":"https://vpick.jp/2026-12-26/a/15limsw"},{"published_at":"2026-12-26T03:01:14+09:00","source":"Allousa","title":"VRChat、Steam人気32位で同時接続6万人超","url":"https://allousa.com/news/vrchat-is-trending-on-steam-what-to-know-before-you-play"}],"updated_at":"2026-12-27T21:03:08+09:00","version":1,"widget_icon":"雪","widget_news":"・ハニチュ、元日0時にBOOTH発売6000円\n・頭の内側を隠す「ゴッツン」BOOTH登場980円\n・ツクヨミ感謝祭アーカイブ1月17日まで\n・ゆっくり霊夢・魔理沙アバター発売1200Cr\n・VRChat、Steam人気32位・同時接続6万人超","widget_news_short":"・ハニチュ元日0時発売\n・ゴッツンBOOTH登場\n・ツクヨミ感謝祭アーカイブ\n・ゆっくり霊夢・魔理沙発売\n・VRChat同時接続6万人超","widget_rain":"明日0時ごろやむ","widget_rain2":"明日100% 明後日100% 21:03時点","widget_sun_kind":"日の出","widget_sun_time":"6:58","widget_weather":"-2.4°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風←東南東2.4m/s 体感-6°","widget_weekly":"週間降水確率\n月100% 火100% 水100%\n木85% 金100% 土100%\n日100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-27T23:02:32+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-2.9°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風←東南東2.6m/s 体感-7°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:58",
+  "widget_rain": "明日0時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 23:02時点",
+  "widget_weekly": "週間降水確率\n月100% 火100% 水100%\n木85% 金100% 土100%\n日100%",
+  "widget_news_short": "・ツクヨミ感謝祭に5.7万人\n・ハニチュ元日0時発売\n・ゴッツンBOOTH登場\n・メゾンVRChat化クラファン\n・ゆっくり霊夢・魔理沙発売",
+  "widget_news": "・ツクヨミ感謝祭に5.7万人集結、訪問50万人超\n・ハニチュ、元日0時にBOOTH発売6000円\n・頭の内側を隠す「ゴッツン」BOOTH登場980円\n・「メゾン・ド・ナイトメア」VRChat化へクラファン\n・ゆっくり霊夢・魔理沙アバター発売1200Cr",
+  "items": [
+    {
+      "title": "「ツクヨミ感謝祭」に5.7万人集結、訪問50万人超",
+      "source": "PANORA",
+      "published_at": "2026-12-27",
+      "url": "https://panora.tokyo/archives/169144"
+    },
+    {
+      "title": "ネズミのアバター「ハニチュ」、元日0時にBOOTH発売",
+      "source": "livestreamers.co.jp",
+      "published_at": "2026-12-27",
+      "url": "https://livestreamers.co.jp/vrchat/news/honeychu-mouse-avatar-booth-2027-launch"
+    },
+    {
+      "title": "頭の内側を隠すギミック「ゴッツン」がBOOTHに登場",
+      "source": "livestreamers.co.jp",
+      "published_at": "2026-12-27",
+      "url": "https://livestreamers.co.jp/vrchat/news/gottsun-shader-gimmick-head-inside-hidden-booth"
+    },
+    {
+      "title": "『メゾン・ド・ナイトメア』VRChat化へクラファン開始",
+      "source": "Tabletop Cyclone",
+      "published_at": "2026-12-27",
+      "url": "https://www.tabletopcyclone.com/articles/weekly-2026-12-27/"
+    },
+    {
+      "title": "ゆっくり霊夢・魔理沙のVRChatアバター発売",
+      "source": "Vpick",
+      "published_at": "2026-12-26",
+      "url": "https://vpick.jp/2026-12-26/a/15limsw"
+    },
+    {
+      "title": "VRChat、Steam人気32位で同時接続6万人超",
+      "source": "Allousa",
+      "published_at": "2026-12-26T03:01:14+09:00",
+      "url": "https://allousa.com/news/vrchat-is-trending-on-steam-what-to-know-before-you-play"
+    }
+  ]
+}
