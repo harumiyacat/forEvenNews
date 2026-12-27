@@ -1,1 +1,39 @@
-{"items":[{"source":"livestreamers.co.jp","title":"ローラースケートで走るアバター「ハニチュ」元日発売","url":"https://livestreamers.co.jp/vrchat/news/honeychu-mouse-avatar-booth-2027-launch"},{"source":"RBB TODAY","title":"あしびかんぱにー、「ツクヨミ感謝祭」の制作を担当","url":"https://www.rbbtoday.com/release/prtimes2-today/20261227/1438045.html"},{"published_at":"2026-12-25T19:20:00+09:00","source":"KAI-YOU","title":"ゆっくり霊夢＆魔理沙、VRChatアバターとして発売","url":"https://kai-you.net/article/97562"}],"updated_at":"2026-12-27T13:02:00+09:00","version":1,"widget_icon":"雪","widget_news":"・「ハニチュ」2027年元日0時、6,000円で発売\n・ツクヨミ感謝祭アーカイブは1月17日まで\n・ゆっくり霊夢＆魔理沙発売、各1,200Credits","widget_news_short":"・アバター「ハニチュ」元日発売\n・ツクヨミ感謝祭、1月17日まで\n・ゆっくり霊夢・魔理沙発売","widget_rain":"23時ごろやむ","widget_rain2":"明日100% 明後日100% 13:01時点","widget_sun_kind":"日の入り","widget_sun_time":"16:22","widget_weather":"-0.3°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風↘北西3.2m/s 体感-5°","widget_weekly":"週間降水確率\n月100% 火100% 水100%\n木73% 金100% 土100%\n日100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-27T15:08:00+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-0.6°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風↘北西3.3m/s 体感-5°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:22",
+  "widget_rain": "明日0時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 15:08時点",
+  "widget_weekly": "週間降水確率\n月100% 火100% 水100%\n木73% 金100% 土100%\n日100%",
+  "widget_news_short": "・ツクヨミ感謝祭アーカイブあり\n・ハニチュ元日0時発売\n・同時接続89,979人記録\n・VRC音楽祭今夜・全16組",
+  "widget_news": "・ツクヨミ感謝祭、アーカイブ公演は1月17日まで\n・アバター「ハニチュ」元日0時にBOOTH発売\n・VRChat、Steam同時接続89,979人を記録\n・VRC音楽祭2026、今夜配信・出演は全16組",
+  "items": [
+    {
+      "title": "ツクヨミ感謝祭、アーカイブ公演は1月17日まで",
+      "source": "MANTANWEB",
+      "published_at": "2026-12-27T10:00:00+09:00",
+      "url": "https://mantan-web.jp/prtimes/article/20261227prt00m200000056a.html"
+    },
+    {
+      "title": "アバター「ハニチュ」元日0時にBOOTH発売",
+      "source": "livestreamers.co.jp",
+      "published_at": "2026-12-27",
+      "url": "https://livestreamers.co.jp/vrchat/news/honeychu-mouse-avatar-booth-2027-launch"
+    },
+    {
+      "title": "VRChat、Steam同時接続89,979人を記録",
+      "source": "SteamDB",
+      "published_at": "2026-12-26",
+      "url": "https://store.steampowered.com/news/group/4777282/view/398169224348961600?l=japanese"
+    },
+    {
+      "title": "VRC音楽祭2026、今夜配信・出演は全16組",
+      "source": "V/WIRE",
+      "published_at": "2026-12-25T17:11:04+09:00",
+      "url": "https://vtuberwire.com/articles/15090/"
+    }
+  ]
+}
