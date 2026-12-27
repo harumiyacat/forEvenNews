@@ -1,1 +1,32 @@
-{"items":[{"published_at":"2026-12-27T10:00:00+09:00","source":"MANTANWEB","title":"ツクヨミ感謝祭、アーカイブ公演は1月17日まで","url":"https://mantan-web.jp/prtimes/article/20261227prt00m200000056a.html"},{"published_at":"2026-12-27","source":"livestreamers.co.jp","title":"アバター「ハニチュ」元日0時にBOOTH発売","url":"https://livestreamers.co.jp/vrchat/news/honeychu-mouse-avatar-booth-2027-launch"},{"published_at":"2026-12-26","source":"SteamDB","title":"VRChat、Steam同時接続89,979人を記録","url":"https://store.steampowered.com/news/group/4777282/view/398169224348961600?l=japanese"},{"published_at":"2026-12-25T18:00:00+09:00","source":"産経ニュース","title":"ゆっくり霊夢・魔理沙アバター販売開始","url":"https://www.sankei.com/pressrelease/prtimes/QCA57BIJDRI7PDU6UCKYODBSOM/"},{"published_at":"2026-12-25T17:11:04+09:00","source":"V/WIRE","title":"VRC音楽祭2026、今夜配信・出演は全16組","url":"https://vtuberwire.com/articles/15090/"}],"updated_at":"2026-12-27T17:17:51+09:00","version":1,"widget_icon":"雪","widget_news":"・ツクヨミ感謝祭、アーカイブ公演は1月17日まで\n・アバター「ハニチュ」元日0時にBOOTH発売\n・VRChat、Steam同時接続89,979人を記録\n・ゆっくり霊夢・魔理沙アバター販売開始\n・VRC音楽祭2026、今夜配信・出演は全16組","widget_news_short":"・ツクヨミ感謝祭アーカイブあり\n・ハニチュ元日0時発売\n・同時接続89,979人記録\n・ゆっくり霊夢・魔理沙発売\n・VRC音楽祭今夜・全16組","widget_rain":"23時ごろやむ","widget_rain2":"明日100% 明後日100% 17:17時点","widget_sun_kind":"日の出","widget_sun_time":"6:58","widget_weather":"-0.8°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風↘北西2.7m/s 体感-5°","widget_weekly":"週間降水確率\n月100% 火100% 水100%\n木73% 金100% 土100%\n日100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-27T19:02:10+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-1.3°C 雪 由利本荘\n最高0° 最低-3° 雨100%\n風↙北東1.5m/s 体感-5°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:58",
+  "widget_rain": "23時ごろやむ",
+  "widget_rain2": "明日100% 明後日100% 19:02時点",
+  "widget_weekly": "週間降水確率\n月100% 火100% 水100%\n木73% 金100% 土100%\n日100%",
+  "widget_news_short": "・Steam同時接続8.4万人\n・ツクヨミ感謝祭アーカイブ1/17まで\n・ハニチュ元日発売6,000円",
+  "widget_news": "・Steam同時接続8.4万人、90日ぶり高水準\n・ツクヨミ感謝祭アーカイブ公演は来年1月17日まで\n・アバター「ハニチュ」元日0時発売6,000円",
+  "items": [
+    {
+      "title": "VRChat、Steam同時接続8.4万人で過去90日最高",
+      "source": "GETOCK",
+      "published_at": "2026-12-27T16:35:00+09:00",
+      "url": "https://getock.app/news/vrchat-player-count-hits-a-90-day-high-84k-on-steam"
+    },
+    {
+      "title": "ツクヨミ感謝祭アーカイブ公演は2027年1月17日まで",
+      "source": "MANTANWEB",
+      "published_at": "2026-12-27T10:00:00+09:00",
+      "url": "https://mantan-web.jp/prtimes/article/20261227prt00m200000056a.html"
+    },
+    {
+      "title": "ネズミの子アバター「ハニチュ」元日0時に6,000円で発売",
+      "source": "livestreamers.co.jp",
+      "url": "https://livestreamers.co.jp/vrchat/news/honeychu-mouse-avatar-booth-2027-launch"
+    }
+  ]
+}
