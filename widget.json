@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-3.3°C 晴れ 由利本荘\n最高7° 最低-3° 雨100%\n風←東南東3.2m/s 体感-8°",
+  "widget_weather": "-1.8°C 晴れ 由利本荘\n最高6° 最低-3° 雨100%\n風↖東南東3.1m/s 体感-7°",
   "widget_sun_time": "16:23",
-  "widget_rain": "6時ごろから",
-  "widget_rain2": "明日100% 明後日100% 01:03時点",
+  "widget_rain": "5時ごろから",
+  "widget_rain2": "明日100% 明後日100% 03:02時点",
   "widget_weekly": "週間降水確率\n火100% 水100% 木69%\n金100% 土100% 日100%\n月98%",
   "widget_news_short": "・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭に5.7万人\n・ハニチュ元日0時発売\n・ゴッツンBOOTH登場\n・メゾンVRChat化クラファン",
   "widget_news": "・ゆっくり霊夢・魔理沙発売1200Cr\n・ツクヨミ感謝祭に5.7万人集結、訪問50万人超\n・ハニチュ、元日0時にBOOTH発売6000円\n・頭の内側を隠す「ゴッツン」BOOTH登場980円\n・「メゾン・ド・ナイトメア」VRChat化へクラファン",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAB40lEQVR42u2YLbKDMBCAEQhEJbICieAICERlJaLH4AAIboFAIiIRCAQCwRE4QA+AqEBUILZDIDzekL4Jge2b6WRVm2S/WZLsXzRNiZIvkltR3I5mXgEArgdDswGaHQytBmiloF8PdVPiiUI9krpCzB6g98Wg/rBWhJoO6itqNIxGHCZAKgAlwKOeSoDyxGMCEYB6PZeq2TbXTug9kU3131Dllm1avpE5K7T6+yV6u5E5U8/svxMkVVVVSeCwkfNm5kRtxt9meIdZ7qE5jjabmZrmt9DQ4zbCDn5JFxr0MjTQ+ludVR+/3WlgJc24CWddMg5cOuBId9kTmy494zxqQuoH+9fvoDqTnc94Chpu/JxsdWSZxrSfufUzZuXTvhqS0HDUjzjxCiCUY5odj8monbnD0Hw9ke8wlfrR01pPWPS07lJHT+2JeVMxnZK5AAHV5CYgl04FInVdVk0S0bSR0DvPX0u9IKFpJmJaGacmvC3csJzzZ82H1nNuLRdq6/q1WDq3zaDkj+Q4QO2lVvEZKMrnoxwUzpX6yOVHcVOcgIIS+lCCNE46QUl8OCn68GICo+zBKNAwSkmMohejPMdoJDBaHpTmDKWNRGl4UVpzlEcE9dqjoB956kR5lEV5Plai5D/lBeJR44rOaJHmAAAAAElFTkSuQmCC",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-28T01:03:51+09:00"
+  "updated_at": "2026-12-28T03:02:54+09:00"
 }
