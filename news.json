@@ -1,21 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T03:02:26+09:00",
-  "widget_icon": "晴れときどきくもり",
-  "widget_weather": "2.0°C 晴れときどきくもり 由利本荘\n最高3° 最低-1° 雨100%\n風↘北西3.5m/s 体感-3°",
+  "updated_at": "2026-12-29T05:08:09+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "1.4°C 小雨 由利本荘\n最高3° 最低-1° 雨100%\n風↘北西2.7m/s 体感-3°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:24",
-  "widget_rain": "5時ごろから",
-  "widget_rain2": "明日100% 明後日66% 03:02時点",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日66% 05:08時点",
   "widget_weekly": "週間降水確率\n水100% 木66% 金100%\n土100% 日100% 月100%\n火100%",
-  "widget_news_short": "・VRC音楽祭2026、16組が出演\n・VRChat同時接続が過去最多約9万人\n・年末年始おすすめワールド6選",
-  "widget_news": "・VRC音楽祭2026開催、16組が出演し視聴約2,800\n・VRChatのPC版同時接続が過去最多の約9万人\n・年末年始に行きたいVRChatワールド6選",
+  "widget_news_short": "・VRC音楽祭、16組が出演\n・ゆっくり霊夢・魔理沙発売\n・超かぐや姫！感謝祭レポ\n・VRChat同接、過去最多\n・年末年始おすすめワールド6選",
+  "widget_news": "・VRC音楽祭2026開催、16組が出演\n・ゆっくり霊夢・魔理沙アバター発売\n・「超かぐや姫！」感謝祭ライブレポ\n・VRChatのPC版同接が過去最多約9万人\n・年末年始に行きたいワールド6選",
   "items": [
     {
       "title": "VRC音楽祭2026開催、16組が出演",
       "source": "エキサイトニュース",
       "published_at": "2026-12-28T14:45:00+09:00",
       "url": "http://www.excite.co.jp/news/article/prtimes_2026-12-28-49339-213/"
+    },
+    {
+      "title": "東方Projectの「ゆっくり霊夢・魔理沙」VRChatアバター発売",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T13:00:00+09:00",
+      "url": "https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"
+    },
+    {
+      "title": "「超かぐや姫！」ツクヨミ感謝祭ライブレポート",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "url": "https://www.moguravr.com/tsukuyomi-kanshasai-report/"
     },
     {
       "title": "VRChatのPC版同時接続が過去最多の約9万人",
@@ -28,6 +40,12 @@
       "source": "MoguLive",
       "published_at": "2026-12-28T10:00:00+09:00",
       "url": "https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"
+    },
+    {
+      "title": "映えるVRChatワールド「TSUGIHAGI TOWER」",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-world-tsugihagi-tower/"
     }
   ]
 }
