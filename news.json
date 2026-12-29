@@ -1,1 +1,61 @@
-{"items":[{"published_at":"2026-12-28T14:45:00+09:00","source":"エキサイトニュース","title":"VRC音楽祭2026開催、16組が出演","url":"http://www.excite.co.jp/news/article/prtimes_2026-12-28-49339-213/"},{"published_at":"2026-12-28T13:00:00+09:00","source":"MoguLive","title":"東方Projectの「ゆっくり霊夢・魔理沙」VRChatアバター発売","url":"https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"},{"published_at":"2026-12-28T11:00:00+09:00","source":"MoguLive","title":"「超かぐや姫！」ツクヨミ感謝祭ライブレポート","url":"https://www.moguravr.com/tsukuyomi-kanshasai-report/"},{"published_at":"2026-12-28T10:06:29+09:00","source":"Yahoo!ニュース","title":"VRChatのPC版同時接続が過去最多の約9万人","url":"https://news.yahoo.co.jp/expert/articles/12c703afafa6315238d8deee5b49ed363877e2ea"},{"published_at":"2026-12-28T10:00:00+09:00","source":"MoguLive","title":"年末年始に行きたいVRChatワールド6選","url":"https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"},{"published_at":"2026-12-28T10:00:00+09:00","source":"MoguLive","title":"映えるVRChatワールド「TSUGIHAGI TOWER」","url":"https://www.moguravr.com/vrchat-world-tsugihagi-tower/"},{"source":"PANORA","title":"バーチャルピューロで12/31に年越しイベント","url":"https://panora.tokyo/archives/169175"}],"updated_at":"2026-12-29T07:26:00+09:00","version":1,"widget_icon":"雨","widget_news":"・VRC音楽祭2026開催、16組が出演\n・ゆっくり霊夢・魔理沙アバター発売\n・「超かぐや姫！」感謝祭ライブレポ\n・VRChatのPC版同接が過去最多約9万人\n・年末年始に行きたいワールド6選","widget_news_short":"・VRC音楽祭、16組が出演\n・ゆっくり霊夢・魔理沙発売\n・超かぐや姫！感謝祭レポ\n・VRChat同接、過去最多\n・年末年始おすすめワールド6選","widget_rain":"24時間以上つづく","widget_rain2":"明日100% 明後日66% 07:26時点","widget_sun_kind":"日の入り","widget_sun_time":"16:24","widget_weather":"0.0°C 小雨 由利本荘\n最高3° 最低-1° 雨100%\n風↙北東1.3m/s 体感-3°","widget_weekly":"週間降水確率\n水100% 木66% 金100%\n土100% 日100% 月100%\n火100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-29T09:08:31+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-0.4°C 雪 由利本荘\n最高3° 最低-1° 雨100%\n風←東1.5m/s 体感-4°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:24",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日100% 09:08時点",
+  "widget_weekly": "週間降水確率\n水100% 木83% 金100%\n土100% 日100% 月100%\n火99%",
+  "widget_news_short": "・VRC音楽祭2026開催\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭レポート\n・年末年始おすすめワールド\n・TSUGIHAGI TOWER",
+  "widget_news": "・VRC音楽祭2026、16組が出演\n・東方「ゆっくり霊夢・魔理沙」発売\n・「超かぐや姫！」感謝祭ライブレポート\n・年末年始に行きたいおすすめワールド6選\n・映えるワールド「TSUGIHAGI TOWER」",
+  "items": [
+    {
+      "title": "VRChat発の年末音楽番組「VRC音楽祭2026」開催、16組出演",
+      "source": "Infoseekニュース",
+      "published_at": "2026-12-28T14:45:23+09:00",
+      "url": "https://news.infoseek.co.jp/article/prtimes_000000213_000049339/"
+    },
+    {
+      "title": "東方Project「ゆっくり霊夢・魔理沙」VRChatアバター発売",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T13:00:00+09:00",
+      "url": "https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"
+    },
+    {
+      "title": "「超かぐや姫！」ツクヨミ感謝祭ライブレポート、再演は1月2日から",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "url": "https://www.moguravr.com/tsukuyomi-kanshasai-report/"
+    },
+    {
+      "title": "VRChat年末年始に行きたいおすすめワールド6選【2026年版】",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"
+    },
+    {
+      "title": "映えるVRChatワールド、天まで届きそうな塔「TSUGIHAGI TOWER」",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-world-tsugihagi-tower/"
+    },
+    {
+      "title": "VRChat新作人気急上昇、Booth週間TOP30【12月28日号】",
+      "source": "VRCFinder",
+      "url": "https://vrcfinder.net/ja/blog/weekly-report/rising-snapshot-2026w53/"
+    },
+    {
+      "title": "VRChatのSteam同時接続数が過去最高の約9万人に",
+      "source": "2game.info",
+      "published_at": "2026-12-28T04:17:00+09:00",
+      "url": "https://www.2game.info/news/20261228-vrchat-steam-record-89979.html"
+    },
+    {
+      "title": "VRChat「バーチャルピューロ」で12月31日に年越しイベント",
+      "source": "PANORA",
+      "url": "https://panora.tokyo/archives/169175"
+    }
+  ]
+}
