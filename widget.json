@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-0.3°C 雪 由利本荘\n最高2° 最低-3° 雨100%\n風↘西北西7.3m/s 体感-7°",
+  "widget_weather": "-0.3°C 雪 由利本荘\n最高2° 最低-3° 雨100%\n風↘西北西6.6m/s 体感-7°",
   "widget_sun_time": "16:24",
   "widget_rain": "13時ごろやむ",
-  "widget_rain2": "明日57% 明後日100% 05:01時点",
+  "widget_rain2": "明日57% 明後日100% 07:02時点",
   "widget_weekly": "週間降水確率\n木57% 金100% 土100%\n日100% 月100% 火100%\n水94%",
-  "widget_news_short": "・サイバーフォーミュラ展1/9\n・Steam同接約9万人で最高\n・超かぐや姫！大みそか年越し\n・VRC音楽祭16組が出演\n・ゆっくり霊夢・魔理沙発売",
-  "widget_news": "・サイバーフォーミュラVRChat展示会1月9日から\n・VRChat Steam同接約9万人で過去最高\n・「超かぐや姫！」VRツクヨミで大みそか年越し企画\n・「VRC音楽祭2026」16組が出演し配信\n・東方「ゆっくり霊夢・魔理沙」VRChatアバター発売",
+  "widget_news_short": "・Steam過去最高同接約9万人\n・ツクヨミで12/31年越し企画\n・VRC音楽祭に16組が出演\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭レポート",
+  "widget_news": "・VRChat Steam版で過去最高同接約9万人\n・「超かぐや姫！」ツクヨミで12/31年越し\n・VRChat発「VRC音楽祭2026」に16組出演\n・東方「ゆっくり霊夢・魔理沙」アバター発売\n・「超かぐや姫！」感謝祭ライブレポート",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADJUlEQVR42u1YH3zrUBS+MAgUAoNCIRAoBAaFQuFCoTAoDAaDwmAQGBQKhf1+g0KhMBgUAg8KhUEgUCg8KAwCgUKgEBgUBoFA4LxfT9I/by+5f9LAg36Yc+537z3n3O+eG0IuuIALVWsaWpmEet/ewg6x+36rlELZXcAptuPq2ZQ3v+EnouHVeZyDGDLg1s+gVOaQjbBdnPOw9e95/462H8ef+w/xXVHS2X63d4eUa5MoXWuzYDzT4Y9/fdWc5HNwXYTTSHK0/icpLwnrrAjpEof6GVX5nLBSeU6a7N3Isk3R9ilPmoTOzLRVNmiUzlUtyXvO2emidSpL+oTDennmNcqALCmepTBXkoY4540M41XXCneDnHydYW8kAz0/PUov+dNiEb8Jy1X1qJ+MlWykxLW+ARHS1V6vTAHOax+ESI9uM34M7NR1Neo9TRj6tj1OPedx3qdi1+AFHuJNuGcdcJy9ZG7ulVmnV4TUU3GNdKZvC5084WvY+MIBFtNpLKtpdYxBVGH54KXkyxy+5Lzes1wCafG5xqM1YblwDmcW3N2QD5YHZvNV/tZZsjzW3GkLrPQDj7MqwVnhx9SUDuozP/tVnDduCXNq3ziA3VhYiZ51RNvhtYik1FKVmIkstvaSeMcGx/Hx0C36SzZWX3vXEXf6CcjCEbipXiU57YpI9G8DCUrhB4Dy7AtShu+6THNqjn9xEuVMB51yHlUXXPA/QaEqIVru86OpEaJS2dK3wVP0EPrZ1j6EuuKBLUnqAgwcgLds6xuAMwBwJUkfAKL8dk6P0Pwg9zKjFJt0m9KM61qlFFvjDaU1if4oPIrbKr/d30mf+PtcP/25w+zMQUJOHywLR3qWlVFVTcvChntrWXJRTf4gBDmVqARCN/NPLADmPsAwt9P15wAL6TqNat2TOm1UCKk0Tuq0W4uk67QxbRNiTqqHt0CgqgGM9y3XxCSkPW2cJwUOwGjEelUXQQcgigA6pUoWxRryKC3vTvaOxe6Vxame/JmM1bJYe4slto1fy0WvxKiq2IV/q6VmfwLgupxHSJE6bbXKrlPDNgkxbYNccAEHfwAxrPjJWU/7dwAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-30T05:01:32+09:00"
+  "updated_at": "2026-12-30T07:02:47+09:00"
 }
