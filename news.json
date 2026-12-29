@@ -1,1 +1,63 @@
-{"items":[{"published_at":"2026-12-29T10:20:00+09:00","source":"PANORA","title":"「超かぐや姫！」VRツクヨミで12/31年越し企画","url":"https://panora.tokyo/archives/169391"},{"published_at":"2026-12-28T14:30:00+09:00","source":"MANTANWEB","title":"VRChat発「VRC音楽祭2026」16組出演で開催","url":"https://mantan-web.jp/prtimes/article/20261228prt00m200000579a.html"},{"published_at":"2026-12-28T13:00:00+09:00","source":"MoguLive","title":"東方「ゆっくり霊夢・魔理沙」VRChatアバター発売","url":"https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"},{"published_at":"2026-12-28T12:42:11+09:00","source":"Inven Global","title":"VRChat、Steam同時接続89,979人の最高記録","url":"https://www.invenglobal.com/articles/30519/vrchat-hits-a-record-89979-steam-players-during-kaguyas-concert"},{"published_at":"2026-12-28T11:00:00+09:00","source":"MoguLive","title":"「超かぐや姫！」ツクヨミ感謝祭ライブレポート","url":"https://www.moguravr.com/tsukuyomi-kanshasai-report/"},{"published_at":"2026-12-28T10:00:00+09:00","source":"MoguLive","title":"VRChat年末年始に行きたいおすすめワールド6選","url":"https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"},{"published_at":"2026-12-28T10:00:00+09:00","source":"MoguLive","title":"映えるVRChatワールド「TSUGIHAGI TOWER」紹介","url":"https://www.moguravr.com/vrchat-world-tsugihagi-tower/"}],"updated_at":"2026-12-29T15:02:38+09:00","version":1,"widget_icon":"雨","widget_news":"・VRツクヨミで12/31年越し、除夜の鐘も\n・VRC音楽祭2026、16組出演し開催\n・ゆっくり霊夢・魔理沙アバター発売\n・VRChat、Steam同時接続89,979人の記録\n・ツクヨミ感謝祭ライブレポート公開","widget_news_short":"・ツクヨミで大みそか年越し企画\n・VRC音楽祭2026開催\n・ゆっくり霊夢・魔理沙発売\n・Steam記録89,979人\n・ツクヨミ感謝祭ライブレポ","widget_rain":"明日13時ごろやむ","widget_rain2":"明日100% 明後日69% 15:02時点","widget_sun_kind":"日の入り","widget_sun_time":"16:24","widget_weather":"0.5°C 小雨 由利本荘\n最高3° 最低-1° 雨100%\n風↓北2.5m/s 体感-3°","widget_weekly":"週間降水確率\n水100% 木69% 金100%\n土100% 日100% 月100%\n火99%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-29T17:03:03+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-1.2°C 雪 由利本荘\n最高3° 最低-2° 雨100%\n風↙東北東2.3m/s 体感-5°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:59",
+  "widget_rain": "明日13時ごろやむ",
+  "widget_rain2": "明日100% 明後日69% 17:03時点",
+  "widget_weekly": "週間降水確率\n水100% 木69% 金100%\n土100% 日100% 月100%\n火99%",
+  "widget_news_short": "・ツクヨミで大みそか年越し\n・Steam記録89,979人\n・VRC音楽祭2026開催\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭ライブレポ",
+  "widget_news": "・VRツクヨミで12/31年越し、除夜の鐘も\n・VRChat、Steam同時接続89,979人の新記録\n・VRC音楽祭2026、16組が出演し配信\n・ゆっくり霊夢・魔理沙アバター発売\n・「超かぐや姫！」感謝祭ライブレポート、再演も",
+  "items": [
+    {
+      "title": "「超かぐや姫！」VRツクヨミで12/31年越し企画",
+      "source": "PANORA",
+      "published_at": "2026-12-29T10:20:00+09:00",
+      "url": "https://panora.tokyo/archives/169391"
+    },
+    {
+      "title": "VRChat、Steam同時接続89,979人の新記録",
+      "source": "VRcasts",
+      "published_at": "2026-12-29T05:05:00+09:00",
+      "url": "https://vrcasts.com/ja/news/vrchat-concurrent-player-record-2026/"
+    },
+    {
+      "title": "VRC音楽祭2026、16組が出演し配信",
+      "source": "アプリゲット",
+      "published_at": "2026-12-28T15:00:00+09:00",
+      "url": "https://appget.com/c/news/2000403/2f53e68e242c8aa1c522/"
+    },
+    {
+      "title": "東方「ゆっくり霊夢・魔理沙」VRChatアバター発売",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T13:00:00+09:00",
+      "url": "https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"
+    },
+    {
+      "title": "「超かぐや姫！」ツクヨミ感謝祭ライブレポート",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "url": "https://www.moguravr.com/tsukuyomi-kanshasai-report/"
+    },
+    {
+      "title": "VRChat年末年始に行きたいおすすめワールド6選",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"
+    },
+    {
+      "title": "映えるVRChatワールド「TSUGIHAGI TOWER」紹介",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-world-tsugihagi-tower/"
+    },
+    {
+      "title": "バーチャルピューロで12/31年越しイベント",
+      "source": "PANORA",
+      "published_at": "2026-12-27T17:42:54+09:00",
+      "url": "https://panora.tokyo/archives/169175"
+    }
+  ]
+}
