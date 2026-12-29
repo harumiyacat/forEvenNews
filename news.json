@@ -1,1 +1,51 @@
-{"items":[{"published_at":"2026-12-29T17:08:21+09:00","source":"AUTOMATON","title":"VRChat Steam版同接約9万人で過去最高を記録","url":"https://automaton-media.com/articles/newsjp/20261229-487733/"},{"published_at":"2026-12-29T10:20:00+09:00","source":"PANORA","title":"「超かぐや姫！」VRツクヨミで12/31年越し企画","url":"https://panora.tokyo/archives/169391"},{"published_at":"2026-12-28T14:30:00+09:00","source":"MANTANWEB","title":"VRC音楽祭2026開催、16組が全曲オリジナル披露","url":"https://mantan-web.jp/prtimes/article/20261228prt00m200000579a.html"},{"published_at":"2026-12-28T13:00:00+09:00","source":"MoguLive","title":"東方「ゆっくり霊夢・魔理沙」VRChatアバター発売","url":"https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"},{"published_at":"2026-12-28T11:00:00+09:00","source":"MoguLive","title":"「超かぐや姫！」ツクヨミ感謝祭ライブレポート","url":"https://www.moguravr.com/tsukuyomi-kanshasai-report/"},{"published_at":"2026-12-28T10:00:00+09:00","source":"MoguLive","title":"VRChat年末年始に行きたいおすすめワールド6選","url":"https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"},{"published_at":"2026-12-28T10:00:00+09:00","source":"MoguLive","title":"映えるVRChatワールド「TSUGIHAGI TOWER」紹介","url":"https://www.moguravr.com/vrchat-world-tsugihagi-tower/"}],"updated_at":"2026-12-29T21:02:30+09:00","version":1,"widget_icon":"雨","widget_news":"・VRChat Steam版同接約9万人、過去最高記録\n・「超かぐや姫！」VRツクヨミで12/31年越し企画\n・VRC音楽祭2026開催、16組が全曲オリジナル披露\n・東方「ゆっくり霊夢・魔理沙」アバター発売\n・「超かぐや姫！」感謝祭ライブレポート、再演も","widget_news_short":"・Steam同接約9万人で最高\n・ツクヨミで大みそか年越し\n・VRC音楽祭2026開催\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭ライブレポ","widget_rain":"明日13時ごろやむ","widget_rain2":"明日100% 明後日58% 21:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:59","widget_weather":"0.1°C 小雨 由利本荘\n最高3° 最低-2° 雨100%\n風↘北西3.1m/s 体感-4°","widget_weekly":"週間降水確率\n水100% 木58% 金100%\n土100% 日100% 月97%\n火100%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-29T23:01:32+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "1.5°C 小雨 由利本荘\n最高3° 最低-2° 雨100%\n風↘西北西6.3m/s 体感-4°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:59",
+  "widget_rain": "明日3時ごろやむ",
+  "widget_rain2": "明日100% 明後日58% 23:01時点",
+  "widget_weekly": "週間降水確率\n水100% 木58% 金100%\n土100% 日100% 月97%\n火100%",
+  "widget_news_short": "・Steam同接約9万人で最高\n・超かぐや姫！大みそか年越し\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭ライブ報告\n・年末年始おすすめワールド6選",
+  "widget_news": "・VRChat Steam同接約9万人で過去最高\n・「超かぐや姫！」VRツクヨミで大みそか年越し企画\n・東方「ゆっくり霊夢・魔理沙」VRChatアバター発売\n・「ツクヨミ感謝祭」ライブレポート、再演は1月2日\n・年末年始に行きたいVRChatおすすめワールド6選",
+  "items": [
+    {
+      "title": "VRChat Steam版同接約9万人で過去最高を記録",
+      "source": "AUTOMATON",
+      "published_at": "2026-12-29T17:08:21+09:00",
+      "url": "https://automaton-media.com/articles/newsjp/20261229-487733/"
+    },
+    {
+      "title": "「超かぐや姫！」VRツクヨミワールドで大みそか年越し企画",
+      "source": "PANORA",
+      "published_at": "2026-12-29T10:20:00+09:00",
+      "url": "https://panora.tokyo/archives/169391"
+    },
+    {
+      "title": "東方Project「ゆっくり霊夢・魔理沙」VRChatアバター発売",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T13:00:00+09:00",
+      "url": "https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"
+    },
+    {
+      "title": "「超かぐや姫！」ツクヨミ感謝祭ライブレポート",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T11:00:00+09:00",
+      "url": "https://www.moguravr.com/tsukuyomi-kanshasai-report/"
+    },
+    {
+      "title": "年末年始に行きたいVRChatおすすめワールド6選【2026年版】",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"
+    },
+    {
+      "title": "映えるVRChatワールド「TSUGIHAGI TOWER」紹介",
+      "source": "MoguLive",
+      "published_at": "2026-12-28T10:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-world-tsugihagi-tower/"
+    }
+  ]
+}
