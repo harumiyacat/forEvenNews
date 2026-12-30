@@ -1,44 +1,18 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:02:45+09:00",
-  "widget_icon": "雪",
-  "widget_weather": "-0.1°C 雪 由利本荘\n最高2° 最低-3° 雨100%\n風↘西北西6.3m/s 体感-6°",
+  "updated_at": "2026-12-30T11:02:35+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "0.4°C 小雨 由利本荘\n最高2° 最低-3° 雨100%\n風↘西北西5.8m/s 体感-5°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:24",
   "widget_rain": "13時ごろやむ",
-  "widget_rain2": "明日60% 明後日100% 09:02時点",
+  "widget_rain2": "明日60% 明後日100% 11:02時点",
   "widget_weekly": "週間降水確率\n木60% 金100% 土100%\n日100% 月91% 火97%\n水88%",
-  "widget_news_short": "・Steam同接過去最高約9万人\n・NYE2027グッズ発売\n・ゆっくり霊夢・魔理沙発売\n・ツクヨミ感謝祭再演1月2日\n・年末年始おすすめワールド6選",
-  "widget_news": "・VRChat Steam同接が過去最高約9万人に\n・NYE2027グッズ発売、無料プロップ配布中\n・ゆっくり霊夢・魔理沙のVRChatアバター発売\n・ツクヨミ感謝祭レポート、再演は1月2日から\n・年末年始に行きたいおすすめワールド6選",
+  "widget_news_short": "・年越しにbbno$ら出演\n・サイバーフォーミュラ展示会\n・Steam同接が過去最高約9万人",
+  "widget_news": "・年越しライブにbbno$とIronmouse\n・サイバーフォーミュラ35周年展示会を開催\n・Steam同接が過去最高の約9万人を記録",
   "items": [
-    {
-      "title": "VRChat Steam同接が過去最高約9万人に",
-      "source": "AUTOMATON",
-      "published_at": "2026-12-29T17:08:21+09:00",
-      "url": "https://automaton-media.com/articles/newsjp/20261229-487733/"
-    },
-    {
-      "title": "NYE2027グッズ発売、無料プロップも配布",
-      "source": "CTRL+A GAME",
-      "url": "https://ctrl-agame.com/en/game-news/vrchat-nye2027-bbnos-ironmouse-etkinligi-2026-12-29.html"
-    },
-    {
-      "title": "ゆっくり霊夢・魔理沙アバター発売",
-      "source": "MoguLive",
-      "published_at": "2026-12-28T13:00:00+09:00",
-      "url": "https://www.moguravr.com/polygontailor-touhou-yukkuri-reimu-marisa-vrchat-avatar/"
-    },
-    {
-      "title": "ツクヨミ感謝祭レポート、再演は1月2日から",
-      "source": "MoguLive",
-      "published_at": "2026-12-28T11:00:00+09:00",
-      "url": "https://www.moguravr.com/tsukuyomi-kanshasai-report/"
-    },
-    {
-      "title": "年末年始に行きたいおすすめワールド6選",
-      "source": "MoguLive",
-      "published_at": "2026-12-28T10:00:00+09:00",
-      "url": "https://www.moguravr.com/vrchat-recommended-worlds-year-end-2026/"
-    }
+    {"title": "VRChat年越しにbbno$とIronmouse出演", "source": "MIXED", "published_at": "2026-12-30T01:13:00+00:00", "url": "https://mixed-news.com/en/vrchat-new-years-eve-2027-bbno-ironmouse-concert-time/"},
+    {"title": "サイバーフォーミュラ35周年展示会がVRChatで開催決定", "source": "コミックナタリー", "published_at": "2026-12-29T21:37:00+09:00", "url": "https://natalie.mu/comic/news/705459"},
+    {"title": "VRChatのSteam同接が過去最高約9万人を記録", "source": "AUTOMATON", "published_at": "2026-12-29T17:08:21+09:00", "url": "https://automaton-media.com/articles/newsjp/20261229-487733/"}
   ]
 }
