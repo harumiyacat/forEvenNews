@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-1.6°C 晴れときどきくもり 由利本荘\n最高2° 最低-3° 雨100%\n風↙北北東1.9m/s 体感-5°",
+  "widget_weather": "-3.3°C 晴れ 由利本荘\n最高2° 最低-3° 雨100%\n風↖東南東2.4m/s 体感-8°",
   "widget_sun_time": "6:59",
-  "widget_rain": "24時間降らない",
-  "widget_rain2": "明日67% 明後日100% 21:02時点",
+  "widget_rain": "明日11時ごろから",
+  "widget_rain2": "明日67% 明後日100% 23:02時点",
   "widget_weekly": "週間降水確率\n木67% 金100% 土100%\n日100% 月92% 火98%\n水90%",
-  "widget_news_short": "・うつろ横丁ワールド紹介\n・サイバーフォーミュラ展示会\n・Steam同接過去最高約9万人\n・年越しグッズ＆二段ジャンプ\n・ツクヨミで大みそか年越し",
-  "widget_news": "・映えるワールド「うつろ横丁」を紹介\n・サイバーフォーミュラ展示会がVRChatで開催\n・VRChat Steam同接が過去最高約9万人\n・年越しグッズ登場、二段ジャンプも配布\n・超かぐや姫！ツクヨミで12/31年越し",
-  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADWUlEQVR42u2XK3DqQBSGj4hAICIQEQhEREVFBAKBqEBUIBCIKxAREYgKRAUCwUxFBaICUVGBqIiIQCCuqKhAICoqEAhEBAKBQEQgIk6HfUASQtglnSvu5Dd57ObLPs5rATL9U5Wdz67yy8yih4iDX4Y+IiJufxna30Mxg6ZR/t1bNpKgBWc3r0tC3xHRb56Haot9B10OujfLILW5f56FmYgdOegSw1TFRtxWIkxsyEEbfoQKlYYaZU5l/bbJqEZMm8OYeen9Z9QufVKrLbN+y5r8a5mcau2JDzM6ts0bGfjqaialfucA2hs8yikBWNczAYyulYP8BEPa3gMYPTOXyrWmGFHQJ67UBE+0K6dkttno7KZeKveoS+Ai1dxBpXu0YNaqPOE17hnRA2Vqhxcd8mKZCjo78aox+k5dOq0WH/tETQVAJeOyg823I11+bGWPb7INUCU36U3IOZpOBVrkqqeGfh6hDTDJtXTaq2AOp67rfjuPhgi0e/RHFerk5sTW7yb+8deLzmWrVQZb2nlWAbgld71wj9LfiIetJBed2P4yZEEt79RxbamQ9Ua+eYpdnqBmmkzwi7pl5xBVZqOn18maP37n5S1szDJJnTGWFoNUx+zNWAJaYttGTaBA44vfC6xyxaUd2hLUe2o988ASe7VwJJtyC5TIVDtEXJOyQac/iJZQeVoG9IVwmuOvLIDywn+mKzggH58W6Qb52UYkdNM6xADI3bA3q3PTHMbO4Cwz6E7Uvp5j+uqk5VWUiebBf2tOfCTY64vY6iVmgddgfKFMlvS82O4vpEkVM3peh2gf3HXmCbnMd5ID4S7MXBy8/DO2u8mbh0npax5k5ubH0BE/0kNISKyx6n6g/ZnHY9tx49d0GKjgEoaqdxp8JiXqSF9k32va2YkxWUKeRcuSjwSHuXEtFVRWcq6FiiKyS9tCUsWlBvfzj0gxSXq+JIXyIi8aSNeRAPTm4ulGDSf4uQCUlil3QstP4pgrEvwl9lQYqhDvmghBp6LTB+r3VZHqTnijyAkHcX25aiouxU+sOZrddy/J2GKHGb9YSdw8nHbc8+K5HFuCGfUVxWWLpmllJMz8kKh/HjwhpD+QOmNog81F5M42QFZGq9dPULt27cE6U6ZMmTL9T/oBTo99oGW7c2wAAAAASUVORK5CYII=",
+  "widget_news_short": "・サイバーフォーミュラ展示会\n・うつろ横丁を紹介\n・bbno$年越しライブ\n・VThanks年賀状機能\n・Steam同接約9万人記録",
+  "widget_news": "・サイバーフォーミュラ展示会、1月9日からVRChatで\n・映えるワールド「うつろ横丁」を紹介\n・bbno$とIronmouse年越しライブ\n・VThanksに年賀状機能、元旦予約も可能\n・VRChat Steam同接が過去最高約9万人",
+  "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAAB40lEQVR42u2YLbKDMBCAEQhEJbICieAICERlJaLH4AAIboFAIiIRCAQCwRE4QA+AqEBUILZDIDzekL4Jge2b6WRVm2S/WZLsXzRNiZIvkltR3I5mXgEArgdDswGaHQytBmiloF8PdVPiiUI9krpCzB6g98Wg/rBWhJoO6itqNIxGHCZAKgAlwKOeSoDyxGMCEYB6PZeq2TbXTug9kU3131Dllm1avpE5K7T6+yV6u5E5U8/svxMkVVVVSeCwkfNm5kRtxt9meIdZ7qE5jjabmZrmt9DQ4zbCDn5JFxr0MjTQ+ludVR+/3WlgJc24CWddMg5cOuBId9kTmy494zxqQuoH+9fvoDqTnc94Chpu/JxsdWSZxrSfufUzZuXTvhqS0HDUjzjxCiCUY5odj8monbnD0Hw9ke8wlfrR01pPWPS07lJHT+2JeVMxnZK5AAHV5CYgl04FInVdVk0S0bSR0DvPX0u9IKFpJmJaGacmvC3csJzzZ82H1nNuLRdq6/q1WDq3zaDkj+Q4QO2lVvEZKMrnoxwUzpX6yOVHcVOcgIIS+lCCNE46QUl8OCn68GICo+zBKNAwSkmMohejPMdoJDBaHpTmDKWNRGl4UVpzlEcE9dqjoB956kR5lEV5Plai5D/lBeJR44rOaJHmAAAAAElFTkSuQmCC",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAnUlEQVR42mNgwANqLLCLG/w+z4JNnOX8//8N2CQq/v///9sAU1zj+/////8fxzTs+H8wKMGQcHB4/v//fAdsDruPw3JKJCxmX/7+/nSzCpqEyGqI+/7/bmZBlpC4/h8OVrMgJFgO/0cC3QiJBGTx/79V4BLnUST+98MkRFDF/9+GSTigSfyHSQg4oAEGhoSE5///r0/AAAz/cQDSJQCb2wBmPcaW9wAAAABJRU5ErkJggg==",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2026-12-30T21:02:39+09:00"
+  "updated_at": "2026-12-30T23:02:32+09:00"
 }
