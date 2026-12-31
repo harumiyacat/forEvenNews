@@ -1,1 +1,73 @@
-{"items":[{"published_at":"2026-12-31T03:13:26+09:00","source":"ぶいだより","title":"Crimzon Ruzeさん、VRChatボクシングでスパーリング","url":"https://dailysuperchat.com/ja/story/SbajI_y9dvc/"},{"published_at":"2026-12-30T12:00:00+09:00","source":"MoguLive","title":"『サイバーフォーミュラ』VRChat展示会、1月9日から","url":"https://www.moguravr.com/cyber-formula-vrchat-exhibition/"},{"published_at":"2026-12-30T12:00:00+09:00","source":"MoguLive","title":"映えるVRChatワールド「うつろ横丁」を紹介","url":"https://www.moguravr.com/vrchat-world-utsuro-yokocho/"},{"published_at":"2026-12-30T10:13:00+09:00","source":"MIXED","title":"VRChat年越しにbbno$とIronmouseが出演へ","url":"https://mixed-news.com/en/vrchat-new-years-eve-2027-bbno-ironmouse-concert-time/"},{"published_at":"2026-12-30T10:02:15+09:00","source":"note","title":"Quest版アバター、揺れものの上限を超えると全部外れる","url":"https://note.com/vrc3dlab/n/n889e0bcd8f5b"},{"published_at":"2026-12-29T20:27:18+09:00","source":"ぶいなび","title":"お正月特番『24時間VR演劇充』、1月1日から配信","url":"https://vrnavi.jp/24-hours-vr-theater-2027/"},{"published_at":"2026-12-29T17:33:21+09:00","source":"Only Hits","title":"VRC音楽祭2026、16組がオリジナル曲を披露","url":"https://onlyhitsradio.net/ja/news/vrc-music-festival-2026-16-artists-perform-original-songs-in-youtube-live-stream"},{"published_at":"2026-12-29T17:08:21+09:00","source":"AUTOMATON","title":"VRChat、Steam同時接続89,979人で過去最高","url":"https://automaton-media.com/articles/newsjp/20261229-487733/"}],"updated_at":"2026-12-31T13:03:15+09:00","version":1,"widget_icon":"くもり","widget_news":"・Ruzeさん、VRChatでスパーリング\n・『サイバーフォーミュラ』展示会、1月9日から\n・映えるVRChatワールド「うつろ横丁」紹介\n・年越しにbbno$とIronmouse出演\n・Quest版、揺れものの上限を超えると全部外れる","widget_news_short":"・Ruzeさんがボクシング\n・サイバーフォーミュラ展示会\n・映えるワールド「うつろ横丁」\n・年越しにbbno$ら出演へ\n・Quest揺れものの上限","widget_rain":"明日3時ごろから","widget_rain2":"明日100% 明後日100% 13:03時点","widget_sun_kind":"日の入り","widget_sun_time":"16:25","widget_weather":"5.1°C くもり 由利本荘\n最高6° 最低-3° 雨77%\n風←東1.8m/s 体感2°","widget_weekly":"週間降水確率\n金100% 土100% 日100%\n月94% 火92% 水80%\n木83%"}
+{
+  "version": 1,
+  "updated_at": "2026-12-31T15:04:53+09:00",
+  "widget_icon": "晴れときどきくもり",
+  "widget_weather": "6.0°C 晴れときどきくもり 由利本荘\n最高7° 最低-3° 雨77%\n風←東1.7m/s 体感3°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:25",
+  "widget_rain": "明日4時ごろから",
+  "widget_rain2": "明日100% 明後日100% 15:04時点",
+  "widget_weekly": "週間降水確率\n金100% 土100% 日100%\n月94% 火92% 水80%\n木83%",
+  "widget_news_short": "・お正月改変アイテムまとめ\n・Idle工場2万5千Visit\n・Ruzeさんがボクシング\n・サイバーフォーミュラ展示会\n・映えるワールド「うつろ横丁」",
+  "widget_news": "・お正月改変、無料～500円のBOOTHまとめ\n・工場放置「Idle Frozen Factory」\n・Ruzeさん、VRChatでスパーリング\n・『サイバーフォーミュラ』展示会、1月9日から\n・映えるVRChatワールド「うつろ横丁」紹介",
+  "items": [
+    {
+      "title": "VRChatお正月改変、無料～500円BOOTHまとめ",
+      "source": "ぶいなび",
+      "url": "https://vrnavi.jp/vrchat-new-year-booth-items/?vnt_lang=en"
+    },
+    {
+      "title": "工場放置「Idle Frozen Factory」2万5千Visit突破",
+      "source": "ぶいなび",
+      "url": "https://vrnavi.jp/vrchat-idle-frozen-factory/?vnt_lang=en"
+    },
+    {
+      "title": "Crimzon Ruzeさん、VRChatボクシングでスパーリング",
+      "source": "ぶいだより",
+      "published_at": "2026-12-31T03:13:26+09:00",
+      "url": "https://dailysuperchat.com/ja/story/SbajI_y9dvc/"
+    },
+    {
+      "title": "『サイバーフォーミュラ』VRChat展示会、1月9日から",
+      "source": "MoguLive",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "url": "https://www.moguravr.com/cyber-formula-vrchat-exhibition/"
+    },
+    {
+      "title": "映えるVRChatワールド「うつろ横丁」を紹介",
+      "source": "MoguLive",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-world-utsuro-yokocho/"
+    },
+    {
+      "title": "VRChat年越しにbbno$とIronmouseが出演へ",
+      "source": "MIXED",
+      "published_at": "2026-12-30T10:13:00+09:00",
+      "url": "https://mixed-news.com/en/vrchat-new-years-eve-2027-bbno-ironmouse-concert-time/"
+    },
+    {
+      "title": "Quest版アバター、揺れものの上限を超えると全部外れる",
+      "source": "note",
+      "published_at": "2026-12-30T10:02:15+09:00",
+      "url": "https://note.com/vrc3dlab/n/n889e0bcd8f5b"
+    },
+    {
+      "title": "お正月特番『24時間VR演劇充』、1月1日から配信",
+      "source": "ぶいなび",
+      "published_at": "2026-12-29T20:27:18+09:00",
+      "url": "https://vrnavi.jp/24-hours-vr-theater-2027/"
+    },
+    {
+      "title": "VRC音楽祭2026、16組がオリジナル曲を披露",
+      "source": "Only Hits",
+      "published_at": "2026-12-29T17:33:21+09:00",
+      "url": "https://onlyhitsradio.net/ja/news/vrc-music-festival-2026-16-artists-perform-original-songs-in-youtube-live-stream"
+    },
+    {
+      "title": "VRChat、Steam同時接続89,979人で過去最高",
+      "source": "AUTOMATON",
+      "published_at": "2026-12-29T17:08:21+09:00",
+      "url": "https://automaton-media.com/articles/newsjp/20261229-487733/"
+    }
+  ]
+}
