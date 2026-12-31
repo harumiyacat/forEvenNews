@@ -1,44 +1,59 @@
 {
-  "version": 1,
-  "updated_at": "2027-01-01T03:02:32+09:00",
-  "widget_icon": "晴れときどきくもり",
-  "widget_weather": "3.4°C 晴れ 由利本荘\n最高8° 最低-3° 雨100%\n風↑南南東1.8m/s 体感0°",
-  "widget_sun_kind": "日の入り",
-  "widget_sun_time": "16:26",
-  "widget_rain": "5時ごろから",
-  "widget_rain2": "明日100% 明後日100% 03:02時点",
-  "widget_weekly": "週間降水確率\n土100% 日100% 月94%\n火94% 水78% 木88%\n金80%",
-  "widget_news_short": "・クリエイター17名の抱負まとめ\n・サイバーフォーミュラ展1月9日\n・VRChat編キーパーソン5組\n・同接89,979人で過去最高\n・NYEは元日13時40分から",
-  "widget_news": "・バーチャルクリエイター17名の2026年振り返りと抱負\n・サイバーフォーミュラVR展示会が1月9日に開幕\n・VRChatキーパーソン5組が語る2027年への展望\n・Steam同接が過去最高89,979人を記録\n・NYE2027公演は1月1日13時40分、無料報酬も",
   "items": [
     {
-      "title": "バーチャルクリエイター17名の2026年振り返りと2027年の抱負",
-      "source": "MoguLive",
-      "published_at": "2026-12-31T09:55:00+00:00",
-      "url": "https://www.moguravr.com/virtual-creator-interview-2027-review-and-ambition/"
-    },
-    {
-      "title": "サイバーフォーミュラVR展示会がVRChatで1月9日開幕",
       "source": "StartHome",
-      "published_at": "2026-12-31T17:05:26+09:00",
+      "title": "サイバーフォーミュラVR展示会がVRChatで1月9日開幕",
       "url": "https://home.kingsoft.jp/news/ent/nijimen/693531.html"
     },
     {
-      "title": "【VRChat編】キーパーソン5組が語る、2026年と2027年",
-      "source": "Mogura VR",
+      "published_at": "2026-12-31T13:10:00+00:00",
+      "source": "VRcasts",
+      "title": "VRChat年越しライブにbbno$とIronmouse出演",
+      "url": "https://vrcasts.com/ja/apps/vrchat-nye-2027-bbno-ironmouse/"
+    },
+    {
+      "published_at": "2026-12-31T09:55:00+00:00",
+      "source": "MoguLive",
+      "title": "バーチャルクリエイター17名の2026年振り返りと2027年の抱負",
+      "url": "https://www.moguravr.com/virtual-creator-interview-2027-review-and-ambition/"
+    },
+    {
       "published_at": "2026-12-31T08:00:00+00:00",
+      "source": "Mogura VR",
+      "title": "【VRChat編】キーパーソン5組が語る、2026年と2027年",
       "url": "https://www.moguravr.com/2026-2027-vrchat/"
     },
     {
-      "title": "VRChatのSteam同接が過去最高89,979人を記録",
       "source": "Gamizm",
+      "title": "VRChatのSteam同接が過去最高89,979人を記録",
       "url": "https://gamizm.com/en/vrchat-breaks-its-steam-record-with-nearly-90000-players"
     },
     {
-      "title": "NYE 2027公演は1月1日13時40分から、無料報酬の条件も",
-      "source": "喫茶店の部屋",
-      "published_at": "2026-12-31T10:25:46+09:00",
-      "url": "https://www.kissaten-no-heya.com/vrchat-nye-2027-guide/"
+      "published_at": "2026-12-31T12:00:00+09:00",
+      "source": "バーチャルライフマガジン",
+      "title": "2026年VR流行語大賞は『超かぐや姫！』に決定",
+      "url": "https://vr-lifemagazine.com/2026ryuukougo/"
+    },
+    {
+      "source": "VRNavi",
+      "title": "工場放置ゲーム「Idle Frozen Factory」が2万5千Visit突破",
+      "url": "https://vrnavi.jp/vrchat-idle-frozen-factory/?vnt_lang=en"
+    },
+    {
+      "source": "VRNavi",
+      "title": "2027年のお正月改変、無料～500円のBOOTHアイテムまとめ",
+      "url": "https://vrnavi.jp/vrchat-new-year-booth-items/?vnt_lang=en"
     }
-  ]
+  ],
+  "updated_at": "2027-01-01T05:02:56+09:00",
+  "version": 1,
+  "widget_icon": "雨",
+  "widget_news": "・サイバーフォーミュラVR展示会が1月9日に開幕\n・NYE2027は元日13時40分、bbno$出演\n・バーチャルクリエイター17名の振り返りと抱負\n・VRChatキーパーソン5組が語る2027年\n・Steam同接が過去最高89,979人を記録",
+  "widget_news_short": "・サイバーフォーミュラ展1月9日\n・NYEは元日13時40分から\n・クリエイター17名の抱負まとめ\n・VRChat編キーパーソン5組\n・同接89,979人で過去最高",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日100% 05:02時点",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:26",
+  "widget_weather": "7.6°C 雨 由利本荘\n最高8° 最低-2° 雨100%\n風↘西北西4.8m/s 体感4°",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月94%\n火94% 水78% 木88%\n金80%"
 }
