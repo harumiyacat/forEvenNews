@@ -1,38 +1,58 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T19:02:34+09:00",
+  "updated_at": "2026-12-31T21:03:43+09:00",
   "widget_icon": "晴れときどきくもり",
-  "widget_weather": "4.2°C 晴れときどきくもり 由利本荘\n最高7° 最低-3° 雨77%\n風↖東南東2.4m/s 体感1°",
+  "widget_weather": "4.3°C 晴れときどきくもり 由利本荘\n最高7° 最低-3° 雨58%\n風↖南東2.3m/s 体感1°",
   "widget_sun_kind": "日の出",
   "widget_sun_time": "6:59",
   "widget_rain": "明日4時ごろから",
-  "widget_rain2": "明日100% 明後日100% 19:02時点",
-  "widget_weekly": "週間降水確率\n金100% 土100% 日100%\n月94% 火92% 水80%\n木83%",
-  "widget_news_short": "・サイバーフォーミュラVR展示会\n・工場放置ゲーム2.5万Visit突破\n・Steam同接が過去最高に\n・年越しライブにbbno$出演",
-  "widget_news": "・サイバーフォーミュラVR展示会が1月9日に開幕\n・Idle Frozen Factoryが2万5千Visit突破\n・VRChatのSteam同接89,979人で過去最高\n・VRChat年越しライブにbbno$ら出演",
+  "widget_rain2": "明日100% 明後日100% 21:03時点",
+  "widget_weekly": "週間降水確率\n金100% 土100% 日100%\n月97% 火94% 水80%\n木88%",
+  "widget_news_short": "・キーパーソンが語るVRChat\n・VRChat年越し元日ライブ\n・VR流行語大賞は超かぐや姫\n・お正月改変アイテムまとめ\n・放置工場2.5万Visit",
+  "widget_news": "・キーパーソン5組がVRChatを語る\n・VRChat年越し、元日13時40分からライブ\n・2026年VR流行語大賞は『超かぐや姫！』\n・2027年お正月改変、無料～500円アイテムまとめ\n・工場放置ゲーム、4日で2万5千Visit突破",
   "items": [
     {
-      "title": "サイバーフォーミュラVR展示会、1月9日にVRChatで開幕",
-      "source": "StartHome",
-      "published_at": "2026-12-31T18:06:34+09:00",
-      "url": "https://home.kingsoft.jp/news/ent/nijimen/693531.html"
+      "title": "VRChat編キーパーソン5組が2026年と2027年を語る",
+      "source": "Mogura VR News",
+      "published_at": "2026-12-31T17:00:00+09:00",
+      "url": "https://www.moguravr.com/2026-2027-vrchat/"
     },
     {
-      "title": "工場放置ゲーム「Idle Frozen Factory」が2万5千Visit突破",
-      "source": "VRNavi",
+      "title": "VRChat公式年越しNYE2027、元日13時40分からライブ",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-31/a/1lxuelu"
+    },
+    {
+      "title": "2026年VR流行語大賞は『超かぐや姫！』に決定",
+      "source": "バーチャルライフマガジン",
+      "url": "https://vr-lifemagazine.com/2026ryuukougo/"
+    },
+    {
+      "title": "2027年お正月改変、無料～500円BOOTHアイテムまとめ",
+      "source": "ぶいなび",
+      "url": "https://vrnavi.jp/vrchat-new-year-booth-items/?vnt_lang=en"
+    },
+    {
+      "title": "工場放置ゲームIdle Frozen Factory、4日で2.5万Visit",
+      "source": "ぶいなび",
       "url": "https://vrnavi.jp/vrchat-idle-frozen-factory/?vnt_lang=en"
     },
     {
-      "title": "VRChatのSteam同接89,979人、過去最高を記録",
-      "source": "VRBlogs",
-      "published_at": "2026-12-30T02:42:26+00:00",
-      "url": "https://vrblogs.net/ja/news/vrchat-steam-record-set-at-cosmic-princess-kaguya-concert"
+      "title": "VRChatのSteam同時接続、過去最高89,979人を記録",
+      "source": "IP News",
+      "url": "https://innovative-production.jp/news/vrchat-steam-all-time-peak-90k-events-2026"
     },
     {
-      "title": "VRChat年越しライブにbbno$とIronmouseが出演",
-      "source": "Mixed News",
-      "published_at": "2026-12-30T01:13:00+00:00",
-      "url": "https://mixed-news.com/en/vrchat-new-years-eve-2027-bbno-ironmouse-concert-time/"
+      "title": "映えるVRChatワールド「うつろ横丁」を紹介",
+      "source": "MoguLive",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-world-utsuro-yokocho/"
+    },
+    {
+      "title": "『サイバーフォーミュラ』VRChat展示会、1月9日から",
+      "source": "MoguLive",
+      "published_at": "2026-12-30T12:00:00+09:00",
+      "url": "https://www.moguravr.com/cyber-formula-vrchat-exhibition/"
     }
   ]
 }
