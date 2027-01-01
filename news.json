@@ -1,1 +1,37 @@
-{"items": [{"published_at": "2026-12-31T17:00:00+09:00", "source": "Mogura VR News", "title": "【VRChat編】キーパーソン5組が語る、2026年と2027年", "url": "https://www.moguravr.com/2026-2027-vrchat/"}, {"source": "ぶいなび", "title": "工場放置ゲームが4日で2.5万Visit突破", "url": "https://vrnavi.jp/vrchat-idle-frozen-factory/?vnt_lang=en"}, {"published_at": "2026-12-31T10:25:46+09:00", "source": "喫茶店の部屋", "title": "NYE 2027公演は日本時間1月1日13時40分から、無料報酬も", "url": "https://www.kissaten-no-heya.com/vrchat-nye-2027-guide/"}], "updated_at": "2027-01-01T07:02:21+09:00", "version": 1, "widget_icon": "雨", "widget_news": "・キーパーソン5組が語る2026年と2027年\n・工場放置ゲーム「Idle Frozen Factory」が4日で2.5万Visit突破\n・NYE公演は1月1日13時40分から", "widget_news_short": "・キーパーソン5組が語る2026年と2027年\n・工場放置ゲームが4日で2.5万Visit突破\n・NYE公演1/1 13:40", "widget_rain": "24時間以上つづく", "widget_rain2": "明日100% 明後日100% 07:02時点", "widget_sun_kind": "日の入り", "widget_sun_time": "16:26", "widget_weather": "8.3°C 小雨 由利本荘\n最高8° 最低-2° 雨100%\n風→西南西5.5m/s 体感4°", "widget_weekly": "週間降水確率\n土100% 日100% 月94%\n火94% 水78% 木88%\n金80%"}
+{
+  "version": 1,
+  "updated_at": "2027-01-01T09:02:56+09:00",
+  "widget_icon": "雨",
+  "widget_weather": "6.4°C 小雨 由利本荘\n最高9° 最低-2° 雨100%\n風↘北西5.0m/s 体感2°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:26",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日100% 09:02時点",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月90%\n火99% 水80% 木82%\n金80%",
+  "widget_news_short": "・NYEライブ本日13時40分\n・ツクヨミ公演1月あと7回\n・Steam同接89,979人で最高\n・Quest揺れもの上限に注意",
+  "widget_news": "・公式年越しNYE、bbno$ライブ本日13時40分\n・超かぐや姫！ツクヨミ公演、1月にあと7回\n・Steam同時接続89,979人で過去最高\n・Quest版PhysBone上限超えで全停止",
+  "items": [
+    {
+      "title": "公式年越しNYE 2027、1月1日13時40分からbbno$ライブ",
+      "source": "Vpick",
+      "url": "https://vpick.jp/2026-12-31/a/1lxuelu"
+    },
+    {
+      "title": "超かぐや姫！ツクヨミ公演、1月にあと7回開催",
+      "source": "VRChat公式Bluesky",
+      "url": "https://bsky.app/profile/vrchat.com/post/3n5y7e3jgfs2y"
+    },
+    {
+      "title": "VRChat、Steam同時接続が過去最高89,979人に",
+      "source": "VRblogs",
+      "published_at": "2026-12-30T02:42:26Z",
+      "url": "https://vrblogs.net/ja/news/vrchat-steam-record-set-at-cosmic-princess-kaguya-concert"
+    },
+    {
+      "title": "Quest版アバター、PhysBone上限超えで揺れもの全停止",
+      "source": "note（VRC 3D ラボ）",
+      "published_at": "2026-12-30T10:02:15+09:00",
+      "url": "https://note.com/vrc3dlab/n/n889e0bcd8f5b"
+    }
+  ]
+}
