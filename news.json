@@ -1,1 +1,37 @@
-{"items":[{"source":"Dexerto","title":"年越しライブに20万人超集まりサーバー障害、Burger Blaster追加配布","url":"https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"},{"source":"Gamizm","title":"VRChat、Steam同時接続98,485人で過去最高を記録","url":"https://gamizm.com/en/vrchat-breaks-its-steam-record-with-nearly-90000-players"},{"published_at":"2026-12-31T00:00:00+09:00","source":"Vpick","title":"巫女モチーフ衣装「神楽椿」、1月7日まで発売記念セール","url":"https://vpick.jp/2026-12-31/a/0lrq871"},{"published_at":"2026-12-31T00:00:00+09:00","source":"Vpick","title":"フグの整備士アバター「ふぐにっく」800円で発売","url":"https://vpick.jp/2026-12-31/a/0lrq871"},{"published_at":"2026-12-31T00:00:00+09:00","source":"Vpick","title":"Quest版アバターで揺れものが全部止まる理由を解説","url":"https://vpick.jp/2026-12-31/a/0lrq871"}],"updated_at":"2027-01-02T05:02:00+09:00","version":1,"widget_icon":"雪","widget_news":"・年越しライブに20万人超集まりサーバー障害\n・VRChat、Steam同時接続98,485人で記録更新\n・巫女モチーフ衣装「神楽椿」1月7日までセール\n・フグの整備士アバター「ふぐにっく」800円\n・Quest版アバターの揺れもの上限を解説","widget_news_short":"・年越しライブで障害、20万人超\n・Steam同時接続9.8万人で記録\n・巫女衣装「神楽椿」発売中\n・新アバター「ふぐにっく」800円\n・Quest揺れもの上限の解説","widget_rain":"24時間以上つづく","widget_rain2":"明日100% 明後日95% 05:01時点","widget_sun_kind":"日の入り","widget_sun_time":"16:27","widget_weather":"-1.4°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西10.0m/s 体感-10°","widget_weekly":"週間降水確率\n日100% 月95% 火96%\n水67% 木80% 金89%\n土84%"}
+{
+  "version": 1,
+  "updated_at": "2027-01-02T07:02:38+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-1.4°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.1m/s 体感-9°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:27",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日95% 07:02時点",
+  "widget_weekly": "週間降水確率\n日100% 月95% 火96%\n水67% 木80% 金89%\n土84%",
+  "widget_news_short": "・超かぐや姫デュエットMV公開\n・年越しライブ20万人超で障害\n・Steam同接9.8万人で最高\n・三が日の催し・マツケンなど",
+  "widget_news": "・超かぐや姫デュエットMV公開、再演は今日正午\n・年越しライブ20万人超で障害、追加配布実施\n・Steam同接98,485人、過去最高を更新\n・三が日はマツケンサンバや無料パレードなど",
+  "items": [
+    {
+      "title": "「超かぐや姫！」デュエットMV公開、VRChat再演は1月2日正午から",
+      "source": "ANIHK",
+      "published_at": "2027-01-01T19:58:13+00:00",
+      "url": "https://anihk.com/en/news/cosmic-princess-kaguya-happy-synthesizer-duet"
+    },
+    {
+      "title": "年越しライブに20万人超で接続障害、Burger Blaster追加配布",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"
+    },
+    {
+      "title": "VRChat年越し、Steam同時接続98,485人で過去最高",
+      "source": "2game.info",
+      "published_at": "2027-01-01T16:18:00+09:00",
+      "url": "https://www.2game.info/news/20270101-vrchat-nye-steam-record-98485.html"
+    },
+    {
+      "title": "VRChat三が日の催し、マツケンサンバや無料パレードなど",
+      "source": "ぶいちゃ速報",
+      "url": "https://buicha.pages.dev/posts/new-year-holidays-schedule-2027-2026-12"
+    }
+  ]
+}
