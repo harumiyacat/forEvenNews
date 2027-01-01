@@ -1,37 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T09:02:56+09:00",
+  "updated_at": "2027-01-01T11:01:32+09:00",
   "widget_icon": "雨",
-  "widget_weather": "6.4°C 小雨 由利本荘\n最高9° 最低-2° 雨100%\n風↘北西5.0m/s 体感2°",
+  "widget_weather": "2.6°C 小雨 由利本荘\n最高9° 最低-2° 雨100%\n風↘北西8.3m/s 体感-4°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:26",
   "widget_rain": "24時間以上つづく",
-  "widget_rain2": "明日100% 明後日100% 09:02時点",
+  "widget_rain2": "明日100% 明後日100% 11:01時点",
   "widget_weekly": "週間降水確率\n土100% 日100% 月90%\n火99% 水80% 木82%\n金80%",
-  "widget_news_short": "・NYEライブ本日13時40分\n・ツクヨミ公演1月あと7回\n・Steam同接89,979人で最高\n・Quest揺れもの上限に注意",
-  "widget_news": "・公式年越しNYE、bbno$ライブ本日13時40分\n・超かぐや姫！ツクヨミ公演、1月にあと7回\n・Steam同時接続89,979人で過去最高\n・Quest版PhysBone上限超えで全停止",
+  "widget_news_short": "・VRChat年越しNYE、きょう13時40分bbno$ライブ\n・VRChatキーパーソン5組が語る2026年と2027年",
+  "widget_news": "・VRChat公式年越しNYE 2027、きょう13時40分からbbno$ライブ\n・VRChatキーパーソン5組が語る2026年と2027年",
   "items": [
     {
-      "title": "公式年越しNYE 2027、1月1日13時40分からbbno$ライブ",
+      "title": "VRChat公式年越しNYE 2027、きょう13時40分からbbno$ライブ",
       "source": "Vpick",
-      "url": "https://vpick.jp/2026-12-31/a/1lxuelu"
+      "url": "https://vpick.jp/2026-12-31/a/1s5nybb"
     },
     {
-      "title": "超かぐや姫！ツクヨミ公演、1月にあと7回開催",
-      "source": "VRChat公式Bluesky",
-      "url": "https://bsky.app/profile/vrchat.com/post/3n5y7e3jgfs2y"
-    },
-    {
-      "title": "VRChat、Steam同時接続が過去最高89,979人に",
-      "source": "VRblogs",
-      "published_at": "2026-12-30T02:42:26Z",
-      "url": "https://vrblogs.net/ja/news/vrchat-steam-record-set-at-cosmic-princess-kaguya-concert"
-    },
-    {
-      "title": "Quest版アバター、PhysBone上限超えで揺れもの全停止",
-      "source": "note（VRC 3D ラボ）",
-      "published_at": "2026-12-30T10:02:15+09:00",
-      "url": "https://note.com/vrc3dlab/n/n889e0bcd8f5b"
+      "title": "VRChatキーパーソン5組が語る2026年と2027年",
+      "source": "Mogura VR News",
+      "published_at": "2026-12-31T17:00:00+09:00",
+      "url": "https://www.moguravr.com/2026-2027-vrchat/"
     }
   ]
 }
