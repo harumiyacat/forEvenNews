@@ -1,1 +1,33 @@
-{"items":[{"published_at":"2027-01-01T11:00:00+09:00","source":"Mogura VR News","title":"同接15.8万人突破など2026年のVRChat重大ニュース振り返り","url":"https://www.moguravr.com/vrchat-2026-review/"},{"published_at":"2026-12-31T22:10:00+09:00","source":"VRcasts","title":"公式年越し「NYE 2027」bbno$ライブにアイアンマウスも","url":"https://vrcasts.com/ja/apps/vrchat-nye-2027-bbno-ironmouse/"},{"published_at":"2026-12-31T17:00:00+09:00","source":"Mogura VR News","title":"【VRChat編】キーパーソン5組が語る、2026年と2027年","url":"https://www.moguravr.com/2026-2027-vrchat/"},{"published_at":"2026-12-31T12:00:00+09:00","source":"バーチャルライフマガジン","title":"2026年「VR流行語大賞」は『超かぐや姫！』に決定","url":"https://vr-lifemagazine.com/2026ryuukougo/"}],"updated_at":"2027-01-01T17:03:08+09:00","version":1,"widget_icon":"雪","widget_news":"・同接15.8万人突破、2026年VRChat振り返り\n・公式年越しNYE2027でbbno$ライブ\n・VRChat編、キーパーソン5組が語る2027年\n・2026年VR流行語大賞は『超かぐや姫！』","widget_news_short":"・2026年VRChat振り返り\n・公式年越しライブ開催\n・VRChat編キーパーソン5組\n・VR流行語大賞は超かぐや姫","widget_rain":"24時間以上つづく","widget_rain2":"明日100% 明後日100% 17:03時点","widget_sun_kind":"日の出","widget_sun_time":"6:59","widget_weather":"-1.9°C 雪 由利本荘\n最高9° 最低-2° 雨100%\n風→西北西9.1m/s 体感-10°","widget_weekly":"週間降水確率\n土100% 日100% 月96%\n火100% 水82% 木82%\n金80%"}
+{
+  "version": 1,
+  "updated_at": "2027-01-01T19:02:28+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-2.3°C 雪 由利本荘\n最高9° 最低-3° 雨100%\n風↘西北西9.6m/s 体感-11°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:59",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日100% 19:02時点",
+  "widget_weekly": "週間降水確率\n土100% 日100% 月96%\n火100% 水82% 木82%\n金80%",
+  "widget_news_short": "・2026年VRChat振り返り\n・VRChat年越しライブ開催\n・キーパーソンが語る2027年",
+  "widget_news": "・同接15.8万人突破、2026年VRChat振り返り\n・VRChat年越し「NYE2027」bbno$ライブ\n・キーパーソン5組が語る2026年と2027年",
+  "items": [
+    {
+      "title": "同接15.8万人突破、2026年のVRChat重大ニュース振り返り",
+      "source": "Mogura VR",
+      "published_at": "2027-01-01T11:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-2026-review/"
+    },
+    {
+      "title": "VRChat年越し「NYE 2027」bbno$ライブ開催",
+      "source": "VRcasts",
+      "published_at": "2026-12-31T22:10:00+09:00",
+      "url": "https://vrcasts.com/ja/apps/vrchat-nye-2027-bbno-ironmouse/"
+    },
+    {
+      "title": "キーパーソン5組が語るVRChatの2026年と2027年",
+      "source": "Mogura VR",
+      "published_at": "2026-12-31T17:00:00+09:00",
+      "url": "https://www.moguravr.com/2026-2027-vrchat/"
+    }
+  ]
+}
