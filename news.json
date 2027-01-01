@@ -1,1 +1,26 @@
-{"items":[{"published_at":"2027-01-01T11:00:00+09:00","source":"Mogura VR","title":"同接15.8万人突破、2026年のVRChat重大ニュース振り返り","url":"https://www.moguravr.com/vrchat-2026-review/"},{"published_at":"2026-12-31T22:10:00+09:00","source":"VRcasts","title":"VRChat年越し「NYE 2027」bbno$ライブ開催","url":"https://vrcasts.com/ja/apps/vrchat-nye-2027-bbno-ironmouse/"},{"published_at":"2026-12-31T17:00:00+09:00","source":"Mogura VR","title":"キーパーソン5組が語るVRChatの2026年と2027年","url":"https://www.moguravr.com/2026-2027-vrchat/"}],"updated_at":"2027-01-01T23:02:26+09:00","version":1,"widget_icon":"雪","widget_news":"・同接15.8万人突破、2026年VRChat振り返り\n・VRChat年越し「NYE2027」bbno$ライブ\n・キーパーソン5組が語る2026年と2027年","widget_news_short":"・2026年VRChat振り返り\n・VRChat年越しライブ開催\n・キーパーソンが語る2027年","widget_rain":"24時間以上つづく","widget_rain2":"明日100% 明後日100% 23:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:59","widget_weather":"-2.1°C 雪 由利本荘\n最高9° 最低-2° 雨100%\n風→西北西9.8m/s 体感-10°","widget_weekly":"週間降水確率\n土100% 日100% 月97%\n火100% 水73% 木80%\n金89%"}
+{
+  "version": 1,
+  "updated_at": "2027-01-02T01:02:34+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-1.7°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西10m/s 体感-10°",
+  "widget_sun_kind": "日の入り",
+  "widget_sun_time": "16:27",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日95% 01:02時点",
+  "widget_weekly": "週間降水確率\n日100% 月95% 火96%\n水67% 木80% 金89%\n土84%",
+  "widget_news_short": "・Steam同接98,485人で過去最高\n・年越しライブで20万人超え障害も",
+  "widget_news": "・Steam同接が過去最高の98,485人に達した\n・年越しライブは全機種20万人超え、接続障害も発生",
+  "items": [
+    {
+      "title": "VRChat年越し、Steam同接98,485人で過去最高",
+      "source": "2game.info",
+      "published_at": "2027-01-01T16:18:00+09:00",
+      "url": "https://www.2game.info/news/20270101-vrchat-nye-steam-record-98485.html"
+    },
+    {
+      "title": "年越しライブで全機種20万人超え、接続障害が発生",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"
+    }
+  ]
+}
