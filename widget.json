@@ -1,13 +1,13 @@
 {
-  "widget_weather": "-1.4°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.1m/s 体感-9°",
+  "widget_weather": "-1.2°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.2m/s 体感-9°",
   "widget_sun_time": "16:27",
   "widget_rain": "24時間以上つづく",
-  "widget_rain2": "明日100% 明後日95% 07:02時点",
-  "widget_weekly": "週間降水確率\n日100% 月95% 火96%\n水67% 木80% 金89%\n土84%",
-  "widget_news_short": "・超かぐや姫デュエットMV公開\n・年越しライブ20万人超で障害\n・Steam同接9.8万人で最高\n・三が日の催し・マツケンなど",
-  "widget_news": "・超かぐや姫デュエットMV公開、再演は今日正午\n・年越しライブ20万人超で障害、追加配布実施\n・Steam同接98,485人、過去最高を更新\n・三が日はマツケンサンバや無料パレードなど",
+  "widget_rain2": "明日100% 明後日98% 09:02時点",
+  "widget_weekly": "週間降水確率\n日100% 月98% 火100%\n水80% 木76% 金84%\n土89%",
+  "widget_news_short": "・VRChat同接20万人超\n・超かぐや姫再演きょう12時",
+  "widget_news": "・VRChat年越し同接20万人超、接続障害も\n・『超かぐや姫！』感謝祭再演、1月2日12時",
   "widget_img_weather": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFQAAABUCAAAAAA5AE8dAAADJUlEQVR42u1YH3zrUBS+MAgUAoNCIRAoBAaFQuFCoTAoDAaDwmAQGBQKhf1+g0KhMBgUAg8KhUEgUCg8KAwCgUKgEBgUBoFA4LxfT9I/by+5f9LAg36Yc+537z3n3O+eG0IuuIALVWsaWpmEet/ewg6x+36rlELZXcAptuPq2ZQ3v+EnouHVeZyDGDLg1s+gVOaQjbBdnPOw9e95/462H8ef+w/xXVHS2X63d4eUa5MoXWuzYDzT4Y9/fdWc5HNwXYTTSHK0/icpLwnrrAjpEof6GVX5nLBSeU6a7N3Isk3R9ilPmoTOzLRVNmiUzlUtyXvO2emidSpL+oTDennmNcqALCmepTBXkoY4540M41XXCneDnHydYW8kAz0/PUov+dNiEb8Jy1X1qJ+MlWykxLW+ARHS1V6vTAHOax+ESI9uM34M7NR1Neo9TRj6tj1OPedx3qdi1+AFHuJNuGcdcJy9ZG7ulVmnV4TUU3GNdKZvC5084WvY+MIBFtNpLKtpdYxBVGH54KXkyxy+5Lzes1wCafG5xqM1YblwDmcW3N2QD5YHZvNV/tZZsjzW3GkLrPQDj7MqwVnhx9SUDuozP/tVnDduCXNq3ziA3VhYiZ51RNvhtYik1FKVmIkstvaSeMcGx/Hx0C36SzZWX3vXEXf6CcjCEbipXiU57YpI9G8DCUrhB4Dy7AtShu+6THNqjn9xEuVMB51yHlUXXPA/QaEqIVru86OpEaJS2dK3wVP0EPrZ1j6EuuKBLUnqAgwcgLds6xuAMwBwJUkfAKL8dk6P0Pwg9zKjFJt0m9KM61qlFFvjDaU1if4oPIrbKr/d30mf+PtcP/25w+zMQUJOHywLR3qWlVFVTcvChntrWXJRTf4gBDmVqARCN/NPLADmPsAwt9P15wAL6TqNat2TOm1UCKk0Tuq0W4uk67QxbRNiTqqHt0CgqgGM9y3XxCSkPW2cJwUOwGjEelUXQQcgigA6pUoWxRryKC3vTvaOxe6Vxame/JmM1bJYe4slto1fy0WvxKiq2IV/q6VmfwLgupxHSJE6bbXKrlPDNgkxbYNccAEHfwAxrPjJWU/7dwAAAABJRU5ErkJggg==",
   "widget_img_sun": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAgElEQVR42mNgYLj//38DAzYwKsFgMfvy9/enm1XQJERW/4eA380sIOHrEN5kCSgDBFaDZGzAzPsCh/8jgW6QlskglkMCsvj/3yB7eO7//z+b4TyKxP9+kBaX/48FRFDF/98GO2u+D4MDmsR/sAQLA4OAAxpgYEjAARj+4wCkSwAAgnj+ZBOC138AAAAASUVORK5CYII=",
   "widget_img_rain": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAAAAADFHGIkAAAAqklEQVR42mNgIAKIiGARFCjZ//3//+/7SwRQxUve/4eC9yVIwjzr/yOB9TxwCRTx///Xw835jwagpgm8R5d4L4BdA0zL/uUWCjH3/3/f/////u//78coWCzfD5aYDCIkXvsk/P+f4PNaAi4E9W8AA0iCIQBLGIAlsIHBJpGQYINd4vP/0wwMDM3//1ugSaz+/3+5R/Pv/8850CQUPkMCNQbDXoPzoFhAEQcAqparT+/gP/0AAAAASUVORK5CYII=",
-  "updated_at": "2027-01-02T07:02:38+09:00"
+  "updated_at": "2027-01-02T09:02:23+09:00"
 }
