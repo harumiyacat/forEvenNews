@@ -1,1 +1,33 @@
-{"items":[{"published_at":"2027-01-02T13:19:37+09:00","source":"4Gamer","title":"VRChat年越し同時接続20万人突破、過去最高に","url":"https://www.4gamer.net/games/794/G079439/20270102001/"},{"published_at":"2027-01-02T10:01:26+09:00","source":"ぶいなび","title":"『超かぐや姫！』がVR流行語大賞、初詣ワールドも紹介","url":"https://vrnavi.jp/weekly-2027-01-01/"},{"published_at":"2027-01-01T11:00:00+09:00","source":"Mogura VR News","title":"同接15.8万人突破にピクシブ提携、生成AI規制まで2026年振り返り","url":"https://www.moguravr.com/vrchat-2026-review/"}],"updated_at":"2027-01-02T17:02:33+09:00","version":1,"widget_icon":"雪","widget_news":"・VRChat年越し同接20万人突破、過去最高に\n・『超かぐや姫！』がVR流行語大賞、初詣ワールドも\n・同接15.8万人突破にピクシブ提携、2026年振り返り","widget_news_short":"・年越し同接20万人突破、過去最高\n・『超かぐや姫！』VR流行語大賞\n・2026年VRChat振り返り","widget_rain":"24時間以上つづく","widget_rain2":"明日100% 明後日100% 17:02時点","widget_sun_kind":"日の出","widget_sun_time":"6:59","widget_weather":"-1.1°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.5m/s 体感-9°","widget_weekly":"週間降水確率\n日100% 月100% 火100%\n水80% 木84% 金84%\n土89%"}
+{
+  "version": 1,
+  "updated_at": "2027-01-02T19:02:11+09:00",
+  "widget_icon": "雪",
+  "widget_weather": "-1.1°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.8m/s 体感-9°",
+  "widget_sun_kind": "日の出",
+  "widget_sun_time": "6:59",
+  "widget_rain": "24時間以上つづく",
+  "widget_rain2": "明日100% 明後日100% 19:02時点",
+  "widget_weekly": "週間降水確率\n日100% 月100% 火100%\n水80% 木84% 金84%\n土89%",
+  "widget_news_short": "・年越し同接20万人突破、過去最高\n・『超かぐや姫！』VR流行語大賞\n・2026年VRChat振り返り",
+  "widget_news": "・VRChat年越し同接20万人突破、過去最高に\n・『超かぐや姫！』がVR流行語大賞、初詣ワールドも\n・同接15.8万人突破にピクシブ提携、2026年振り返り",
+  "items": [
+    {
+      "title": "VRChat年越し同時接続20万人突破、過去最高に",
+      "source": "4Gamer",
+      "published_at": "2027-01-02T13:19:37+09:00",
+      "url": "https://www.4gamer.net/games/794/G079439/20270102001/"
+    },
+    {
+      "title": "『超かぐや姫！』がVR流行語大賞、初詣ワールドも紹介",
+      "source": "ぶいなび",
+      "published_at": "2027-01-02T10:01:26+09:00",
+      "url": "https://vrnavi.jp/weekly-2027-01-01/"
+    },
+    {
+      "title": "同接15.8万人突破にピクシブ提携、生成AI規制まで2026年振り返り",
+      "source": "Mogura VR News",
+      "published_at": "2027-01-01T11:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-2026-review/"
+    }
+  ]
+}
