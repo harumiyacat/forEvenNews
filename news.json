@@ -1,37 +1,33 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T11:02:34+09:00",
+  "updated_at": "2027-01-02T13:03:48+09:00",
   "widget_icon": "雪",
-  "widget_weather": "-0.9°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.9m/s体感-9°",
+  "widget_weather": "-1.1°C 雪 由利本荘\n最高-1° 最低-2° 雨100%\n風→西北西9.9m/s 体感-9°",
   "widget_sun_kind": "日の入り",
   "widget_sun_time": "16:27",
   "widget_rain": "24時間以上つづく",
-  "widget_rain2": "明日100% 明後日98% 11:02時点",
-  "widget_weekly": "週間降水確率\n日100% 月98% 火100%\n水80% 木76% 金84%\n土89%",
-  "widget_news_short": "・VRChatで初詣、感謝祭再演\n・年越しライブで障害20万人超\n・キーパーソン5組が語る展望\n・VR流行語大賞は超かぐや姫！",
-  "widget_news": "・VRChatで初詣、ツクヨミ感謝祭はきょう再演\n・bbno$ライブで障害、同時接続20万人超\n・キーパーソン5組が語る2026年と2027年\n・2026年VR流行語大賞は『超かぐや姫！』に決定",
+  "widget_rain2": "明日100% 明後日100% 13:03時点",
+  "widget_weekly": "週間降水確率\n日100% 月100% 火100%\n水80% 木84% 金84%\n土89%",
+  "widget_news_short": "・年越し20万人超、VR流行語大賞\n・2026年VRChat重大ニュース振り返り\n・キーパーソン5組が語る展望",
+  "widget_news": "・年越しVRChatに20万人以上が同時接続、『超かぐや姫！』がVR流行語大賞に\n・同接15.8万人突破にピクシブ提携、生成AI規制まで2026年振り返り\n・VRChat編キーパーソン5組が語る2026年と2027年",
   "items": [
     {
-      "title": "VRChatで初詣、ツクヨミ感謝祭はきょう12時から再演",
-      "source": "VRNavi",
+      "title": "年越しVRChatに20万人以上が同時接続、『超かぐや姫！』がVR流行語大賞に",
+      "source": "ぶいなび",
+      "published_at": "2027-01-02T10:01:26+09:00",
       "url": "https://vrnavi.jp/weekly-2027-01-01/"
     },
     {
-      "title": "bbno$ライブでVRChat障害、同時接続20万人超",
-      "source": "Dexerto",
-      "url": "https://www.dexerto.com/gaming/bbno-apologizes-after-new-years-concert-with-ironmouse-crashes-vrchat-servers-3441283/"
+      "title": "同接15.8万人突破にピクシブ提携、生成AI規制まで2026年振り返り",
+      "source": "Mogura VR News",
+      "published_at": "2027-01-01T11:00:00+09:00",
+      "url": "https://www.moguravr.com/vrchat-2026-review/"
     },
     {
-      "title": "VRChatキーパーソン5組が語る2026年と2027年",
-      "source": "MoguLive",
+      "title": "VRChat編キーパーソン5組が語る2026年と2027年",
+      "source": "Mogura VR News",
       "published_at": "2026-12-31T17:00:00+09:00",
       "url": "https://www.moguravr.com/2026-2027-vrchat/"
-    },
-    {
-      "title": "2026年VR流行語大賞は『超かぐや姫！』に決定",
-      "source": "バーチャルライフマガジン",
-      "published_at": "2026-12-31T12:00:00+09:00",
-      "url": "https://vr-lifemagazine.com/2026ryuukougo/"
     }
   ]
 }
